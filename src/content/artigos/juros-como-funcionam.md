@@ -1,6 +1,8 @@
 ---
 title: "Como os Juros Funcionam de Verdade"
 description: "Entenda os juros: o que são, como são calculados e por que crescem exponencialmente. Explicado de forma simples."
+date: "2026-01-08"
+updated: "2026-01-08"
 ---
 
 # Como os Juros Funcionam de Verdade

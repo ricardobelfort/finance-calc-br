@@ -3,7 +3,8 @@ title: "Por que os juros do cartão de crédito são tão altos?"
 description: "Entenda por que o cartão cobra os juros mais altos do Brasil e veja como escapar do rotativo, do mínimo e das armadilhas do banco."
 type: artigo
 cluster: cartao
-updated: "2026-01"
+date: "2026-01-09"
+updated: "2026-01-15"
 ---
 
 # Por que os juros do cartão de crédito são tão altos?

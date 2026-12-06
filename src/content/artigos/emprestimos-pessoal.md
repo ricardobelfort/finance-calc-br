@@ -1,6 +1,8 @@
 ---
 title: "Empréstimo Pessoal: Acessível e Prático"
 description: "Como conseguir empréstimo pessoal, quanto custa e quando é melhor que outras opções."
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # Empréstimo Pessoal: Para Qualquer Um

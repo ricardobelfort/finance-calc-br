@@ -1,8 +1,8 @@
 ---
 title: "Calculadora de Empréstimo Pessoal"
 description: "Simule parcelas, juros e custo total de um empréstimo pessoal. Veja quanto você realmente vai pagar."
-image: "/assets/images/og-emprestimo.png"
-imageAlt: "Simulador de empréstimo pessoal mostrando parcelas, juros e valor total pago"
+date: "2026-01-12"
+updated: "2026-01-15"
 ---
 
 # Calculadora de Empréstimo Pessoal

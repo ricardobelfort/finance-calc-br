@@ -1,6 +1,8 @@
 ---
 title: "Regra 50-30-20: Como Começar a Budgetar"
 description: "O orçamento mais fácil do mundo. 50% necessidades, 30% desejos, 20% investimento."
+date: "2026-01-09"
+updated: "2026-12-05"
 ---
 
 # Regra 50-30-20: Orçamento Para Iniciantes
@@ -227,7 +229,7 @@ R: 50-30-20 é guia, não regra absoluta. Adapta.
 
 R: 1 mês já vê padrão. 3 meses nota diferença real.
 
-\*\*P: E se gastar mais que 100% (vai negativo)?
+**P: E se gastar mais que 100% (vai negativo)?**
 
 R: Não é sustentável. Ou aumenta renda ou corta gastos.
 

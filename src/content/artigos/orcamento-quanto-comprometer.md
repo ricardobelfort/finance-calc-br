@@ -1,6 +1,8 @@
 ---
 title: "Quanto Comprometer Com Despesas Fixas?"
 description: "Aluguel, financiamento, parcelas. Qual é o máximo seguro sem apertar?"
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # Quanto Comprometer Com Despesas Fixas?

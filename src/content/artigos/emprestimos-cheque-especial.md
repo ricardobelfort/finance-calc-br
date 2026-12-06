@@ -1,6 +1,8 @@
 ---
 title: "Cheque Especial: A Armadilha Silenciosa"
 description: "Juros altíssimos, cobrado sem você perceber. Como funciona e como escapar do cheque especial."
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # Cheque Especial: A Armadilha Silenciosa

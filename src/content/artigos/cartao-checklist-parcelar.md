@@ -3,7 +3,8 @@ title: "Vale a pena parcelar no cartão? Checklist antes de cair nos juros"
 description: "Use este checklist para decidir se parcelar no cartão é uma boa ideia ou uma armadilha de juros. Veja exemplos, tabela e calculadoras."
 type: artigo
 cluster: cartao
-updated: "2026-01"
+date: "2026-01-09"
+updated: "2026-01-14"
 ---
 
 # Vale a pena parcelar no cartão? Checklist antes de cair nos juros

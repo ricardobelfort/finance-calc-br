@@ -1,6 +1,8 @@
 ---
 title: "Empréstimo Consignado: O Mais Barato do Mercado"
 description: "Juros baixos, desconto automático em folha. Como funciona e quem pode fazer empréstimo consignado."
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # Empréstimo Consignado: A Melhor Taxa

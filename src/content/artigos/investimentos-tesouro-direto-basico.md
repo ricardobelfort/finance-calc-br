@@ -1,6 +1,8 @@
 ---
 title: "Tesouro Direto: O que é e como investir para iniciantes"
 description: "Empréstimo ao governo. Taxa fixa, seguro, e jeito fácil de começar a investir."
+date: "2026-01-09"
+updated: "2026-01-15"
 ---
 
 # Tesouro Direto: O Básico

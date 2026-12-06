@@ -1,13 +1,15 @@
 ---
 title: "Fiscalização do Pix e Cartão em 2026: Guia Definitivo Anti-Malha Fina"
-description: "Dossiê completo sobre o cruzamento de dados da Receita em 2026. Entenda a e-Financeira, limites do Pix, Projeto Harpia e como regularizar sua renda para evitar multas de 150%."
+description: "Dossiê completo sobre o cruzamento de dados da Receita em 2026. Entenda a e-Financeira, limites do Pix, Projeto Harpia e como regularizar sua renda para evitar multas pesadas."
+date: "2026-01-17"
+updated: "2026-12-05"
 ---
 
 # Fiscalização do Pix e Cartão em 2026: O Cerco da Receita Federal
 
 Muitos brasileiros ainda acreditam que o Pix é "invisível" ou que movimentações no cartão de crédito passam despercebidas se a fatura for paga em dia. Em 2026, essa crença tornou-se o caminho mais rápido para a **Malha Fina**.
 
-Com a evolução da **e-Financeira** e do **DECRED**, alimentados pelos supercomputadores de inteligência artificial da Receita, o cruzamento de dados é instantâneo. A era do "dinheiro não rastreável" acabou.
+Com a **e-Financeira** e a **DECRED**, a Receita recebe automaticamente dados de bancos, fintechs e administradoras de cartão, e cruza essas informações com o que você declara. A era do "dinheiro não rastreável" acabou.
 
 Neste dossiê completo, detalhamos a infraestrutura de fiscalização, os limites exatos de alerta e o passo a passo para se proteger legalmente.
 
@@ -17,7 +19,7 @@ Neste dossiê completo, detalhamos a infraestrutura de fiscalização, os limite
 
 Antes de falarmos de valores, é preciso entender _como_ a Receita sabe. Não é um fiscal analisando sua conta manualmente. São algoritmos.
 
-Desde meados da década passada, a Receita opera o **Projeto Harpia**, um sistema de Inteligência Artificial capaz de detectar padrões de fraude e sonegação. Em 2026, integrado ao supercomputador **T-Rex**, esse sistema cruza bilhões de transações por segundo.
+Há mais de uma década a Receita investe em análise de dados para fiscalização. Iniciativas como o **Projeto Harpia**, desenvolvido com o ITA para identificar padrões de risco, e sistemas de grande porte de processamento permitem comparar automaticamente o que bancos, cartões e cartórios informam com o que cada contribuinte declara.
 
 O sistema analisa:
 
@@ -35,11 +37,11 @@ A Receita Federal não precisa "quebrar seu sigilo" individualmente. Ela recebe 
 
 ### 1. e-Financeira (A "X9" dos Bancos)
 
-Instituída pela [Instrução Normativa 1.571](http://sped.rfb.gov.br/item/show/1501), obriga bancos, corretoras, seguradoras e consórcios a informar movimentações globais.
+Instituída pela [Instrução Normativa 1.571](http://sped.rfb.gov.br/item/show/1501), obriga bancos, corretoras, seguradoras e consórcios a informar movimentações globais. Desde agosto de 2025, a [IN RFB 2.278](https://www.normaslegais.com.br/legislacao/instrucao-normativa-rfb-2278-2025.htm) estendeu a mesma obrigação às fintechs e instituições de pagamento.
 
 - **O Gatilho:** Pessoas Físicas que movimentam mais de **R$ 2.000,00** acumulados no mês.
 - **O que é enviado:** O saldo mês a mês e o total de débitos/créditos. O banco não informa _em que_ você gastou (se foi pizza ou sapato), mas informa _quanto_ saiu da sua conta.
-- **O Risco:** Se você é isento de IR (ganha até 2 salários mínimos), mas sua conta movimenta R$ 15.000 mensais recorrentemente, o algoritmo classifica isso como **"Renda Incompatível"**.
+- **O Risco:** Se você declara renda dentro da faixa de isenção (até R$ 5.000 por mês em 2026), mas sua conta movimenta R$ 15.000 mensais recorrentemente, o algoritmo classifica isso como **"Renda Incompatível"**.
 
 ### 2. DECRED (Cartões de Crédito)
 
@@ -64,15 +66,14 @@ Se você vende produtos (roupas, eletrônicos, doces) e recebe tudo no Pix na Pe
 
 ---
 
-## Tabela de Alertas de Movimentação 2026
+## Tabela: o que é informado à Receita e ao COAF
 
-Valores de referência para o disparo de notificações automáticas nos sistemas fiscais:
+A partir destes valores, as instituições são obrigadas a informar a movimentação. Ser informado não significa ser autuado: o problema surge quando os números não batem com a sua declaração.
 
 | Tipo                           | Movimentação Mensal   | Risco     | Motivo                                                         |
 | :----------------------------- | :-------------------- | :-------- | :------------------------------------------------------------- |
 | **Bancária (e-Financeira)**    | > R$ 2.000            | Médio     | Obrigação legal de reporte dos bancos.                         |
 | **Cartão de Crédito (DECRED)** | > R$ 5.000            | Alto      | Indício forte de incompatibilidade de renda.                   |
-| **Recebimento Pix Recorrente** | > R$ 3.000 a R$ 5.000 | Altíssimo | Configurável como atividade comercial ou prestação de serviço. |
 | **Depósitos em Espécie**       | > R$ 50.000           | Crítico   | Notificação obrigatória ao COAF (suspeita de lavagem).         |
 
 ---
@@ -84,7 +85,7 @@ Cair na malha fina não significa apenas "pagar o que deve". Significa pagar o i
 1.  **Multa de Ofício (Padrão):** **75%** sobre o valor do imposto não pago.
     - Exemplo: Se você deixou de pagar R$ 1.000 de imposto, a Receita cobra os R$ 1.000 + R$ 750 de multa + Juros SELIC.
 
-2.  **Multa Qualificada (Fraude):** **150%** sobre o valor.
+2.  **Multa Qualificada (Fraude):** **100%** sobre o valor, podendo chegar a **150%** em caso de reincidência (Lei 14.689/2023).
     - Aplicada quando a Receita entende que houve dolo (intenção de enganar), falsificação de documentos ou uso de "laranjas".
 
 ---
@@ -126,7 +127,7 @@ Não. Transferência entre contas da mesma titularidade não é renda, é apenas
 
 <details>
 <summary>Vendi meu carro usado e recebi o Pix. E agora?</summary>
-Se você vendeu um bem por valor superior a R$ 35.000, deve preencher o programa **GCAP** (Ganhos de Capital) para verificar se houve lucro na venda. Se vendeu com lucro, paga imposto sobre o lucro. Se não houve lucro, é isento, mas deve declarar a venda no ajuste anual para justificar a entrada do dinheiro.
+Se você vendeu um bem por valor superior a R$ 35.000, deve preencher o programa <strong>GCAP</strong> (Ganhos de Capital) para verificar se houve lucro na venda. Se vendeu com lucro, paga imposto sobre o lucro. Se não houve lucro, é isento, mas deve declarar a venda no ajuste anual para justificar a entrada do dinheiro.
 </details>
 
 ---
@@ -135,6 +136,6 @@ Se você vendeu um bem por valor superior a R$ 35.000, deve preencher o programa
 
 A fiscalização em 2026 é baseada em dados, não em "perseguição". O sistema é frio e matemático. Se a conta não fecha (Gasto > Renda), o alerta dispara.
 
-A melhor estratégia financeira é a transparência. O custo de regularizar (pagar um MEI ou Simples Nacional) é infinitamente menor do que o custo de uma defesa fiscal com multa de 150%.
+A melhor estratégia financeira é a transparência. O custo de regularizar (pagar um MEI ou Simples Nacional) é infinitamente menor do que o custo de uma defesa fiscal com multa de 75% a 150%.
 
 Precisa organizar as finanças para sobrar dinheiro para os impostos? Consulte nosso guia sobre [Regra 50-30-20](/orcamento/regra-50-30-20) para equilibrar seu orçamento.

@@ -1,6 +1,8 @@
 ---
 title: "Termos de Uso - Finance Calc BR"
 description: "Termos de uso do Finance Calc BR. Leia antes de usar nossas calculadoras e guias."
+date: "2026-01-08"
+updated: "2026-01-12"
 ---
 
 # Termos de Uso

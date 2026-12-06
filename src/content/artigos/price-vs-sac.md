@@ -1,6 +1,8 @@
 ---
 title: "Price vs SAC: Qual Sistema de Amortização Escolher?"
 description: "Compare os dois principais sistemas de amortização (Tabela Price e SAC). Entenda as diferenças e qual sai mais barato."
+date: "2026-01-08"
+updated: "2026-01-08"
 ---
 
 # Price vs SAC: Qual Sistema de Amortização Escolher?

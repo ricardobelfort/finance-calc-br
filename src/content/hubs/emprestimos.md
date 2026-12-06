@@ -1,6 +1,8 @@
 ---
 title: "Guia de Empréstimos - Finance Calc BR"
 description: "Tipos de empréstimo, juros, como comparar opções e quando é realmente necessário pedir dinheiro emprestado."
+date: "2026-01-09"
+updated: "2026-01-12"
 ---
 
 # Guia Completo: Empréstimos

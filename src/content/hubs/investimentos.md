@@ -1,6 +1,8 @@
 ---
 title: "Guia de Investimentos - Finance Calc BR"
 description: "Aprenda os fundamentos de investimentos: rentabilidade, risco, tipos de aplicação e como começar do zero."
+date: "2026-01-09"
+updated: "2026-01-12"
 ---
 
 # Guia Completo: Investimentos

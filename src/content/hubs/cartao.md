@@ -2,6 +2,8 @@
 title: "Cartão de Crédito: Guia Completo para Usar Bem e Economizar"
 description: Aprenda como usar cartão de crédito do jeito certo, evitar o rotativo, aumentar seu score e transformar o cartão em uma ferramenta financeira.
 type: hub
+date: "2026-01-09"
+updated: "2026-01-15"
 ---
 
 # Cartão de Crédito: Guia Completo para Usar Bem e Evitar Dívidas

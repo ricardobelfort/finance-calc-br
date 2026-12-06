@@ -1,6 +1,8 @@
 ---
 title: "Calculadora: Parcelar a Fatura vs Pagar Tudo - Finance Calc BR"
 description: "Compare parcelamento da fatura com juros vs manter saldo no rotativo. Veja total pago, juros e tabela mês a mês."
+date: "2026-01-12"
+updated: "2026-01-15"
 ---
 
 # Calculadora: Parcelar a Fatura vs Pagar Tudo

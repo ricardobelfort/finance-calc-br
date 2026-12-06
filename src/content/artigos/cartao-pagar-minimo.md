@@ -3,7 +3,8 @@ title: "Pagar o mínimo do cartão: por que isso vira uma bola de neve"
 description: "Descubra por que pagar apenas o mínimo do cartão parece aliviar, mas pode destruir seu orçamento com juros altíssimos."
 type: artigo
 cluster: cartao
-updated: "2026-01"
+date: "2026-01-09"
+updated: "2026-01-15"
 ---
 
 # Pagar o Mínimo do Cartão: Entenda os Riscos

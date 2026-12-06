@@ -1,6 +1,8 @@
 ---
 title: "Calculadora de Juros do Cartão Rotativo | Finance Calc BR"
 description: "Simule juros do rotativo do cartão e o impacto de pagar só o mínimo. Veja tabela mês a mês, saldo final e juros totais."
+date: "2026-01-12"
+updated: "2026-01-15"
 ---
 
 # Calculadora de Juros do Cartão (Rotativo)

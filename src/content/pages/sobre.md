@@ -1,6 +1,8 @@
 ---
 title: "Quem Sou Eu - Ricardo Belfort"
 description: "Conheça o desenvolvedor por trás do Finance Calc BR."
+date: "2026-01-08"
+updated: "2026-02-01"
 ---
 
 # Quem sou eu

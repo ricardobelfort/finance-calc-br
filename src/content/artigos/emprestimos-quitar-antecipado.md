@@ -1,6 +1,8 @@
 ---
 title: "Quitar Empréstimo Antecipado: Vale a Pena?"
 description: "Descubra se pagar empréstimo antes do prazo economiza juros e quando fazer."
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # Quitar Antecipadamente: Vale a Pena?

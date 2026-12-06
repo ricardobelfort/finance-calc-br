@@ -1,6 +1,8 @@
 ---
 title: "Poupança vs CDB: Qual Rende Mais?"
 description: "Comparação direta. Poupança é segura mas rende pouco. CDB rende mais. Qual escolher?"
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # Poupança vs CDB: Qual Rende Mais?

@@ -1,6 +1,8 @@
 ---
 title: "Refinanciamento: Quando Faz Sentido Fazer"
 description: "Consolidar ou renegociar dívidas. Quando refinanciar é bom e quando é armadilha."
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # Refinanciamento: Quando Faz Sentido

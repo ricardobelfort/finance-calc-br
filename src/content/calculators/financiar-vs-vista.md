@@ -1,6 +1,8 @@
 ---
 title: "Calculadora: Financiar vs À Vista"
 description: "Compare o custo real de comprar financiado ou com desconto à vista. Use nossa calculadora para tomar a melhor decisão."
+date: "2026-01-08"
+updated: "2026-01-14"
 ---
 
 # Calculadora: Financiar vs À Vista

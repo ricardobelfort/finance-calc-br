@@ -1,6 +1,8 @@
 ---
 title: "Juros Compostos: O Segredo da Riqueza"
 description: "Como pequenos investimentos viram patrimônio gigante. Matemática simples, resultados exponenciais."
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # Juros Compostos: O 8º Maravilha do Mundo

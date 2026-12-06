@@ -3,7 +3,8 @@ title: "Calculadora de Cashback vs Milhas"
 description: "Compare cashback e milhas e descubra se a anuidade do seu cartão vale a pena no seu perfil."
 type: calculadora
 cluster: cartao
-updated: "2026-01"
+date: "2026-01-14"
+updated: "2026-01-15"
 ---
 
 # Calculadora de Cashback e Milhas

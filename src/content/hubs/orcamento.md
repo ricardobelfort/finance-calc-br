@@ -1,6 +1,8 @@
 ---
 title: "Guia de Orçamento Pessoal - Finance Calc BR"
 description: "Aprenda a organizar suas finanças, criar orçamento realista e conquistar controle financeiro."
+date: "2026-01-09"
+updated: "2026-01-12"
 ---
 
 # Guia Completo: Orçamento Pessoal

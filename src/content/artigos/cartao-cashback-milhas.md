@@ -3,7 +3,8 @@ title: "Cashback ou milhas: qual cartão vale mais a pena?"
 description: "Compare cartões com cashback e milhas, descubra se a anuidade compensa e veja qual opção devolve mais dinheiro no seu perfil."
 type: artigo
 cluster: cartao
-updated: "2026-01"
+date: "2026-01-09"
+updated: "2026-01-15"
 ---
 
 # Cashback ou Milhas: Qual Cartão Vale Mais a Pena?

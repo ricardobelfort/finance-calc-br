@@ -1,6 +1,8 @@
 ---
 title: "Política de Privacidade - Finance Calc BR"
 description: "Conheça nossa política de privacidade. Finance Calc BR não coleta dados pessoais e respeita sua privacidade."
+date: "2026-01-08"
+updated: "2026-01-15"
 ---
 
 # Política de Privacidade

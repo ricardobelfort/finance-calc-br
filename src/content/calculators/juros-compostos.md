@@ -1,8 +1,8 @@
 ---
 title: "Calculadora de Juros Compostos"
 description: "Simule como seu dinheiro cresce com juros compostos. Veja saldo final, juros ganhos e uma tabela mês a mês."
-image: "/assets/images/og-juros-compostos.png"
-imageAlt: "Calculadora de juros compostos com aportes mensais e evolução do saldo ao longo do tempo"
+date: "2026-01-12"
+updated: "2026-01-15"
 ---
 
 # Calculadora de Juros Compostos

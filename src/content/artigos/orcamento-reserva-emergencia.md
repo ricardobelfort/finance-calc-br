@@ -1,6 +1,8 @@
 ---
 title: "Reserva de Emergência: Quanto Guardar?"
 description: "3 meses? 6 meses? Quanto é ideal para ficar seguro sem afundar dinheiro."
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # Reserva de Emergência: Quanto Guardar?

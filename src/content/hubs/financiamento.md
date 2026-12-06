@@ -1,6 +1,8 @@
 ---
 title: "Guia de Financiamento - Finance Calc BR"
 description: "Aprenda tudo sobre financiamento, juros, tipos de amortização e como tomar melhores decisões financeiras."
+date: "2026-01-08"
+updated: "2026-01-17"
 ---
 
 # Guia Completo: Financiamento

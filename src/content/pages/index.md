@@ -1,9 +1,9 @@
 ---
 title: "Finance Calc BR - Calculadoras e Guias de Finanças Pessoais"
 description: "Ferramentas gratuitas para ajudar você a tomar melhores decisões financeiras: calculadora de financiamento vs à vista, juros do cartão, parcelamento e muito mais."
-image: "/assets/images/og-home.png"
-imageAlt: "Simuladores financeiros do Finance Calc BR mostrando juros, parcelas e comparações de custo"
 bodyClass: "home"
+date: "2026-01-08"
+updated: "2026-01-17"
 ---
 
 # Bem-vindo ao Finance Calc BR

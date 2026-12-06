@@ -1,6 +1,8 @@
 ---
 title: "Portabilidade de Crédito: Pague Menos"
 description: "Transferir seu empréstimo para banco com taxa menor. Como funciona e quanto você economiza."
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # Portabilidade de Crédito: Pague Menos

@@ -1,6 +1,8 @@
 ---
 title: "CDI, SELIC, IPCA: O Que Significa?"
 description: "As 3 taxas que definem toda rentabilidade do Brasil. Como funcionam e como afetam você."
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # CDI, SELIC, IPCA: As Taxas Mágicas

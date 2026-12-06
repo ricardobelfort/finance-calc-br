@@ -3,7 +3,8 @@ title: "Limite do cartão: quanto usar sem prejudicar seu score"
 description: "Descubra quanto do limite do cartão você pode usar sem derrubar seu score e quando o uso excessivo começa a virar risco financeiro."
 type: artigo
 cluster: cartao
-updated: "2026-01"
+date: "2026-01-09"
+updated: "2026-01-14"
 ---
 
 # Limite do cartão: quanto usar sem prejudicar seu score

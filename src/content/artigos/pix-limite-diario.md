@@ -1,6 +1,8 @@
 ---
 title: "Limite PIX Diário: Como Funciona, Quanto é e Como Aumentar"
 description: "Entenda os limites do PIX por banco, como aumentar limite diário, limite noturno e proteção contra fraude do Banco Central."
+date: "2026-01-17"
+updated: "2026-01-17"
 ---
 
 # Limite PIX Diário: Tudo Que Você Precisa Saber

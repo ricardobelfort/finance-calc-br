@@ -3,7 +3,8 @@ title: "Anuidade do cartão de crédito: vale a pena pagar?"
 description: "Descubra se a anuidade do seu cartão compensa. Compare cashback, milhas e benefícios e veja quando pedir isenção ou cancelar."
 type: artigo
 cluster: cartao
-updated: "2026-01"
+date: "2026-01-09"
+updated: "2026-01-15"
 ---
 
 # Anuidade do cartão de crédito: vale a pena pagar?

@@ -3,7 +3,8 @@ title: "Parcelamento da fatura: quando vale a pena e quando evitar"
 description: "Entenda quando parcelar a fatura do cartão pode ajudar e quando isso só prolonga sua dívida com juros."
 type: artigo
 cluster: cartao
-updated: "2026-01"
+date: "2026-01-09"
+updated: "2026-01-15"
 ---
 
 # Parcelamento de Fatura: Como Funciona e Quando Vale a Pena

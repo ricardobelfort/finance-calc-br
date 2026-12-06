@@ -1,6 +1,8 @@
 ---
 title: "Guia Completo PIX & Tributação - Finance Calc BR"
 description: "Aprenda tudo sobre PIX: como funciona, limites, segurança e as novas regras de tributação e fiscalização do Banco Central."
+date: "2026-01-17"
+updated: "2026-12-05"
 ---
 
 # Guia Completo: PIX & Tributação
@@ -15,7 +17,7 @@ Este hub reúne **tudo que você precisa saber** sobre PIX em linguagem simples 
 
 ### O Que é PIX?
 
-- **PIX**: Sigla para "Pagamento Instantâneo por Qualquer Hora"
+- **PIX**: nome do sistema de pagamentos instantâneos do Banco Central (não é sigla)
 - **Sistema de pagamento eletrônico** que permite transferências em segundos
 - Funciona **24 horas por dia, 7 dias por semana**, incluindo finais de semana e feriados
 - Criado pelo Banco Central em 2020
@@ -33,7 +35,7 @@ Entenda a mecânica por trás de cada transferência.
 - Chaves PIX: o que são e como configurar
 - Tipos de PIX (pessoa, débito, recorrente)
 - Segurança e proteção contra fraude
-- Por que é mais rápido que TED e DOC?
+- Por que é mais rápido que a TED?
 
 ---
 
@@ -89,13 +91,14 @@ Por que "fiscalização PIX" cresceu 450% em buscas?
 
 ## Tabela Rápida: PIX vs Outras Transferências
 
-| Característica   | PIX            | TED            | DOC            | Transferência Comum |
-| ---------------- | -------------- | -------------- | -------------- | ------------------- |
-| Tempo            | 1s             | 1h             | 1d             | 1-2 dias            |
-| Horário          | 24h            | 6h-22h         | 6h-22h         | 6h-22h              |
-| Custo (PF)       | Grátis         | Grátis         | Grátis         | Grátis              |
-| Precisa de dados | Chave PIX      | Conta bancária | Conta bancária | Agência/Conta       |
-| Disponível       | Qualquer banco | Banco          | Banco          | Banco               |
+| Característica   | PIX            | TED                               |
+| ---------------- | -------------- | --------------------------------- |
+| Tempo            | Segundos       | No mesmo dia                      |
+| Horário          | 24h, todo dia  | Dias úteis, em horário bancário   |
+| Custo (PF)       | Grátis         | Depende do banco                  |
+| Precisa de dados | Chave ou QR Code | Banco, agência e conta          |
+
+O DOC foi extinto pelos bancos em 2024.
 
 ---
 

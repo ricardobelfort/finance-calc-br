@@ -2,6 +2,8 @@
 title: "Calculadoras Financeiras Gratuitas | Finance Calc BR"
 description: "Simule juros do cartão, parcelamento, empréstimos e investimentos com calculadoras gratuitas. Compare cenários e tome decisões com base em números reais."
 type: hub
+date: "2026-01-12"
+updated: "2026-01-15"
 ---
 
 # Calculadoras Financeiras

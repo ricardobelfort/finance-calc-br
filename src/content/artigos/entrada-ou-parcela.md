@@ -1,6 +1,8 @@
 ---
 title: "Vale a Pena Pagar Entrada? Análise Completa"
 description: "Descubra quando faz sentido pagar uma entrada grande, uma entrada pequena ou nenhuma entrada. Análise matemática simples."
+date: "2026-01-08"
+updated: "2026-01-08"
 ---
 
 # Vale a Pena Pagar Entrada? Estratégia Completa

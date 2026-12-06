@@ -1,6 +1,8 @@
 ---
 title: "Dívida Bola de Neve: Como Escapar"
 description: "Múltiplos empréstimos acumulados crescendo. Estratégias para organizar, negociar e sair."
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # Dívida Bola de Neve: Como Escapar

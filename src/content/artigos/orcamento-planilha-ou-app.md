@@ -1,6 +1,8 @@
 ---
 title: "Planilha ou App: Qual Escolher Para Orçamento?"
 description: "Excel, Google Sheets, Organizze, Guiabolso. Comparação das ferramentas para rastrear gastos."
+date: "2026-01-09"
+updated: "2026-01-09"
 ---
 
 # Planilha ou App: Qual Ferramenta de Orçamento?

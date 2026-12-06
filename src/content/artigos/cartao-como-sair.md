@@ -3,7 +3,8 @@ title: "Como sair da dívida do cartão de crédito em 4 passos"
 description: "Um guia prático para sair do rotativo, parar de pagar juros e quitar a dívida do cartão da forma mais barata possível."
 type: artigo
 cluster: cartao
-updated: "2026-01"
+date: "2026-01-09"
+updated: "2026-01-15"
 ---
 
 # Como sair da dívida do cartão de crédito
