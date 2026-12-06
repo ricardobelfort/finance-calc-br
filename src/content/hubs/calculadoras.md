@@ -3,7 +3,7 @@ title: "Calculadoras Financeiras Gratuitas | Finance Calc BR"
 description: "Simule juros do cartão, parcelamento, empréstimos e investimentos com calculadoras gratuitas. Compare cenários e tome decisões com base em números reais."
 type: hub
 date: "2026-01-12"
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
 # Calculadoras Financeiras
@@ -20,6 +20,9 @@ Se você está com uma dúvida agora, comece por estas:
 
 - 💼 **[Salário Líquido 2026](/calculadoras/salario-liquido)**  
   Veja quanto sobra do salário após INSS e IR, já com a isenção até R$ 5 mil.
+
+- 🧾 **[Imposto de Renda Mensal 2026](/calculadoras/imposto-de-renda-mensal)** e **[Anual (declaração 2027)](/calculadoras/imposto-de-renda-anual)**  
+  Veja o IR retido no salário e simule a declaração, com a redução da Lei 15.270/2025.
 
 - 💳 **[Juros do Cartão (Rotativo)](/calculadoras/juros-cartao-rotativo)**  
   Simule como o rotativo e o pagamento mínimo fazem a dívida crescer.

@@ -36,6 +36,8 @@
 
     // trabalho
     'salario-liquido': '/assets/js/calc/salario-liquido.js',
+    'imposto-renda-mensal': '/assets/js/calc/imposto-renda.js',
+    'imposto-renda-anual': '/assets/js/calc/imposto-renda.js',
   };
 
   // Track por src para garantir "load 1x"

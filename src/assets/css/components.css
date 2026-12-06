@@ -400,6 +400,11 @@ details[open] > *:last-child {
   border-bottom: none;
 }
 
+/* Resultado principal da calculadora: primeiro da lista e em destaque */
+.result-item-main .result-value {
+  font-size: var(--font-size-2xl);
+}
+
 .result-label {
   font-weight: 600;
   color: var(--color-text-light);

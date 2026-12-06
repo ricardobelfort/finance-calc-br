@@ -71,10 +71,8 @@
 
   function render(container) {
     container.innerHTML = `
-      <section class="calculator">
-        <div class="calculator-title">Calculadora de Salário Líquido 2026</div>
-
-        <div class="calculator-grid">
+      <form class="calculator" aria-label="Calculadora de Salário Líquido 2026" novalidate>
+                <div class="calculator-grid">
           <div class="calculator-group">
             <label for="sl_bruto">Salário bruto (R$)</label>
             <input id="sl_bruto" inputmode="decimal" placeholder="Ex: 4.500,00" />
@@ -97,11 +95,11 @@
         </div>
 
         <div class="calculator-controls">
-          <button class="btn btn-primary" id="sl_calc">Calcular</button>
-          <button class="btn btn-secondary" id="sl_reset">Limpar</button>
+          <button type="submit" class="btn btn-primary" id="sl_calc">Calcular</button>
+          <button type="button" class="btn btn-secondary" id="sl_reset">Limpar</button>
         </div>
 
-        <div class="calculator-results" id="sl_results">
+        <div role="status" aria-live="polite"><div class="calculator-results" id="sl_results">
           <div class="result-item">
             <span class="result-label">INSS</span>
             <span class="result-value" id="sl_inss">—</span>
@@ -119,8 +117,8 @@
             <span class="result-value" id="sl_liquido">—</span>
           </div>
           <div class="result-recommendation" id="sl_reco"></div>
-        </div>
-      </section>
+        </div></div>
+      </form>
     `;
 
     const $ = (id) => container.querySelector(id);
@@ -169,7 +167,10 @@
       $("#sl_reco").innerHTML = "";
     }
 
-    $("#sl_calc").addEventListener("click", calc);
+    $("form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      calc();
+    });
     $("#sl_reset").addEventListener("click", reset);
   }
 
