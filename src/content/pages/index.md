@@ -3,7 +3,7 @@ title: "Finance Calc BR - Calculadoras e Guias de Finanças Pessoais"
 description: "Ferramentas gratuitas para ajudar você a tomar melhores decisões financeiras: calculadora de financiamento vs à vista, juros do cartão, parcelamento e muito mais."
 bodyClass: "home"
 date: "2026-01-08"
-updated: "2026-01-17"
+updated: "2026-12-05"
 ---
 
 # Bem-vindo ao Finance Calc BR
@@ -50,6 +50,7 @@ Essas práticas simples reduzem erros comuns e ajudam a economizar dinheiro ao l
 
 ### 💳 Cartão de crédito
 
+- [Salário líquido 2026 (com isenção de IR até R$ 5 mil)](/calculadoras/salario-liquido)
 - [Juros do rotativo](/calculadoras/juros-cartao-rotativo)
 - [Parcelar fatura vs pagar tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)
 

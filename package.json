@@ -6,7 +6,8 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "npm run build && npx http-server public -p 3000 -g",
-    "start": "npx http-server public -p 3000 -g"
+    "start": "npx http-server public -p 3000 -g",
+    "test": "node scripts/test-calculators.mjs"
   },
   "keywords": [
     "finance",
