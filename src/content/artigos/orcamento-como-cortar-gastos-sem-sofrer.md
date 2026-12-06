@@ -2,7 +2,7 @@
 title: "Como Cortar Gastos Sem Sofrer: 10 Dicas Práticas"
 description: "Estratégias reais para economizar. Negocie, cancele ou substitua, sem abrir mão de tudo."
 date: "2026-01-09"
-updated: "2026-01-15"
+updated: "2026-12-06"
 ---
 
 # Como Cortar Gastos Sem Sofrer
@@ -154,7 +154,7 @@ Não é cancelar, é otimizar.
 
 ## Estratégia: 80-20
 
-80% dos cortes vêm de 20% dos gastos.
+Na maioria dos orçamentos, poucos itens pesam muito. Esse padrão é conhecido como princípio de Pareto (a regra 80/20), uma observação geral, não uma medida exata.
 
 Foco em:
 
@@ -162,7 +162,7 @@ Foco em:
 2. Carro (segundo maior)
 3. Financiamento/Dívida (terceiro)
 
-Essas 3 representam 50-70% do gasto.
+Juntas, costumam ser a maior parte do orçamento de muita gente.
 
 Se mexer nelas, corta de verdade.
 
@@ -196,7 +196,7 @@ Cancela essa semana.
 
 Ligue e peça desconto.
 
-30% chance de conseguir.
+Nem sempre funciona, mas custa só uma ligação.
 
 **Economia potencial:** R$100-200/mês
 

@@ -2,7 +2,7 @@
 title: "Quanto Comprometer Com Despesas Fixas?"
 description: "Aluguel, financiamento, parcelas. Qual é o máximo seguro sem apertar?"
 date: "2026-01-09"
-updated: "2026-01-09"
+updated: "2026-12-06"
 ---
 
 # Quanto Comprometer Com Despesas Fixas?
@@ -25,6 +25,8 @@ Tá ok? Ou tá apertado?
 ### Como Funciona
 
 **Despesa fixas ≤ 30% da renda**
+
+(É uma referência prática de planejamento pessoal, não uma regra oficial. Em renda baixa ou aluguel caro, muita gente passa disso.)
 
 Renda: R$3.000
 30%: R$900

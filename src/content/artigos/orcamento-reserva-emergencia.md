@@ -2,7 +2,7 @@
 title: "Reserva de Emergência: Quanto Guardar?"
 description: "3 meses? 6 meses? Quanto é ideal para ficar seguro sem afundar dinheiro."
 date: "2026-01-09"
-updated: "2026-01-09"
+updated: "2026-12-06"
 ---
 
 # Reserva de Emergência: Quanto Guardar?
@@ -161,13 +161,13 @@ Se pode guardar R$500/mês: 12 meses (1 ano)
 Pros:
 
 - Acessível
-- Rápido sacar (1-2 dias)
-- FDIC protegido até R$250k
+- Saque a qualquer momento, com liquidez diária
+- Protegida pelo FGC até R$ 250 mil por CPF e por instituição
 
 Contras:
 
-- Rende muito pouco (0.5%/ano)
-- Inflação devora
+- Com a Selic em 13,75% ao ano (dez/2026), rende cerca de 0,5% ao mês mais a TR, perto de 8% ao ano, bem abaixo de um CDB que paga o CDI
+- A inflação pode corroer parte do ganho
 
 **Verdict:** OK para começar, mas depois migra.
 
@@ -175,14 +175,13 @@ Contras:
 
 Pros:
 
-- Rende melhor (4-6%/ano)
-- Rápido sacar (1-2 dias, alguns)
-- FDIC protegido
+- Um CDB com liquidez diária que paga 100% do CDI rende perto da Selic (cerca de 13,65% ao ano antes do imposto de renda)
+- Protegido pelo FGC até R$ 250 mil por CPF e por instituição
 
 Contras:
 
-- Precisa de mínimo inicial
-- Poucos conseguem sacar em 1 dia
+- Alguns têm valor mínimo inicial
+- Só serve para reserva se tiver liquidez diária; confira antes de aplicar
 
 **Verdict:** Melhor que poupança.
 
@@ -275,7 +274,7 @@ R: Sim. Se conseguir emprego em 2 meses, sobra vira investimento.
 
 **P: Posso considerar FGTS como reserva?**
 
-R: Não. FGTS é do governo, você não acessa quando quer. Sua reserva é só sua.
+R: Não. O FGTS é seu, mas só pode ser sacado em situações previstas em lei, como demissão sem justa causa, compra da casa própria ou aposentadoria. Não serve para um imprevisto qualquer, então sua reserva precisa estar em outro lugar.
 
 **P: Quanto tempo para montar reserva ideal?**
 

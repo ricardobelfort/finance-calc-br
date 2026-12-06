@@ -1,8 +1,8 @@
 ---
 title: "Planilha ou App: Qual Escolher Para Orçamento?"
-description: "Excel, Google Sheets, Organizze, Guiabolso. Comparação das ferramentas para rastrear gastos."
+description: "Excel, Google Sheets, Organizze e apps de banco. Comparação das ferramentas para rastrear gastos."
 date: "2026-01-09"
-updated: "2026-01-09"
+updated: "2026-12-06"
 ---
 
 # Planilha ou App: Qual Ferramenta de Orçamento?
@@ -12,7 +12,7 @@ Você precisa rastrear gastos.
 Opções:
 
 1. Excel / Google Sheets
-2. App especializado (Organizze, Guiabolso, etc)
+2. App especializado (Organizze, Mobills, etc)
 3. Papel e caneta
 
 Qual escolher?
@@ -81,7 +81,7 @@ App popular no Brasil.
 
 ### Desvantagens
 
-✗ Pago (R$20-30/mês ou R$200/ano)
+✗ A versão completa é paga
 ✗ Conta integração com banco nem sempre funciona
 ✗ Vêndedor de seguros (oferece seguros, pode ficar incômodo)
 
@@ -91,31 +91,29 @@ Quem quer algo pronto, usa app no celular, não se importa pagar pouco.
 
 ### Preço
 
-Lite: Grátis (básico)
-Premium: R$299/ano ou R$29.90/mês
+Há versão gratuita básica e plano pago. Confira os preços atuais no site ou na loja de aplicativos antes de assinar.
 
 ---
 
-## Opção 4: Guiabolso
+## Opção 4: Painel do seu banco ou do Open Finance
 
-Outro app popular.
+Vários bancos e carteiras digitais mostram seus gastos por categoria dentro do próprio app, sem custo.
 
 ### Vantagens
 
-✓ Sincroniza com maioria dos bancos
-✓ Importa transações automaticamente
-✓ Interface mobile ótima
-✓ Freemium (usa sem pagar)
+✓ Grátis e já instalado
+✓ Importa as transações automaticamente
+✓ Alguns trazem dados de outros bancos pelo Open Finance, com a sua autorização
 
 ### Desvantagens
 
-✗ Versão paga é cara (R$20-30/mês)
-✗ Coleta dados para vender (banco de dados)
-✗ Às vezes bugs
+✗ Só enxerga o que passa pelo banco (dinheiro em espécie fica de fora)
+✗ As categorias nem sempre são as suas
+✗ Compartilhar dados exige consentimento, então leia o que está autorizando
 
 ### Melhor Para
 
-Quem quer automático, não se importa com privacidade, gosta de mobile.
+Quem quer algo automático, sem pagar.
 
 ---
 
@@ -171,7 +169,7 @@ Ninguém realmente. Mas algumas pessoas fazem por ser tátil.
 | ------------- | ----------- | ----------- | -------- | -------------- |
 | Google Sheets | Grátis      | Não         | Sim      | Controlar tudo |
 | Organizze     | Pago        | Parcial     | Sim      | Interface boa  |
-| Guiabolso     | Grátis/Pago | Sim         | Sim      | Preguiçoso     |
+| App do banco  | Grátis      | Sim         | Sim      | Preguiçoso     |
 | Nubank App    | Grátis      | Sim         | Sim      | Usuário Nubank |
 | Papel         | Grátis      | Não         | N/A      | Ninguém        |
 
@@ -187,15 +185,15 @@ Simples, funciona, customizável.
 
 ### Se Quer Automático
 
-Guiabolso versão grátis.
+O painel de gastos do app do seu banco.
 
-Integra com banco, não precisa pensar.
+Já importa as transações, não precisa pensar.
 
 ### Se Pode Pagar
 
-Organizze Premium ou Guiabolso Premium.
+Organizze Premium ou outro app pago de que você goste.
 
-Valem a pena (R$20-30/mês = R$2-3 por dia).
+Valem a pena só se você usar de verdade; compare o preço com o que ele ajuda a economizar.
 
 ---
 
@@ -217,7 +215,7 @@ R: Google Sheets (você controla). Apps compartilham dados.
 
 **P: Qual tem melhor relatório?**
 
-R: Organizze e Guiabolso têm relatórios bonitinhos.
+R: Os apps pagos, como o Organizze, costumam ter relatórios mais completos.
 
 **P: Posso usar 2 simultaneamente?**
 
@@ -235,4 +233,4 @@ R: Ferramenta nenhuma ajuda. O problema é disciplina, não a ferramenta.
 - [Como Cortar Gastos](/orcamento/como-cortar-gastos-sem-sofrer)
 - [Orçamento Pessoal](/orcamento)
 
-**Próximo passo:** Escolhe Google Sheets (se quer grátis e control) ou Guiabolso (se quer automático). Começa a rastrear HOJE. Apenas começa.
+**Próximo passo:** Escolhe Google Sheets (se quer grátis e control) ou o painel do seu banco (se quer automático). Começa a rastrear HOJE. Apenas começa.

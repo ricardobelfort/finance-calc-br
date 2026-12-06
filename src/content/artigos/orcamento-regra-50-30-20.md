@@ -2,7 +2,7 @@
 title: "Regra 50-30-20: Como Começar a Budgetar"
 description: "O orçamento mais fácil do mundo. 50% necessidades, 30% desejos, 20% investimento."
 date: "2026-01-09"
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
 # Regra 50-30-20: Orçamento Para Iniciantes
@@ -43,9 +43,9 @@ Poupança, CDB, Tesouro, fundo de emergência. Futuro.
 
 ### 50% Necessidades é Realista
 
-Maioria dos brasileiros gasta 50-60% em necessidades.
+Para muita gente, necessidades como moradia, comida e transporte ficam entre 50% e 60% da renda, mas isso varia muito (não é um dado oficial).
 
-Então 50% é baseline viável.
+Por isso 50% é um ponto de partida, e não uma regra rígida.
 
 Alguns com renda baixa precisam 60-70%.
 
@@ -63,9 +63,7 @@ Mas também força disciplina (não é 50%).
 
 ### 20% Investimento é Futuro
 
-R$600/mês em 30 anos = R$216.000 com juros.
-
-Que vira aposentadoria decente.
+R$ 600 por mês durante 30 anos são R$ 216.000 guardados. Com rendimento, esse valor cresce: a 0,7% ao mês (hipotético, cerca de 8,7% ao ano), chegaria perto de R$ 970 mil. Veja [juros compostos](/investimentos/juros-compostos).
 
 ---
 
