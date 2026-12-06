@@ -110,7 +110,7 @@
       v.dependentes = Math.floor(v.dependentes || 0);
       calculated = true;
       results.classList.add("show");
-      results.innerHTML = v.rendimento > 0 ? show(v) : '<div class="result-recommendation">⚠️ Informe o rendimento para calcular.</div>';
+      results.innerHTML = v.rendimento > 0 ? show(v) : '<div class="result-recommendation">Informe o rendimento para calcular.</div>';
     }
 
     $("form").addEventListener("submit", (e) => {
@@ -150,11 +150,11 @@
         const r = calcMensal(v);
         let msg;
         if (r.reducao > 0) {
-          msg = `✅ A redução de 2026 abateu <strong>${formatBRL(r.reducao)}</strong> do imposto${r.ir === 0 ? " e você ficou isento" : ""}.`;
+          msg = `A redução de 2026 abateu <strong>${formatBRL(r.reducao)}</strong> do imposto${r.ir === 0 ? " e você ficou isento" : ""}.`;
         } else if (r.irTabela === 0) {
-          msg = "✅ Sua base de cálculo está na faixa de isenção da tabela.";
+          msg = "Sua base de cálculo está na faixa de isenção da tabela.";
         } else {
-          msg = "ℹ️ Acima de R$ 7.350 de rendimento mensal não há redução: vale a tabela progressiva normal.";
+          msg = "Acima de R$ 7.350 de rendimento mensal não há redução: vale a tabela progressiva normal.";
         }
         return (
           item("Imposto de Renda a pagar", formatBRL(r.ir), true) +

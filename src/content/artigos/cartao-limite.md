@@ -42,10 +42,10 @@ Isso é:
 
 | Uso do limite | Como o banco vê |
 | ------------- | --------------- |
-| Até 30%       | ✅ Excelente    |
-| 30% a 50%     | ⚠️ Aceitável    |
-| 50% a 70%     | 🔴 Alerta       |
-| Acima de 70%  | 🚨 Risco alto   |
+| Até 30%       | Excelente    |
+| 30% a 50%     | Aceitável    |
+| 50% a 70%     | Alerta       |
+| Acima de 70%  | Risco alto   |
 
 Quando você passa de 50%, seu score tende a cair.
 
@@ -60,7 +60,7 @@ Quando você estoura o limite:
 - Seu score sofre
 - Seu limite dificilmente aumenta
 
-> ⚠️ Usar todo o limite é um dos maiores bloqueadores de aumento de crédito no Brasil.
+> Usar todo o limite é um dos maiores bloqueadores de aumento de crédito no Brasil.
 
 ---
 
@@ -79,11 +79,11 @@ Mesmo pagando tudo em dia, usar quase tudo **derruba sua imagem financeira**.
 
 ---
 
-## 🔢 Simule o impacto do seu limite
+## Simule o impacto do seu limite
 
 Você pode ver isso na prática usando:
 
-👉 **[Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)**
+**[Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)**
 
 Ela mostra:
 
@@ -98,7 +98,7 @@ Muita gente comete esse erro:
 
 > “Tenho R$ 10.000 de limite, posso gastar.”
 
-❌ Errado.  
+Errado.  
 Limite não é dinheiro seu — é dinheiro **caro do banco**.
 
 Se você usa muito, você:
@@ -163,10 +163,10 @@ Normalmente entre 3 e 6 meses de bom comportamento financeiro.
 
 Esses temas se conectam diretamente ao uso do limite:
 
-- 🔴 Juros do cartão rotativo
-- 💳 Pagamento mínimo
-- 📊 Parcelamento da fatura
-- 💰 Orçamento pessoal
-- 📈 Investimentos
+- Juros do cartão rotativo
+- Pagamento mínimo
+- Parcelamento da fatura
+- Orçamento pessoal
+- Investimentos
 
 Esses conteúdos formam o **cluster Cartão**, que conecta o uso do cartão ao seu **orçamento, empréstimos e investimentos**.

@@ -14,9 +14,9 @@ updated: "2026-01-15"
 **Cashback** devolve dinheiro direto e é simples de usar.  
 **Milhas** podem valer mais, mas só compensam se você viaja e aproveita promoções.
 
-👉 Compare **se sua anuidade vale a pena** com a **[Calculadora de Cashback vs Milhas](/calculadoras/cashback-milhas)**.
+Compare **se sua anuidade vale a pena** com a **[Calculadora de Cashback vs Milhas](/calculadoras/cashback-milhas)**.
 
-> ✅ Atualizado em **Janeiro de 2026**. Conteúdo educativo (não é recomendação individual).
+> Atualizado em **Janeiro de 2026**. Conteúdo educativo (não é recomendação individual).
 
 ---
 
@@ -36,7 +36,7 @@ O cashback pode aparecer como:
 - saldo na conta
 - crédito para compras
 
-✅ É transparente: você vê o valor em reais.
+É transparente: você vê o valor em reais.
 
 ---
 
@@ -48,7 +48,7 @@ Milhas (ou pontos) são créditos que você acumula para trocar por:
 - produtos
 - upgrades
 
-⚠️ O “valor em reais” das milhas **não é fixo**. Ele muda conforme:
+O “valor em reais” das milhas **não é fixo**. Ele muda conforme:
 
 - companhia/programa
 - disponibilidade
@@ -61,9 +61,9 @@ Milhas (ou pontos) são créditos que você acumula para trocar por:
 
 | Critério          | Cashback         | Milhas                       |
 | ----------------- | ---------------- | ---------------------------- |
-| Facilidade        | ✅ Muito fácil   | ⚠️ Exige estratégia          |
-| Transparência     | ✅ Em R$         | ⚠️ Valor varia               |
-| Risco de “perder” | ✅ Baixo         | ⚠️ Pode expirar/desvalorizar |
+| Facilidade        | Muito fácil   | Exige estratégia          |
+| Transparência     | Em R$         | Valor varia               |
+| Risco de “perder” | Baixo         | Pode expirar/desvalorizar |
 | Melhor para       | Brasileiro comum | Quem viaja e otimiza         |
 
 ---
@@ -79,7 +79,7 @@ Porque o marketing foca em “ganhar passagens”, mas não mostra:
 - risco de expirar
 - desvalorização
 
-> 🔴 Se você paga juros, **qualquer benefício vira prejuízo**.
+> Se você paga juros, **qualquer benefício vira prejuízo**.
 
 Se você já caiu nisso, veja:
 
@@ -97,7 +97,7 @@ Milhas tendem a fazer mais sentido quando você:
 - aproveita bônus de transferência
 - resgata em datas/rotas com bom custo-benefício
 
-✅ Se você não quer complicação, cashback costuma ganhar.
+Se você não quer complicação, cashback costuma ganhar.
 
 ---
 
@@ -105,7 +105,7 @@ Milhas tendem a fazer mais sentido quando você:
 
 Você não precisa “achar”: dá para calcular.
 
-👉 **[Calculadora de Cashback vs Milhas](/calculadoras/cashback-milhas)**  
+**[Calculadora de Cashback vs Milhas](/calculadoras/cashback-milhas)**  
 Ela compara:
 
 - retorno anual do cashback
@@ -121,20 +121,20 @@ Um erro comum: o cartão “premium” dá mais pontos… mas a anuidade come o 
 
 | Cenário                                       | Resultado     |
 | --------------------------------------------- | ------------- |
-| Cashback R$ 300/ano e anuidade R$ 0           | ✅ lucro real |
-| Milhas “valem” R$ 400/ano e anuidade R$ 800   | 🔴 prejuízo   |
-| Milhas “valem” R$ 1.500/ano e anuidade R$ 800 | ✅ pode valer |
+| Cashback R$ 300/ano e anuidade R$ 0           | lucro real |
+| Milhas “valem” R$ 400/ano e anuidade R$ 800   | prejuízo   |
+| Milhas “valem” R$ 1.500/ano e anuidade R$ 800 | pode valer |
 
-> ⚠️ A conta final é: **benefício em R$ − anuidade**.
+> A conta final é: **benefício em R$ − anuidade**.
 
 ---
 
 ## Checklist rápido: escolha sem erro
 
-- ✅ Prefira **cashback** se você quer simplicidade e previsibilidade
-- ✅ Prefira **milhas** se você viaja e sabe resgatar bem
-- ⚠️ Evite qualquer cartão se você entra no **rotativo**
-- ⚠️ Se usa muito limite, corrija isso: **[quanto usar do limite](/cartao/limite)**
+- Prefira **cashback** se você quer simplicidade e previsibilidade
+- Prefira **milhas** se você viaja e sabe resgatar bem
+- Evite qualquer cartão se você entra no **rotativo**
+- Se usa muito limite, corrija isso: **[quanto usar do limite](/cartao/limite)**
 
 ---
 
@@ -178,9 +178,9 @@ Só se você mantiver o orçamento em dia e a troca não aumentar gastos nem cri
 
 ## Continue dominando seu cartão
 
-- 💳 **[Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)**
-- 🔴 **[Rotativo: como funciona e como sair](/cartao/rotativo)**
-- 💸 **[Pagar o mínimo: por que vira uma bola de neve](/cartao/pagar-minimo)**
-- 📊 **[Parcelamento da fatura: quando vale a pena](/cartao/parcelamento-fatura)**
+- **[Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)**
+- **[Rotativo: como funciona e como sair](/cartao/rotativo)**
+- **[Pagar o mínimo: por que vira uma bola de neve](/cartao/pagar-minimo)**
+- **[Parcelamento da fatura: quando vale a pena](/cartao/parcelamento-fatura)**
 
 Esses conteúdos formam o **cluster Cartão**, que conecta o uso do cartão ao seu **orçamento**, **empréstimos** e **investimentos**.

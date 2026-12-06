@@ -96,7 +96,7 @@
         api.render(el);
       } catch (e) {
         console.error('[calculator-loader] erro ao renderizar', key, e);
-        showError(el, `❌ Erro ao renderizar a calculadora <strong>${key}</strong>.`);
+        showError(el, `Erro ao renderizar a calculadora <strong>${key}</strong>.`);
       }
     } else {
       // Padrão legado: não fazemos nada aqui
@@ -116,7 +116,7 @@
       placeholders.forEach((el) => {
         const k = (el.getAttribute('data-calculator') || '').trim();
         if (k && missing.includes(k)) {
-          showError(el, `⚠️ Calculadora não mapeada: <strong>${k}</strong>.`);
+          showError(el, `Calculadora não mapeada: <strong>${k}</strong>.`);
         }
       });
     }

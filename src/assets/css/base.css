@@ -246,7 +246,7 @@ pre code {
   border-radius: 0;
 }
 
-/* ✅ Blockquote mais “callout” (melhor leitura p/ 🔴⚠️✅) */
+/* Blockquote mais “callout” (melhor leitura) */
 blockquote {
   border: 1px solid color-mix(in srgb, var(--color-primary) 35%, var(--color-border));
   background-color: color-mix(in srgb, var(--color-primary) 6%, var(--color-bg-secondary));

@@ -11,11 +11,11 @@ updated: "2026-01-14"
 
 **Resumo rápido:** parcelar no cartão só faz sentido se **não houver juros** ou se o custo total for menor que outras opções.  
 Se houver juros, você provavelmente está pagando caro sem perceber.  
-👉 Antes de aceitar, compare na **[calculadora de Parcelar Fatura vs Pagar Tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)**.
+Antes de aceitar, compare na **[calculadora de Parcelar Fatura vs Pagar Tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)**.
 
 ---
 
-## O erro que quase todo mundo comete ⚠️
+## O erro que quase todo mundo comete
 
 Na loja, o vendedor diz:
 
@@ -24,7 +24,7 @@ Na loja, o vendedor diz:
 Seu cérebro pensa em **R$ 180**.  
 O banco pensa em **R$ 2.160 no total**.
 
-🔴 É aí que você perde dinheiro sem perceber.
+É aí que você perde dinheiro sem perceber.
 
 ---
 
@@ -42,7 +42,7 @@ Use esta lista **toda vez** que alguém te oferecer parcelamento:
 
 ---
 
-## O maior risco: virar dívida de cartão 🔴
+## O maior risco: virar dívida de cartão
 
 Parcelar no cartão **só funciona** se você pagar a **fatura inteira todo mês**.
 
@@ -54,11 +54,11 @@ Se você entra no rotativo:
 > “Parcelar e depois pagar o mínimo é como colocar gasolina no fogo.”
 
 Antes de decidir, veja o impacto real aqui:
-👉 **[Simular juros do cartão](/calculadoras/juros-cartao-rotativo)**
+**[Simular juros do cartão](/calculadoras/juros-cartao-rotativo)**
 
 ---
 
-## Quando parcelar pode fazer sentido ✅
+## Quando parcelar pode fazer sentido
 
 Parcelar não é sempre ruim. Ele pode ser útil quando:
 
@@ -72,7 +72,7 @@ Você compra algo por R$ 1.200 em 12x sem juros.
 Se esse dinheiro estiver rendendo mais que 0%, parcelar pode ser melhor.
 
 Compare no detalhe:
-👉 **[Financiar vs À Vista](/calculadoras/finance-vs-vista)**
+**[Financiar vs À Vista](/calculadoras/finance-vs-vista)**
 
 ---
 
@@ -85,7 +85,7 @@ Não olhe para a parcela. Olhe para:
 - Impacto no seu orçamento
 
 Compare os dois cenários reais:
-👉 **[Parcelar a fatura ou pagar tudo?](/calculadoras/parcelar-fatura-vs-pagar-tudo)**
+**[Parcelar a fatura ou pagar tudo?](/calculadoras/parcelar-fatura-vs-pagar-tudo)**
 
 ---
 
@@ -93,10 +93,10 @@ Compare os dois cenários reais:
 
 | Situação                           | Risco financeiro |
 | ---------------------------------- | ---------------- |
-| Parcelado sem juros + fatura cheia | 🟢 Baixo         |
-| Parcelado com juros                | 🔴 Alto          |
-| Parcelado + pagamento mínimo       | 🔴 Muito alto    |
-| Parcelado sem controle de gastos   | 🔴 Perigoso      |
+| Parcelado sem juros + fatura cheia | Baixo         |
+| Parcelado com juros                | Alto          |
+| Parcelado + pagamento mínimo       | Muito alto    |
+| Parcelado sem controle de gastos   | Perigoso      |
 
 ---
 
@@ -118,7 +118,7 @@ De repente:
 Esse é o caminho para perder o controle.
 
 Para evitar isso:
-👉 Veja o **[Guia de Orçamento](/orcamento)**
+Veja o **[Guia de Orçamento](/orcamento)**
 
 ---
 
@@ -156,7 +156,7 @@ Esses conteúdos formam o **cluster Cartão**, que conecta:
 - Empréstimos
 - Investimentos
 
-👉 Continue no **[Guia de Cartão de Crédito](/cartao)**  
-👉 Veja como sair das dívidas em **[Como sair do rotativo](/cartao/como-sair)**  
-👉 Entenda os juros em **[Por que o cartão é tão caro?](/cartao/juros-por-que-tao-alto)**  
-👉 Compare benefícios em **[Cashback vs Milhas](/cartao/cashback-milhas)**
+Continue no **[Guia de Cartão de Crédito](/cartao)**  
+Veja como sair das dívidas em **[Como sair do rotativo](/cartao/como-sair)**  
+Entenda os juros em **[Por que o cartão é tão caro?](/cartao/juros-por-que-tao-alto)**  
+Compare benefícios em **[Cashback vs Milhas](/cartao/cashback-milhas)**

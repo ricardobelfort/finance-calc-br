@@ -11,11 +11,11 @@ updated: "2026-01-15"
 
 **Resumo rápido:**  
 Quando você não paga o valor total da fatura, o saldo entra no **crédito rotativo** e passa a crescer com os **juros mais altos do Brasil**. Isso pode transformar uma dívida pequena em uma bola de neve em poucos meses.  
-👉 Veja aqui como calcular o impacto no seu bolso usando nossa **Calculadora de Juros do Cartão Rotativo**.
+Veja aqui como calcular o impacto no seu bolso usando nossa **Calculadora de Juros do Cartão Rotativo**.
 
 ---
 
-## 🔴 O que é o crédito rotativo?
+## O que é o crédito rotativo?
 
 O **crédito rotativo** acontece quando você paga **menos que o valor total da fatura** do cartão.
 
@@ -23,11 +23,11 @@ O banco permite que você continue devendo aquele valor, mas cobra **juros altí
 
 Na prática, você está pegando um empréstimo automático do banco — sem perceber.
 
-> ⚠️ É como financiar sua fatura com o crédito mais caro disponível no Brasil.
+> É como financiar sua fatura com o crédito mais caro disponível no Brasil.
 
 ---
 
-## 📊 Quanto custam os juros do rotativo?
+## Quanto custam os juros do rotativo?
 
 Veja a diferença entre as formas de pagamento:
 
@@ -35,13 +35,13 @@ Veja a diferença entre as formas de pagamento:
 | ------------------ | ---------------- | ------------------------------ |
 | À vista            | 0%               | Você paga tudo e não deve nada |
 | Parcelamento       | 6% a 9% ao mês   | O banco divide a dívida        |
-| 🔴 Rotativo        | 12% a 15% ao mês | A dívida explode rapidamente   |
+| Rotativo        | 12% a 15% ao mês | A dívida explode rapidamente   |
 
-> 🔥 O rotativo custa mais que cheque especial, empréstimo pessoal e financiamentos.
+> O rotativo custa mais que cheque especial, empréstimo pessoal e financiamentos.
 
 ---
 
-## 💥 O que acontece quando você paga só o mínimo?
+## O que acontece quando você paga só o mínimo?
 
 Quando você paga apenas o mínimo da fatura:
 
@@ -49,15 +49,15 @@ Quando você paga apenas o mínimo da fatura:
 - O saldo devedor **quase não diminui**
 - No mês seguinte, os juros são calculados sobre um valor ainda maior
 
-> 🧨 É assim que R$ 2.000 viram R$ 5.000 sem você perceber.
+> É assim que R$ 2.000 viram R$ 5.000 sem você perceber.
 
 ---
 
-## 🧮 Simule o impacto real no seu cartão
+## Simule o impacto real no seu cartão
 
 Antes de decidir pagar o mínimo, veja quanto isso vai custar de verdade:
 
-👉 **Use agora:** [Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)
+**Use agora:** [Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)
 
 Nela você pode simular:
 
@@ -67,7 +67,7 @@ Nela você pode simular:
 
 ---
 
-## 🧯 Como sair do rotativo em 3 passos
+## Como sair do rotativo em 3 passos
 
 Se você já caiu nessa armadilha, siga este plano:
 
@@ -80,27 +80,27 @@ Não faça novas compras no cartão até regularizar a fatura.
 Entre em **parcelamento de fatura** ou faça um **empréstimo pessoal** com juros menores.
 
 Veja:
-👉 [Empréstimos: como escolher o mais barato](/emprestimos)
+[Empréstimos: como escolher o mais barato](/emprestimos)
 
 ### 3️⃣ Ajuste seu orçamento
 
 Se a fatura está sempre estourando, o problema é estrutural.
 
-👉 [Orçamento: como cortar gastos sem sofrer](/orcamento/como-cortar-gastos-sem-sofrer)
+[Orçamento: como cortar gastos sem sofrer](/orcamento/como-cortar-gastos-sem-sofrer)
 
 ---
 
-## 📈 E depois que sobrar dinheiro?
+## E depois que sobrar dinheiro?
 
 Parar de pagar juros libera dinheiro todo mês.
 
 O próximo passo inteligente é montar uma reserva:
 
-👉 [Investimentos: reserva de emergência](/orcamento/reserva-emergencia)
+[Investimentos: reserva de emergência](/orcamento/reserva-emergencia)
 
 ---
 
-## ❓ Perguntas frequentes sobre o rotativo
+## Perguntas frequentes sobre o rotativo
 
 <details>
 <summary>O rotativo do cartão é ilegal?</summary>
@@ -119,7 +119,7 @@ Não. Na maioria dos casos, você paga juros e a dívida quase não diminui.
 
 ---
 
-## 📌 Outras dúvidas comuns
+## Outras dúvidas comuns
 
 <details>
 <summary>Quantos meses posso ficar no rotativo?</summary>
@@ -138,13 +138,13 @@ Não há um teto fixo — por isso eles são tão altos.
 
 ---
 
-## 🔗 Continue aprendendo sobre cartão de crédito
+## Continue aprendendo sobre cartão de crédito
 
 Esses conteúdos fazem parte do **cluster Cartão**:
 
-- 👉 [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)
-- 👉 [Pagamento mínimo: por que vira uma bola de neve](/cartao/pagar-minimo)
-- 👉 [Parcelamento da fatura: quando vale a pena](/cartao/parcelamento-fatura)
-- 👉 [Cashback, milhas e benefícios: o que realmente vale](/cartao/cashback-milhas)
+- [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)
+- [Pagamento mínimo: por que vira uma bola de neve](/cartao/pagar-minimo)
+- [Parcelamento da fatura: quando vale a pena](/cartao/parcelamento-fatura)
+- [Cashback, milhas e benefícios: o que realmente vale](/cartao/cashback-milhas)
 
 Esses conteúdos conectam o uso do cartão ao seu **orçamento, empréstimos e investimentos**, ajudando você a parar de pagar juros e usar o crédito a seu favor.

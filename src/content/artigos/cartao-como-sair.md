@@ -10,7 +10,7 @@ updated: "2026-01-15"
 # Como sair da dívida do cartão de crédito
 
 **Resumo rápido:** sair da dívida do cartão não é sobre “pagar quando der”. É sobre **matar o rotativo**, **parar os juros** e seguir um plano que reduza o custo total.  
-👉 Descubra o tamanho do problema: [Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)
+Descubra o tamanho do problema: [Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)
 
 ---
 
@@ -30,7 +30,7 @@ Porque ele combina três coisas perigosas:
 
 Antes de qualquer coisa, simule:
 
-👉 [Calculadora de Juros do Cartão](/calculadoras/juros-cartao-rotativo)
+[Calculadora de Juros do Cartão](/calculadoras/juros-cartao-rotativo)
 
 Ela mostra:
 
@@ -50,7 +50,7 @@ Se você está no rotativo, faça **hoje** uma dessas duas coisas:
 | Parcelar a fatura        | Se não tem dinheiro agora  |
 | Quitar com outro crédito | Se conseguir juros menores |
 
-👉 Compare: [Parcelar fatura vs pagar tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)
+Compare: [Parcelar fatura vs pagar tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)
 
 ---
 
@@ -65,7 +65,7 @@ Exemplo:
 - Cartão: 12% ao mês
 - Empréstimo pessoal: 3% ao mês
 
-👉 Mesmo pagando parcelas, você economiza milhares.
+Mesmo pagando parcelas, você economiza milhares.
 
 Simule: [Empréstimo pessoal](/calculadoras/emprestimo-pessoal)
 
@@ -111,10 +111,10 @@ A diferença é brutal.
 
 ## Erros que te mantêm preso
 
-- ❌ Pagar só o mínimo
-- ❌ Usar o cartão enquanto deve
-- ❌ Ignorar o CET
-- ❌ Parcelar novas compras
+- Pagar só o mínimo
+- Usar o cartão enquanto deve
+- Ignorar o CET
+- Parcelar novas compras
 
 ---
 
@@ -141,7 +141,7 @@ Não precisa — mas deve parar de usar até quitar.
 
 Depois de sair da dívida, aprenda a usar o cartão a seu favor:
 
-👉 [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)  
-👉 [Cashback, milhas e benefícios](/cartao/cashback-milhas)
+[Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)  
+[Cashback, milhas e benefícios](/cartao/cashback-milhas)
 
 Esses conteúdos fazem parte do **cluster Cartão**, que conecta o uso do cartão ao seu **orçamento, empréstimos e investimentos**.

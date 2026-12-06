@@ -135,7 +135,7 @@
 
       if (bruto <= 0) {
         ["#sl_inss", "#sl_ir", "#sl_outros_total", "#sl_liquido"].forEach((id) => ($(id).textContent = "—"));
-        $("#sl_reco").innerHTML = "⚠️ Informe o salário bruto para calcular.";
+        $("#sl_reco").innerHTML = "Informe o salário bruto para calcular.";
         return;
       }
 
@@ -148,13 +148,13 @@
 
       let msg;
       if (r.reducao > 0) {
-        msg = `✅ A nova regra de 2026 reduziu seu IR em <strong>${formatBRL(r.reducao)}</strong> por mês`;
+        msg = `A nova regra de 2026 reduziu seu IR em <strong>${formatBRL(r.reducao)}</strong> por mês`;
         msg += r.ir === 0 ? " e você ficou isento." : ".";
         msg += ` Sem ela, o desconto seria de ${formatBRL(r.irSemReducao)}.`;
       } else if (r.irSemReducao === 0) {
-        msg = "✅ Seu salário já estava na faixa de isenção da tabela do IR.";
+        msg = "Seu salário já estava na faixa de isenção da tabela do IR.";
       } else {
-        msg = "ℹ️ Acima de R$ 7.350 de salário bruto, a redução de 2026 não se aplica e vale a tabela progressiva normal.";
+        msg = "Acima de R$ 7.350 de salário bruto, a redução de 2026 não se aplica e vale a tabela progressiva normal.";
       }
       msg += `<br/><br/>Desconto total sobre o bruto: <strong>${((1 - r.liquido / bruto) * 100).toFixed(1).replace(".", ",")}%</strong>.`;
       $("#sl_reco").innerHTML = msg;

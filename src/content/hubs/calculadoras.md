@@ -18,79 +18,79 @@ Sem propaganda de banco. Só matemática.
 
 Se você está com uma dúvida agora, comece por estas:
 
-- 💼 **[Salário Líquido 2026](/calculadoras/salario-liquido)**  
+- **[Salário Líquido 2026](/calculadoras/salario-liquido)**  
   Veja quanto sobra do salário após INSS e IR, já com a isenção até R$ 5 mil.
 
-- 🧾 **[Imposto de Renda Mensal 2026](/calculadoras/imposto-de-renda-mensal)** e **[Anual (declaração 2027)](/calculadoras/imposto-de-renda-anual)**  
+- **[Imposto de Renda Mensal 2026](/calculadoras/imposto-de-renda-mensal)** e **[Anual (declaração 2027)](/calculadoras/imposto-de-renda-anual)**  
   Veja o IR retido no salário e simule a declaração, com a redução da Lei 15.270/2025.
 
-- 💳 **[Juros do Cartão (Rotativo)](/calculadoras/juros-cartao-rotativo)**  
+- **[Juros do Cartão (Rotativo)](/calculadoras/juros-cartao-rotativo)**  
   Simule como o rotativo e o pagamento mínimo fazem a dívida crescer.
 
-- 📆 **[Parcelar a Fatura vs Pagar Tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)**  
+- **[Parcelar a Fatura vs Pagar Tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)**  
   Compare o custo real do parcelamento com continuar no rotativo.
 
-- 🛒 **[Financiar vs À Vista](/calculadoras/financiar-vs-vista)**  
+- **[Financiar vs À Vista](/calculadoras/financiar-vs-vista)**  
   Descubra se o desconto compensa os juros (e qual opção é melhor no total).
 
-- 📈 **[Juros Compostos](/calculadoras/juros-compostos)**  
+- **[Juros Compostos](/calculadoras/juros-compostos)**  
   Simule quanto seu dinheiro pode crescer no longo prazo.
 
-- 💰 **[Empréstimo Pessoal](/calculadoras/emprestimo-pessoal)**  
+- **[Empréstimo Pessoal](/calculadoras/emprestimo-pessoal)**  
   Veja parcela, custo total e impacto no seu orçamento.
 
 ---
 
-## 💳 Cartão de Crédito
+## Cartão de Crédito
 
 Cartão pode ser aliado (benefícios) ou armadilha (juros). Aqui estão as ferramentas mais úteis:
 
-- ✅ [Juros do Cartão (Rotativo)](/calculadoras/juros-cartao-rotativo)
-- ✅ [Parcelar a Fatura vs Pagar Tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)
+- [Juros do Cartão (Rotativo)](/calculadoras/juros-cartao-rotativo)
+- [Parcelar a Fatura vs Pagar Tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)
 
-> ⚠️ Se você não paga o total da fatura, o banco te empurra para as modalidades mais caras.  
+> Se você não paga o total da fatura, o banco te empurra para as modalidades mais caras.  
 > Antes de decidir, simule as opções acima com o seu valor real.
 
-➡ Aprenda mais no **[Guia de Cartão de Crédito](/cartao)**
+Aprenda mais no **[Guia de Cartão de Crédito](/cartao)**
 
 ---
 
-## 🎁 Cashback e Milhas
+## Cashback e Milhas
 
 A dúvida mais comum é simples: **a anuidade vale a pena?**  
 Com poucos dados você já consegue ter um “veredito” claro.
 
-- ✅ **[Cashback vs Milhas (vale a anuidade?)](/calculadoras/cashback-milhas)**  
+- **[Cashback vs Milhas (vale a anuidade?)](/calculadoras/cashback-milhas)**  
   Compare o retorno estimado e veja qual faz mais sentido pro seu perfil.
 
-➡ Complemento: **[Cashback, milhas e benefícios](/cartao/cashback-milhas)**
+Complemento: **[Cashback, milhas e benefícios](/cartao/cashback-milhas)**
 
 ---
 
-## 💵 Empréstimos e Financiamentos
+## Empréstimos e Financiamentos
 
 Pegar dinheiro emprestado não é “valor da parcela”. É **CET + prazo + custo total**.
 
-- ✅ [Simulador de Empréstimo Pessoal](/calculadoras/emprestimo-pessoal)
-- ✅ [Financiar vs À Vista](/calculadoras/financiar-vs-vista)
+- [Simulador de Empréstimo Pessoal](/calculadoras/emprestimo-pessoal)
+- [Financiar vs À Vista](/calculadoras/financiar-vs-vista)
 
 _(PRICE vs SAC e portabilidade entram aqui depois)_
 
-➡ Veja o **[Guia de Empréstimos](/emprestimos)**
+Veja o **[Guia de Empréstimos](/emprestimos)**
 
 ---
 
-## 📊 Investimentos
+## Investimentos
 
 Investimento é o “lado bom” dos juros: quando eles trabalham **pra você**.
 
-- ✅ [Juros Compostos](/calculadoras/juros-compostos)
+- [Juros Compostos](/calculadoras/juros-compostos)
 
-➡ Veja o **[Guia de Investimentos](/investimentos)**
+Veja o **[Guia de Investimentos](/investimentos)**
 
 ---
 
-## 📋 Orçamento e Dívidas
+## Orçamento e Dívidas
 
 Esta seção vai crescer (e costuma trazer muita busca orgânica):
 
@@ -98,7 +98,7 @@ Esta seção vai crescer (e costuma trazer muita busca orgânica):
 - _(em breve)_ quanto posso comprometer da renda
 - _(em breve)_ regra 50/30/20
 
-➡ Veja o **[Guia de Orçamento](/orcamento)**
+Veja o **[Guia de Orçamento](/orcamento)**
 
 ---
 
@@ -116,10 +116,10 @@ Estas ferramentas mostram:
 
 ## Comece agora (atalhos)
 
-👉 **[Simular Juros do Cartão](/calculadoras/juros-cartao-rotativo)**
+**[Simular Juros do Cartão](/calculadoras/juros-cartao-rotativo)**
 
-👉 **[Parcelar Fatura ou Pagar Tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)**
+**[Parcelar Fatura ou Pagar Tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)**
 
-👉 **[Financiar vs À Vista](/calculadoras/financiar-vs-vista)**
+**[Financiar vs À Vista](/calculadoras/financiar-vs-vista)**
 
-👉 **[Cashback vs Milhas](/calculadoras/cashback-milhas)**
+**[Cashback vs Milhas](/calculadoras/cashback-milhas)**

@@ -17,7 +17,7 @@ Use esta calculadora para comparar **retorno anual em reais** entre:
 - milhas/pontos (estimativa em R$)
 - descontando **anuidade**
 
-> ✅ Dica: o melhor cartão é o que dá lucro **sem te empurrar para juros**.
+> Dica: o melhor cartão é o que dá lucro **sem te empurrar para juros**.
 
 ## Como interpretar o resultado
 
@@ -64,7 +64,7 @@ Sim. Por isso o cálculo do retorno líquido é essencial.
 
 ## Conteúdos relacionados
 
-- 💳 [Cashback ou milhas: qual vale mais a pena?](/cartao/cashback-milhas)
-- 💸 [Pagar o mínimo: por que vira bola de neve](/cartao/pagar-minimo)
-- 🔴 [Rotativo: como funciona e como sair](/cartao/rotativo)
-- 💳 [Limite do cartão: quanto usar](/cartao/limite)
+- [Cashback ou milhas: qual vale mais a pena?](/cartao/cashback-milhas)
+- [Pagar o mínimo: por que vira bola de neve](/cartao/pagar-minimo)
+- [Rotativo: como funciona e como sair](/cartao/rotativo)
+- [Limite do cartão: quanto usar](/cartao/limite)

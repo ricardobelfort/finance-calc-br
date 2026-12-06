@@ -14,7 +14,7 @@ updated: "2026-01-15"
 Pagar o **mínimo da fatura** ativa o **crédito rotativo**, que tem os juros mais caros do Brasil.  
 O que parece um alívio hoje vira uma **dívida que cresce todo mês**.
 
-👉 Veja o impacto real disso usando a **[Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)**.
+Veja o impacto real disso usando a **[Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)**.
 
 ---
 
@@ -25,7 +25,7 @@ Quando sua fatura fecha, o banco exige um valor mínimo — geralmente **entre 1
 Ao pagar apenas esse valor, você **não quita a dívida**.  
 O restante entra automaticamente no **rotativo**.
 
-> 🔴 É aqui que os juros começam a destruir seu dinheiro.
+> É aqui que os juros começam a destruir seu dinheiro.
 
 ---
 
@@ -53,7 +53,7 @@ Mas esconde:
 
 > "Você vai pagar milhares em juros depois"
 
-> ⚠️ O mínimo **não resolve o problema** — só empurra ele para frente.
+> O mínimo **não resolve o problema** — só empurra ele para frente.
 
 ---
 
@@ -61,7 +61,7 @@ Mas esconde:
 
 Antes de cair nessa armadilha, veja quanto isso vira:
 
-👉 **[Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)**
+**[Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)**
 
 Ela mostra em segundos quanto sua dívida cresce com o tempo.
 
@@ -73,9 +73,9 @@ Se você não pode pagar o total, parcelar costuma ser menos pior.
 
 | Opção           | Juros         | Impacto        |
 | --------------- | ------------- | -------------- |
-| Pagar mínimo    | 🔴 Altíssimos | Dívida explode |
-| Parcelar fatura | 🟡 Altos      | Controlável    |
-| Pagar total     | 🟢 Zero       | Ideal          |
+| Pagar mínimo    | Altíssimos | Dívida explode |
+| Parcelar fatura | Altos      | Controlável    |
+| Pagar total     | Zero       | Ideal          |
 
 ---
 
@@ -85,7 +85,7 @@ Se você não pode pagar o total, parcelar costuma ser menos pior.
 2. Tenha uma **[reserva de emergência](/orcamento/reserva-emergencia)**
 3. Controle seus gastos no **[orçamento](/orcamento)**
 
-> 💡 Se você vive pagando o mínimo, é sinal de que seu orçamento está desequilibrado.
+> Se você vive pagando o mínimo, é sinal de que seu orçamento está desequilibrado.
 
 ---
 
@@ -126,8 +126,8 @@ Sim, mas geralmente você já terá pago muitos juros até lá.
 
 Veja também:
 
-- 💳 [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)
-- 🔴 [Juros do cartão rotativo: como sair dessa armadilha](/cartao/rotativo)
-- 📊 [Parcelamento da fatura: quando vale a pena](/cartao/parcelamento-fatura)
+- [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)
+- [Juros do cartão rotativo: como sair dessa armadilha](/cartao/rotativo)
+- [Parcelamento da fatura: quando vale a pena](/cartao/parcelamento-fatura)
 
 Esses conteúdos formam o **cluster Cartão**, que conecta o uso do cartão ao seu **orçamento**, **empréstimos** e **investimentos**.

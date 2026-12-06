@@ -26,7 +26,7 @@ Quando você compra:
 - Você passa a dever ao banco.
 - Se não pagar tudo, entram **juros**.
 
-🔴 Esses juros são os mais caros do mercado financeiro brasileiro.
+Esses juros são os mais caros do mercado financeiro brasileiro.
 
 ---
 
@@ -36,13 +36,13 @@ Quando você paga menos que o total da fatura, o banco escolhe uma dessas opçõ
 
 | Situação                   | O que acontece                     | Impacto                       |
 | -------------------------- | ---------------------------------- | ----------------------------- |
-| **Crédito rotativo**       | A dívida entra em juros altíssimos | 🔴 Dívida explode             |
-| **Parcelamento da fatura** | O valor vira parcelas fixas        | ⚠️ Ainda caro, mas menos pior |
-| **Pagamento integral**     | Nada de juros                      | ✅ Melhor cenário             |
+| **Crédito rotativo**       | A dívida entra em juros altíssimos | Dívida explode             |
+| **Parcelamento da fatura** | O valor vira parcelas fixas        | Ainda caro, mas menos pior |
+| **Pagamento integral**     | Nada de juros                      | Melhor cenário             |
 
-> ⚠️ O rotativo pode passar de **12% ao mês**, o que equivale a mais de **300% ao ano**.
+> O rotativo pode passar de **12% ao mês**, o que equivale a mais de **300% ao ano**.
 
-👉 **Simule isso agora:**  
+**Simule isso agora:**  
 [Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)
 
 ---
@@ -53,10 +53,10 @@ A regra usada pelos bancos e pelo Serasa é simples:
 
 | Uso do limite | Impacto no score     |
 | ------------- | -------------------- |
-| Até 30%       | ✅ Excelente         |
-| 30–50%        | ⚠️ Aceitável         |
-| 50–80%        | 🔴 Arriscado         |
-| 80–100%       | 🚨 Prejuízo ao score |
+| Até 30%       | Excelente         |
+| 30–50%        | Aceitável         |
+| 50–80%        | Arriscado         |
+| 80–100%       | Prejuízo ao score |
 
 Mesmo pagando em dia, usar 100% do limite **derruba sua pontuação de crédito**.
 
@@ -79,7 +79,7 @@ Parcelar **sem juros** pode ser vantajoso quando:
 
 Parcelar **com juros** quase sempre é ruim.
 
-👉 Compare agora:  
+Compare agora:  
 [Parcelar fatura ou pagar tudo?](/calculadoras/parcelar-fatura-vs-pagar-tudo)
 
 ---
@@ -100,7 +100,7 @@ Mas sem controle ele:
 - Bagunça seu fluxo de caixa
 - Te prende em dívidas
 
-👉 Veja como organizar isso:  
+Veja como organizar isso:  
 [Como controlar gastos no orçamento](/orcamento)
 
 ---
@@ -119,7 +119,7 @@ Se esse valor estivesse investido em:
 
 Você estaria ganhando juros, não perdendo.
 
-👉 Se você já parou de pagar juros e começou a sobrar dinheiro, o próximo passo é criar sua **reserva de emergência** e organizar seus gastos:  
+Se você já parou de pagar juros e começou a sobrar dinheiro, o próximo passo é criar sua **reserva de emergência** e organizar seus gastos:  
 [Como organizar seu orçamento mensal](/orcamento)
 
 Depois disso, veja como fazer o dinheiro trabalhar para você:  
@@ -131,9 +131,9 @@ Depois disso, veja como fazer o dinheiro trabalhar para você:
 
 Use nossas calculadoras para decidir antes de errar:
 
-- 🔢 [Juros do cartão rotativo](/calculadoras/juros-cartao-rotativo)
-- 📊 [Parcelar ou pagar tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)
-- 💳 [Financiar ou pagar à vista](/calculadoras/financiar-vs-vista)
+- [Juros do cartão rotativo](/calculadoras/juros-cartao-rotativo)
+- [Parcelar ou pagar tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)
+- [Financiar ou pagar à vista](/calculadoras/financiar-vs-vista)
 
 ---
 
@@ -177,10 +177,10 @@ O fechamento é quando o banco soma suas compras. O vencimento é a data limite 
 
 Aprofunde seu conhecimento com nossos guias práticos:
 
-- 🔴 [Juros do cartão rotativo: como funciona e como sair dessa armadilha](/cartao/juros-cartao-rotativo)
-- 💳 [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)
-- 💰 [Cashback, milhas e benefícios: o que realmente vale a pena](/cartao/cashback-milhas)
-- 📉 [Pagamento mínimo: por que isso vira uma bola de neve](/cartao/pagar-minimo)
-- 📊 [Parcelamento da fatura: quando vale a pena e quando evitar](/cartao/parcelamento-fatura)
+- [Juros do cartão rotativo: como funciona e como sair dessa armadilha](/cartao/juros-cartao-rotativo)
+- [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)
+- [Cashback, milhas e benefícios: o que realmente vale a pena](/cartao/cashback-milhas)
+- [Pagamento mínimo: por que isso vira uma bola de neve](/cartao/pagar-minimo)
+- [Parcelamento da fatura: quando vale a pena e quando evitar](/cartao/parcelamento-fatura)
 
 Esses conteúdos formam o **cluster Cartão**, que conecta o uso do cartão ao seu **orçamento**, **empréstimos** e **investimentos**.

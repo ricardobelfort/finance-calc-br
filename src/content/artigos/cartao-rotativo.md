@@ -14,7 +14,7 @@ updated: "2026-01-15"
 Quando você paga menos que o valor total da fatura, o saldo entra no **crédito rotativo** e começa a crescer com os **juros mais altos do sistema financeiro brasileiro**.  
 Em poucos meses, uma dívida pequena pode virar uma bola de neve.
 
-👉 Veja aqui **quanto isso custa no seu bolso** usando nossa **[Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)**.
+Veja aqui **quanto isso custa no seu bolso** usando nossa **[Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)**.
 
 ---
 
@@ -24,7 +24,7 @@ O crédito rotativo é ativado quando você **não paga o valor total da fatura*
 
 O banco empresta o saldo que ficou faltando e cobra juros sobre ele no mês seguinte.
 
-> 🔴 O problema é que esses juros são os mais altos do mercado — muito acima de empréstimos, cheque especial e financiamento.
+> O problema é que esses juros são os mais altos do mercado — muito acima de empréstimos, cheque especial e financiamento.
 
 ---
 
@@ -54,7 +54,7 @@ Isso significa algo como:
 | 6 meses  | R$ 6.200                |
 | 12 meses | R$ 12.000+              |
 
-> ⚠️ Em um ano, você pode pagar **4 vezes** o valor original.
+> Em um ano, você pode pagar **4 vezes** o valor original.
 
 ---
 
@@ -62,7 +62,7 @@ Isso significa algo como:
 
 Use a ferramenta abaixo para ver exatamente quanto o rotativo vai te custar:
 
-> 👉 **[Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)**  
+> **[Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)**  
 > Descubra quanto sua dívida vira em poucos meses.
 
 ---
@@ -73,11 +73,11 @@ Quando você não paga tudo, o banco geralmente oferece parcelar a fatura.
 
 | Modalidade   | Juros          | É melhor?         |
 | ------------ | -------------- | ----------------- |
-| Rotativo     | 🔴 Muito altos | Não               |
-| Parcelamento | 🟡 Altos       | Sim, é menos pior |
-| Pagar total  | 🟢 Zero        | Ideal             |
+| Rotativo     | Muito altos | Não               |
+| Parcelamento | Altos       | Sim, é menos pior |
+| Pagar total  | Zero        | Ideal             |
 
-> 💡 Parcelar é ruim, mas **continuar no rotativo é muito pior**.
+> Parcelar é ruim, mas **continuar no rotativo é muito pior**.
 
 ---
 
@@ -145,8 +145,8 @@ Sim. Bancos costumam oferecer descontos para quitação.
 
 Se você quer evitar esse tipo de dívida, veja também:
 
-- 💳 [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)
-- 💸 [Pagamento mínimo: por que isso vira uma bola de neve](/cartao/pagar-minimo)
-- 📊 [Parcelamento da fatura: quando vale a pena](/cartao/parcelamento-fatura)
+- [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)
+- [Pagamento mínimo: por que isso vira uma bola de neve](/cartao/pagar-minimo)
+- [Parcelamento da fatura: quando vale a pena](/cartao/parcelamento-fatura)
 
 Esses conteúdos formam o **cluster Cartão**, que conecta o uso do cartão ao seu **orçamento**, **empréstimos** e **investimentos**.

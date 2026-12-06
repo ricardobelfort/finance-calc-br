@@ -133,12 +133,12 @@
       let msg = "";
 
       if (spendMonth <= 0) {
-        msg = "⚠️ Preencha seu gasto mensal para comparar.";
+        msg = "Preencha seu gasto mensal para comparar.";
       } else {
-        msg += `✅ No seu cenário, <strong>${best}</strong> tende a render mais. `;
+        msg += `No seu cenário, <strong>${best}</strong> tende a render mais. `;
         msg += `Diferença estimada: <strong>${formatBRL(diff)}</strong> por ano.<br/><br/>`;
 
-        msg += `⚠️ Importante: qualquer benefício vira prejuízo se você cair no `;
+        msg += `Importante: qualquer benefício vira prejuízo se você cair no `;
         msg += `<a href="/cartao/rotativo">rotativo</a> ou pagar só o `;
         msg += `<a href="/cartao/pagar-minimo">mínimo</a>. `;
         msg += `Se sobrar dinheiro, o próximo passo é montar sua `;

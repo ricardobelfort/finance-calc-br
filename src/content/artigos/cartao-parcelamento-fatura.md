@@ -14,7 +14,7 @@ updated: "2026-01-15"
 Parcelar a fatura é quase sempre **melhor do que cair no rotativo**, mas ainda assim custa caro.  
 Ele serve para **organizar a dívida**, não para resolver o problema.
 
-👉 Veja quanto você vai pagar usando a **[Calculadora de Parcelamento da Fatura](/calculadoras/parcelar-fatura-vs-pagar-tudo)**.
+Veja quanto você vai pagar usando a **[Calculadora de Parcelamento da Fatura](/calculadoras/parcelar-fatura-vs-pagar-tudo)**.
 
 ---
 
@@ -24,7 +24,7 @@ Quando você não consegue pagar o total, o banco oferece dividir a fatura em v�
 
 Isso transforma a dívida em um **mini-empréstimo**.
 
-> 🟡 Os juros são menores que o rotativo, mas ainda altos.
+> Os juros são menores que o rotativo, mas ainda altos.
 
 ---
 
@@ -32,11 +32,11 @@ Isso transforma a dívida em um **mini-empréstimo**.
 
 | Opção        | Juros          | Risco          |
 | ------------ | -------------- | -------------- |
-| Rotativo     | 🔴 Muito altos | Dívida explode |
-| Parcelamento | 🟡 Altos       | Controlável    |
-| Pagar total  | 🟢 Zero        | Ideal          |
+| Rotativo     | Muito altos | Dívida explode |
+| Parcelamento | Altos       | Controlável    |
+| Pagar total  | Zero        | Ideal          |
 
-> ⚠️ Parcelar é uma forma de **conter o incêndio**, não de apagar.
+> Parcelar é uma forma de **conter o incêndio**, não de apagar.
 
 ---
 
@@ -56,7 +56,7 @@ Mas só funciona se você **parar de usar o cartão** enquanto paga as parcelas.
 
 Antes de aceitar a proposta do banco:
 
-👉 **[Calculadora de Parcelamento da Fatura](/calculadoras/parcelar-fatura-vs-pagar-tudo)**
+**[Calculadora de Parcelamento da Fatura](/calculadoras/parcelar-fatura-vs-pagar-tudo)**
 
 Veja quanto de juros você vai pagar no final.
 
@@ -67,7 +67,7 @@ Veja quanto de juros você vai pagar no final.
 Muita gente parcela a fatura…  
 e continua usando o cartão.
 
-> 🔴 Isso cria uma dívida nova em cima da antiga.
+> Isso cria uma dívida nova em cima da antiga.
 
 É assim que o cartão destrói seu **[orçamento](/orcamento)**.
 
@@ -108,8 +108,8 @@ Sim. Geralmente isso reduz juros.
 
 Veja também:
 
-- 🔴 [Juros do cartão rotativo](/cartao/rotativo)
-- 💸 [Pagar o mínimo: por que vira uma bola de neve](/cartao/pagar-minimo)
-- 💳 [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)
+- [Juros do cartão rotativo](/cartao/rotativo)
+- [Pagar o mínimo: por que vira uma bola de neve](/cartao/pagar-minimo)
+- [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)
 
 Esses conteúdos formam o **cluster Cartão**, que conecta o uso do cartão ao seu **orçamento**, **empréstimos** e **investimentos**.

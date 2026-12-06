@@ -48,7 +48,7 @@ Essas práticas simples reduzem erros comuns e ajudam a economizar dinheiro ao l
 
 ## O que você pode calcular aqui
 
-### 💳 Cartão de crédito
+### Cartão de crédito
 
 - [Salário líquido 2026 (com isenção de IR até R$ 5 mil)](/calculadoras/salario-liquido)
 - [Imposto de Renda mensal 2026](/calculadoras/imposto-de-renda-mensal)
@@ -56,11 +56,11 @@ Essas práticas simples reduzem erros comuns e ajudam a economizar dinheiro ao l
 - [Juros do rotativo](/calculadoras/juros-cartao-rotativo)
 - [Parcelar fatura vs pagar tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)
 
-### 🛒 Compras e financiamento
+### Compras e financiamento
 
 - [Financiar vs à vista](/calculadoras/financiar-vs-vista)
 
-### 📊 Educação financeira
+### Educação financeira
 
 - [Como os juros funcionam de verdade](/financiamento/juros-como-funcionam)
 - [Price vs SAC: qual escolher?](/financiamento/price-vs-sac)
@@ -75,7 +75,7 @@ Explore os hubs principais do site:
 
 - [Guia de Cartão de Crédito](/cartao)
 - [Guia de Empréstimos](/emprestimos)
-- [Guia de PIX & Tributação](/pix) ⭐ **Novo!**
+- [Guia de PIX & Tributação](/pix) **Novo!**
 - [Guia de Orçamento](/orcamento)
 - [Guia de Investimentos](/investimentos)
 - [Guia de Financiamento](/financiamento)
@@ -84,14 +84,14 @@ Cada guia reúne explicações, exemplos práticos e links para calculadoras rel
 
 ---
 
-## 🔥 Mais usados
+## Mais usados
 
 Se você não sabe por onde começar, estas são as ferramentas mais acessadas:
 
-- 👉 [Simular juros do cartão de crédito](/calculadoras/juros-cartao-rotativo)
-- 👉 [Parcelar fatura ou pagar tudo?](/calculadoras/parcelar-fatura-vs-pagar-tudo)
-- 👉 [Financiar ou pagar à vista](/calculadoras/financiar-vs-vista)
-- 👉 [Simular juros compostos](/calculadoras/juros-compostos)
+- [Simular juros do cartão de crédito](/calculadoras/juros-cartao-rotativo)
+- [Parcelar fatura ou pagar tudo?](/calculadoras/parcelar-fatura-vs-pagar-tudo)
+- [Financiar ou pagar à vista](/calculadoras/financiar-vs-vista)
+- [Simular juros compostos](/calculadoras/juros-compostos)
 
 ---
 

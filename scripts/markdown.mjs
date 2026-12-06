@@ -48,7 +48,7 @@ md.renderer.rules.image = (tokens, idx, options, env, self) => {
   return defaultImage(tokens, idx, options, env, self);
 };
 
-// Dentro de citações, cada linha "> ..." vira uma linha própria (callouts com 🔴 ⚠️ ✅)
+// Dentro de citações, cada linha "> ..." vira uma linha própria (callouts)
 md.core.ruler.push('blockquote_breaks', (state) => {
   let depth = 0;
   for (const token of state.tokens) {

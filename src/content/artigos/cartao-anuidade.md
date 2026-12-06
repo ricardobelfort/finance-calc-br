@@ -10,7 +10,7 @@ updated: "2026-01-15"
 # Anuidade do cartão de crédito: vale a pena pagar?
 
 **Resumo rápido:** pagar anuidade só faz sentido se você **recebe mais em benefícios do que paga**.  
-👉 Descubra em números: [Calculadora Cashback vs Milhas](/calculadoras/cashback-milhas)
+Descubra em números: [Calculadora Cashback vs Milhas](/calculadoras/cashback-milhas)
 
 ---
 
@@ -43,7 +43,7 @@ Exemplo:
 | **Total de benefícios** | **R$ 1.300** |
 | **Anuidade**            | **R$ 900**   |
 
-➡️ Aqui vale a pena.
+Aqui vale a pena.
 
 Agora compare com seu cartão real.
 
@@ -68,7 +68,7 @@ Neste caso:
 
 Use esta ferramenta:
 
-👉 **[Calculadora: Cashback vs Milhas](/calculadoras/cashback-milhas)**
+**[Calculadora: Cashback vs Milhas](/calculadoras/cashback-milhas)**
 
 Ela responde:
 
@@ -128,7 +128,7 @@ Sim. Em 80% dos casos o banco oferece desconto.
 
 Antes de continuar pagando, compare:
 
-👉 [Cashback, milhas e benefícios](/cartao/cashback-milhas)  
-👉 [Calculadora Cashback vs Milhas](/calculadoras/cashback-milhas)
+[Cashback, milhas e benefícios](/cartao/cashback-milhas)  
+[Calculadora Cashback vs Milhas](/calculadoras/cashback-milhas)
 
 Esses conteúdos fazem parte do **cluster Cartão**, que conecta o uso do cartão ao seu **orçamento, empréstimos e investimentos**.

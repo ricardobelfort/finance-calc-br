@@ -10,7 +10,7 @@ updated: "2026-01-15"
 # Por que os juros do cartão de crédito são tão altos?
 
 **Resumo rápido:** os juros do cartão são os mais altos do Brasil porque o banco lucra mais quando você paga o mínimo ou entra no rotativo. Em poucos meses, uma dívida pequena vira uma bola de neve.  
-👉 Veja quanto isso custa no seu caso: [Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)
+Veja quanto isso custa no seu caso: [Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)
 
 ---
 
@@ -20,10 +20,10 @@ Quando você não paga o valor total da fatura, o banco automaticamente te coloc
 
 | Modalidade                 | O que acontece                              | Custo                         |
 | -------------------------- | ------------------------------------------- | ----------------------------- |
-| **Rotativo**               | O saldo vira uma dívida com juros compostos | 🔴 O mais caro do Brasil      |
-| **Parcelamento da fatura** | A dívida é dividida em parcelas             | ⚠️ Ainda caro, mas menos pior |
+| **Rotativo**               | O saldo vira uma dívida com juros compostos | O mais caro do Brasil      |
+| **Parcelamento da fatura** | A dívida é dividida em parcelas             | Ainda caro, mas menos pior |
 
-> ⚠️ Em média, os juros do cartão passam de **400% ao ano** no Brasil.
+> Em média, os juros do cartão passam de **400% ao ano** no Brasil.
 
 ---
 
@@ -40,7 +40,7 @@ Na prática, o banco sabe que:
 
 E isso gera **lucro recorrente**.
 
-> 💬 “Quando você paga o mínimo, não está devendo pouco. Está alugando dinheiro do banco ao preço mais caro possível.”
+> “Quando você paga o mínimo, não está devendo pouco. Está alugando dinheiro do banco ao preço mais caro possível.”
 
 ---
 
@@ -49,7 +49,7 @@ E isso gera **lucro recorrente**.
 Muita gente acha que pagar o mínimo “resolve”.  
 Na verdade, isso só empurra a dívida para frente com juros.
 
-👉 Simule agora: [Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)
+Simule agora: [Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)
 
 Ela mostra exatamente quanto você paga se continuar só no mínimo.
 
@@ -82,7 +82,7 @@ Em poucos meses, você deve quase o dobro.
 | **Rotativo**     | Nenhuma      | Juros absurdos             |
 | **Parcelamento** | Parcela fixa | Ainda caro, mas previsível |
 
-👉 Compare os dois: [Parcelar fatura vs pagar tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)
+Compare os dois: [Parcelar fatura vs pagar tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)
 
 ---
 
@@ -99,19 +99,19 @@ As saídas reais são:
 - Quitar com empréstimo mais barato
 - Negociar com o banco
 
-👉 Guia completo: [Como sair da dívida do cartão](/cartao/como-sair)
+Guia completo: [Como sair da dívida do cartão](/cartao/como-sair)
 
 ---
 
 ## Checklist rápido (evite cair na armadilha)
 
-- ❌ Nunca pague só o mínimo
-- ❌ Não entre no rotativo
-- ✅ Priorize quitar cartão antes de investir
-- ✅ Negocie parcelamento
-- ✅ Use simuladores antes de decidir
+- Nunca pague só o mínimo
+- Não entre no rotativo
+- Priorize quitar cartão antes de investir
+- Negocie parcelamento
+- Use simuladores antes de decidir
 
-👉 Use este: [Juros do cartão rotativo](/calculadoras/juros-cartao-rotativo)
+Use este: [Juros do cartão rotativo](/calculadoras/juros-cartao-rotativo)
 
 ---
 
@@ -142,7 +142,7 @@ Quando você elimina juros do cartão:
 - Seu score melhora
 - Você pode investir
 
-👉 Próximo passo:  
+Próximo passo:  
 [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)  
 [Cashback, milhas e benefícios](/cartao/cashback-milhas)
 

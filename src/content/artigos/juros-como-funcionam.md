@@ -153,7 +153,7 @@ Mesmos juros compostos, mas a favor você. Por isso é importante investir cedo.
 
 ---
 
-## 🔢 A Regra 72
+## A Regra 72
 
 Quer saber quanto tempo leva para seu dinheiro dobrar com juros?
 

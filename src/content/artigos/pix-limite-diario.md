@@ -93,10 +93,10 @@ Entre **20h e 6h da manhã**, o limite é reduzido.
 **Exemplo**:
 
 ```
-- 19:00 - Limite normal: R$ 5.000 ✅
-- 20:30 - Limite reduzido: R$ 1.000 ⚠️
-- 23:59 - Limite reduzido: R$ 1.000 ⚠️
-- 06:00 - Volta a normal: R$ 5.000 ✅
+- 19:00 - Limite normal: R$ 5.000
+- 20:30 - Limite reduzido: R$ 1.000
+- 23:59 - Limite reduzido: R$ 1.000
+- 06:00 - Volta a normal: R$ 5.000
 ```
 
 ### 4. Limite para PIX Recorrente
@@ -187,26 +187,26 @@ Cada banco tem máximos diferentes:
 
 Alguns bancos permitem **desativar proteção noturna**.
 
-### ✅ Vantagens de Manter Ativado
+### Vantagens de Manter Ativado
 
 - Proteção automática contra roubo
 - Se alguém roubar seu celular à noite, consegue só R$ 1.000
 - Não precisa fazer nada
 
-### ❌ Desvantagens
+### Desvantagens
 
 - Se você trabalha à noite (motorista Uber, segurança, etc), é inconveniente
 - Limite reduzido pode atrapalhar pagamentos
 
-### 🎯 Recomendação
+### Recomendação
 
 **Mantenha ativado**, a menos que:
 
-- ✅ Você trabalha durante a noite
+- Você trabalha durante a noite
 
-- ✅ Recebe transferências importantes à noite
+- Recebe transferências importantes à noite
 
-- ✅ Confia muito na sua segurança pessoal
+- Confia muito na sua segurança pessoal
 
 Se desativar: **Garanta senhas fortes e biometria ativada**.
 
@@ -268,19 +268,19 @@ Você pode criar quantos recorrentes quiser, MAS cada transferência não pode p
 
 ## Limite e Segurança: Dicas Importantes
 
-### ✅ Deixe Limite Baixo Se:
+### Deixe Limite Baixo Se:
 
 - Seu celular é velho/inseguro
 - Você acessa redes WiFi públicas
 - Não usa biometria no app
 
-### ✅ Aumente Limite Se:
+### Aumente Limite Se:
 
 - Você é pessoa jurídica (precisa de limite maior)
 - Recebe pagamentos grandes
 - Tem histórico impecável no banco
 
-### ❌ Não Faça Isso:
+### Não Faça Isso:
 
 - Não aumente limite só porque pode (falsa segurança)
 - Não compartilhe limite com outras pessoas
@@ -295,17 +295,17 @@ Você pode criar quantos recorrentes quiser, MAS cada transferência não pode p
 
 O banco **reduz limite** se:
 
-- ❌ Você faz muitas transações bloqueadas (suspeita)
-- ❌ Muitos PIX para CPFs diferentes (lavagem de dinheiro)
-- ❌ Atraso em crédito com o banco
-- ❌ Muitas tentativas de fraude
-- ❌ Você solicita (claro)
+- Você faz muitas transações bloqueadas (suspeita)
+- Muitos PIX para CPFs diferentes (lavagem de dinheiro)
+- Atraso em crédito com o banco
+- Muitas tentativas de fraude
+- Você solicita (claro)
 
 O banco **mantém limite alto** se:
 
-- ✅ Histórico limpo
-- ✅ Transações normais
-- ✅ Nenhuma restrição no CPF
+- Histórico limpo
+- Transações normais
+- Nenhuma restrição no CPF
 
 ---
 
@@ -367,11 +367,11 @@ Baseado em sua renda mensal:
 
 ## Resumo
 
-- ✅ Cada banco tem limite diferente
-- ✅ Você consegue aumentar no app ou falando com o banco
-- ✅ Limite noturno protege contra fraude (deixe ativado)
-- ✅ Escolha limite baseado em sua necessidade + segurança
-- ✅ PIX agendado e recorrente podem ter limites diferentes
+- Cada banco tem limite diferente
+- Você consegue aumentar no app ou falando com o banco
+- Limite noturno protege contra fraude (deixe ativado)
+- Escolha limite baseado em sua necessidade + segurança
+- PIX agendado e recorrente podem ter limites diferentes
 
 ---
 

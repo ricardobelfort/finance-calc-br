@@ -76,7 +76,7 @@ Use para:
 
 ## Tópicos Relacionados
 
-### 💳 **[Guia Completo de PIX & Tributação](/pix)**
+### **[Guia Completo de PIX & Tributação](/pix)**
 
 Se está financiando algo, provavelmente vai usar PIX para pagamentos. Saiba como:
 

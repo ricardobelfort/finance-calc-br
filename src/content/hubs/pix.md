@@ -79,13 +79,13 @@ Por que "fiscalização PIX" cresceu 450% em buscas?
 
 ### Checklist: Segurança no PIX
 
-- ✅ Não compartilhe sua chave PIX por SMS ou WhatsApp
-- ✅ Desconfie de transferências inesperadas com motivo vago
-- ✅ Ative autenticação em dois fatores no banco
-- ✅ Use senha forte no app do banco
-- ✅ Registre PIX apenas em seu próprio nome
-- ✅ Guarde comprovantes de transferências importantes
-- ✅ Revise seus limites PIX regularmente
+- Não compartilhe sua chave PIX por SMS ou WhatsApp
+- Desconfie de transferências inesperadas com motivo vago
+- Ative autenticação em dois fatores no banco
+- Use senha forte no app do banco
+- Registre PIX apenas em seu próprio nome
+- Guarde comprovantes de transferências importantes
+- Revise seus limites PIX regularmente
 
 ---
 
