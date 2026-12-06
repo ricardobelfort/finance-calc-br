@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="{{canonical}}" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/assets/images/logo.svg" />
+  <link rel="shortcut icon" href="/assets/images/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/images/logo.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="Finance Calc BR" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:type" content="{{ogType}}" />
+  <meta property="og:title" content="{{title}}" />
+  <meta property="og:description" content="{{description}}" />
+  <meta property="og:url" content="{{canonical}}" />
+  <meta property="og:image" content="{{ogImage}}" />
+  <meta property="og:image:alt" content="{{imageAlt}}" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{title}}" />
+  <meta name="twitter:description" content="{{description}}" />
+  <meta name="twitter:image" content="{{ogImage}}" />
+  <meta name="twitter:image:alt" content="{{imageAlt}}" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/assets/css/base.css" />
+  <link rel="stylesheet" href="/assets/css/components.css" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+{{jsonLd}}
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K4MQC6F4LY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-K4MQC6F4LY');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8818400833766235"
+    crossorigin="anonymous"></script>
+</head>
+<body class="{{bodyClass}}">
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="/" class="logo">
+          <img src="/assets/images/logo.svg" alt="Finance Calc BR" class="logo-img" />
+          Finance Calc BR
+        </a>
+
+        <div class="nav-controls">
+          <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+            <svg class="theme-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </button>
+
+          <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="/">Home</a></li>
+          <li><a href="/calculadoras">Calculadoras</a></li>
+          <li><a href="/financiamento">Guias</a></li>
+          <li><a href="/cartao">Cartão</a></li>
+          <li><a href="/emprestimos">Empréstimos</a></li>
+          <li><a href="/pix">PIX</a></li>
+          <li><a href="/orcamento">Orçamento</a></li>
+          <li><a href="/investimentos">Investimentos</a></li>
+          <li><a href="/sobre">Sobre</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <article class="content-article {{bodyClass}}">
+      {{breadcrumbs}}
+      {{content}}
+      {{authorBlock}}
+    </article>
+  </main>
+
+  <aside class="sidebar">
+    <!-- AdSense Placeholder - Topo -->
+    <!--
+    <ins class="adsbygoogle"
+      style="display:block"
+      data-ad-client="ca-pub-xxxxxxxxxxxxxxxx"
+      data-ad-slot="xxxxxxxxxx"
+      data-ad-format="auto"
+      data-full-width-responsive="true"></ins>
+    -->
+  </aside>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-copy">
+        <p>&copy; {{year}} Finance Calc BR. Todos os direitos reservados.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/privacidade">Privacidade</a></li>
+        <li><a href="/termos">Termos</a></li>
+        <li><a href="/contato">Contato</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script defer src="/assets/js/app.js"></script>
+  <script defer src="/assets/js/calc/calculator-loader.js"></script>
+</body>
+</html>
