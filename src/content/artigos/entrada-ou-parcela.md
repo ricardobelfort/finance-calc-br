@@ -2,7 +2,7 @@
 title: "Vale a Pena Pagar Entrada? Análise Completa"
 description: "Descubra quando faz sentido pagar uma entrada grande, uma entrada pequena ou nenhuma entrada. Análise matemática simples."
 date: "2026-01-08"
-updated: "2026-01-08"
+updated: "2026-12-06"
 ---
 
 # Vale a Pena Pagar Entrada? Estratégia Completa
@@ -29,10 +29,10 @@ Compra: R$ 20.000 (carro, geladeira, mobília)
 
 - Entrada: R$ 5.000
 - Financiado: R$ 15.000 em 24 meses, 2% juros mensais
-- Parcela: ≈ R$ 720 × 24 = R$ 17.280
-- **Custo total**: R$ 5.000 + R$ 17.280 = **R$ 22.280**
+- Parcela: ≈ R$ 793 × 24 = R$ 19.034
+- **Custo total**: R$ 5.000 + R$ 19.034 = **R$ 24.034**
 
-**Diferença**: R$ 2.280 (pagar à vista é melhor)
+**Diferença**: R$ 4.034 (pagar à vista é melhor)
 
 ---
 
@@ -42,14 +42,14 @@ Compra: R$ 20.000 (carro, geladeira, mobília)
 
 - Entrada: R$ 0
 - Financiado: R$ 20.000 em 24 meses, 2% juros mensais
-- Parcela: ≈ R$ 960 × 24 = R$ 23.040
-- **Custo total**: R$ 23.040
+- Parcela: ≈ R$ 1.057 × 24 = R$ 25.378
+- **Custo total**: R$ 25.378
 
 #### Opção B: Juntar Entrada e Depois Financiar
 
 - Você junta R$ 5.000 por 3 meses
 - Depois financia R$ 15.000 em 24 meses
-- **Benefício**: R$ 2.280 economizados em juros
+- **Benefício**: cerca de R$ 1.344 economizados em juros (R$ 25.378 contra R$ 24.034)
 
 **Conclusão**: Se conseguir juntar entrada rapidamente, compensa.
 
@@ -85,13 +85,13 @@ Exemplo com carro de R$ 40.000, 36 meses, 1,5% juros mensais:
 
 | Entrada         | Valor Financiado | Total de Juros |
 | --------------- | ---------------- | -------------- |
-| R$ 0            | R$ 40.000        | R$ 9.680       |
-| R$ 5.000 (12%)  | R$ 35.000        | R$ 8.470       |
-| R$ 10.000 (25%) | R$ 30.000        | R$ 7.260       |
-| R$ 15.000 (37%) | R$ 25.000        | R$ 6.050       |
-| R$ 20.000 (50%) | R$ 20.000        | R$ 4.840       |
+| R$ 0            | R$ 40.000        | R$ 12.059      |
+| R$ 5.000 (12%)  | R$ 35.000        | R$ 10.552      |
+| R$ 10.000 (25%) | R$ 30.000        | R$ 9.045       |
+| R$ 15.000 (37%) | R$ 25.000        | R$ 7.537       |
+| R$ 20.000 (50%) | R$ 20.000        | R$ 6.030       |
 
-**Cada R$ 5.000 de entrada economiza ≈ R$ 1.210 de juros.**
+**Cada R$ 5.000 de entrada economiza ≈ R$ 1.507 de juros.**
 
 ---
 
@@ -163,22 +163,22 @@ Dar entrada grande não garante que você vai quitar o financiamento. Às vezes 
 
 - Preço: R$ 2.500
 - Desconto à vista: 15% (R$ 2.125)
-- Parcelado: 12 × R$ 240 (com juros 1,5%)
+- Parcelado: 12 × R$ 195 (juros de 1,5% ao mês), total de R$ 2.338, mais caro que os R$ 2.125 à vista
 - **Entrada sugerida**: Nenhuma. Pague à vista se conseguir.
 
 ### Caso 2: Financiamento de Carro
 
 - Preço: R$ 60.000
-- Entrada mínima: R$ 12.000 (20%)
+- Entrada: muitas financeiras pedem em torno de 20% (R$ 12.000), mas varia
 - Financiar: R$ 48.000 em 48 meses, 1% juros mensais
 - **Entrada sugerida**: R$ 15.000-20.000 (25-33%) se possível, para economizar juros
 
 ### Caso 3: Aquisição de Imóvel
 
 - Preço: R$ 400.000
-- Entrada mínima: R$ 80.000 (20%)
+- Entrada: em geral a partir de 20% (R$ 80.000), mas varia por banco e programa
 - Financiar: R$ 320.000 em 360 meses, 0,75% juros mensais
-- **Entrada sugerida**: **O máximo que conseguir** (entrada grande economiza R$ 100.000+ em juros)
+- **Entrada sugerida**: **O máximo que conseguir** (quanto maior a entrada, menos juros em 30 anos, geralmente dezenas de milhares de reais)
 
 ---
 

@@ -2,7 +2,7 @@
 title: "Como os Juros Funcionam de Verdade"
 description: "Entenda os juros: o que são, como são calculados e por que crescem exponencialmente. Explicado de forma simples."
 date: "2026-01-08"
-updated: "2026-01-08"
+updated: "2026-12-06"
 ---
 
 # Como os Juros Funcionam de Verdade
@@ -101,7 +101,7 @@ Se fosse juros simples:
 
 Mas na realidade (juros compostos):
 
-- Total ≈ **R$ 91.000** (surpreendentemente menos!)
+- Total ≈ **R$ 76.200** (bem menos que os R$ 95.000 dos juros simples)
 
 Por quê? Porque você paga o financiamento mensalmente, então a base sobre a qual os juros incidem diminui.
 

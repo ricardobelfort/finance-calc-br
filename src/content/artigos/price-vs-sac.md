@@ -2,7 +2,7 @@
 title: "Price vs SAC: Qual Sistema de Amortização Escolher?"
 description: "Compare os dois principais sistemas de amortização (Tabela Price e SAC). Entenda as diferenças e qual sai mais barato."
 date: "2026-01-08"
-updated: "2026-01-08"
+updated: "2026-12-06"
 ---
 
 # Price vs SAC: Qual Sistema de Amortização Escolher?
@@ -91,7 +91,7 @@ Mesmo empréstimo: **R$ 10.000** em 12 meses com **1% de juros mensais**.
 | ... | ...       | ...       | ...         | ...         |
 | 12  | R$ 841,67 | R$ 8,33   | R$ 833,33   | R$ 0,00     |
 
-**Total de juros**: ≈ R$ 550,00
+**Total de juros**: R$ 650,00
 
 ### Vantagens
 
@@ -115,7 +115,7 @@ Mesmo cenário: **R$ 10.000**, **12 meses**, **1% de juros mensais**
 | ------------------ | ------------- | ------------- | --------------------------- |
 | Primeira parcela   | R$ 888,49     | R$ 933,33     | -R$ 44,84 (Price menor)     |
 | Última parcela     | R$ 888,49     | R$ 841,67     | +R$ 46,82 (SAC menor)       |
-| **Total de Juros** | **R$ 661,88** | **R$ 550,00** | **-R$ 111,88 (SAC melhor)** |
+| **Total de Juros** | **R$ 661,85** | **R$ 650,00** | **-R$ 11,85 (SAC melhor)** |
 | Parcela média      | R$ 888,49     | R$ 887,50     | Praticamente igual          |
 
 ---
@@ -150,9 +150,9 @@ Vamos comparar juros em **36 meses** (cenários comuns):
 
 | Sistema          | Parcela              | Total Pago     | Juros          |
 | ---------------- | -------------------- | -------------- | -------------- |
-| **Price**        | R$ 157,61            | R$ 5.674,03    | R$ 2.674,03    |
-| **SAC**          | R$ 83,33 a R$ 113,61 | R$ 5.220,00    | R$ 2.220,00    |
-| **Economia SAC** | —                    | **-R$ 454,03** | **-R$ 454,03** |
+| **Price**        | R$ 117,70            | R$ 4.237,15    | R$ 1.237,15    |
+| **SAC**          | R$ 143,33 a R$ 85,00 | R$ 4.110,00    | R$ 1.110,00    |
+| **Economia SAC** | —                    | **-R$ 127,15** | **-R$ 127,15** |
 
 ### Cenário 2: Financiamento Imobiliário (360 meses)
 
@@ -162,9 +162,9 @@ Vamos comparar juros em **36 meses** (cenários comuns):
 
 | Sistema          | Parcela               | Total Pago        | Juros             |
 | ---------------- | --------------------- | ----------------- | ----------------- |
-| **Price**        | R$ 2.075,36           | R$ 747.127,44     | R$ 447.127,44     |
-| **SAC**          | R$ 833,33 a R$ 917,50 | R$ 680.625,00     | R$ 380.625,00     |
-| **Economia SAC** | —                     | **-R$ 66.502,44** | **-R$ 66.502,44** |
+| **Price**        | R$ 2.413,87           | R$ 868.992        | R$ 568.992        |
+| **SAC**          | R$ 3.083,33 a R$ 839,58 | R$ 706.125      | R$ 406.125        |
+| **Economia SAC** | —                     | **-R$ 162.867**   | **-R$ 162.867**   |
 
 ---
 

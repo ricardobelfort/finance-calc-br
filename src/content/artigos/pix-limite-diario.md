@@ -1,8 +1,8 @@
 ---
 title: "Limite PIX Diário: Como Funciona, Quanto é e Como Aumentar"
-description: "Entenda os limites do PIX por banco, como aumentar limite diário, limite noturno e proteção contra fraude do Banco Central."
+description: "Como funcionam os limites do Pix definidos pelo Banco Central: limite noturno de R$ 1.000, limites dos bancos, como pedir aumento e quanto tempo leva."
 date: "2026-01-17"
-updated: "2026-01-17"
+updated: "2026-12-06"
 ---
 
 # Limite PIX Diário: Tudo Que Você Precisa Saber
@@ -17,40 +17,25 @@ Neste artigo, vamos entender como funcionam os limites do PIX, por que existem e
 
 **Limite PIX** é o **valor máximo que você pode transferir por dia**.
 
-Cada banco decide seus próprios limites. Não há um limite nacional único.
+Cada banco decide seus próprios limites diurnos. Não há um limite nacional único.
 
 ### Por Que Existem Limites?
 
-1. **Segurança contra fraude**: Se alguém roubar seu celular, não consegue mandar todos seus euros
+1. **Segurança contra fraude**: Se alguém roubar seu celular, não consegue mandar todo o seu dinheiro
 2. **Proteção do Banco Central**: Evita operações suspeitas
 3. **Prevenção de lavagem de dinheiro**: Dificulta transferências ilegais
 4. **Controle de risco**: Banco controla exposição
 
 ---
 
-## Limite Padrão por Banco (2026)
+## O Que o Banco Central Define
 
-**Importante**: Os limites mudam frequentemente. Sempre consulte seu app para valor atual.
+O Banco Central não fixa um limite diário único para todo mundo. As regras gerais são estas:
 
-### Bancos Grandes
+- **Das 6h às 20h:** o limite é definido pelo seu banco, com base no seu perfil de risco e de comportamento.
+- **Das 20h às 6h (período noturno):** o limite é de **R$ 1.000**, a menos que você peça outro valor. Você também pode ajustar o início do período noturno para as 22h.
 
-| Banco           | Limite Diário | Limite por Transação | Limite Noturno |
-| --------------- | ------------- | -------------------- | -------------- |
-| Itaú            | R$ 5.000      | R$ 5.000             | R$ 1.000       |
-| Bradesco        | R$ 5.000      | R$ 5.000             | R$ 1.000       |
-| Caixa           | R$ 5.000      | R$ 5.000             | R$ 1.000       |
-| Banco do Brasil | R$ 10.000     | R$ 10.000            | R$ 1.000       |
-| Santander       | R$ 5.000      | R$ 5.000             | R$ 1.000       |
-
-### Bancos Digitais
-
-| Banco          | Limite Diário        | Limite por Transação |
-| -------------- | -------------------- | -------------------- |
-| Nubank         | R$ 1.000 - R$ 5.000  | R$ 5.000             |
-| Inter          | R$ 10.000            | R$ 10.000            |
-| Banco Original | R$ 5.000 - R$ 10.000 | R$ 10.000            |
-
-**Nota**: Bancos digitais podem ter limites diferentes baseado em histórico de transações.
+Fora isso, cada banco decide os valores. Por isso o seu limite pode ser diferente do de um amigo, mesmo no mesmo banco. **Consulte o aplicativo do seu banco** para ver os limites atuais (o Banco Central publica as regras em [bcb.gov.br/meubc/faqs/p/limites-de-valor-para-as-transacoes-pix](https://www.bcb.gov.br/meubc/faqs/p/limites-de-valor-para-as-transacoes-pix)).
 
 ---
 
@@ -60,7 +45,7 @@ Cada banco decide seus próprios limites. Não há um limite nacional único.
 
 É o **total máximo que você pode enviar em um dia**.
 
-**Exemplo**: Seu banco tem limite de R$ 5.000.
+**Exemplo**: Seu banco tem limite diário de R$ 5.000 (valor de exemplo).
 
 ```
 Hoje você enviou:
@@ -76,7 +61,7 @@ Hoje você enviou:
 
 É o **máximo em uma única transferência**.
 
-**Exemplo**: Seu banco tem limite de R$ 5.000 por transação.
+**Exemplo**: Seu banco tem limite de R$ 5.000 por transação (valor de exemplo).
 
 ```
 Você quer enviar R$ 6.000
@@ -86,29 +71,22 @@ Você quer enviar R$ 6.000
 
 ### 3. Limite Noturno (Proteção contra Fraude)
 
-Entre **20h e 6h da manhã**, o limite é reduzido.
+Entre **20h e 6h da manhã**, o limite é de **R$ 1.000** por padrão (regra do Banco Central).
 
-**Razão**: Protege contra roubo de celular.
+**Razão**: Protege contra roubo de celular e golpes durante a noite.
 
-**Exemplo**:
+**Exemplo** (com limite diurno de R$ 5.000):
 
 ```
-- 19:00 - Limite normal: R$ 5.000
-- 20:30 - Limite reduzido: R$ 1.000
-- 23:59 - Limite reduzido: R$ 1.000
-- 06:00 - Volta a normal: R$ 5.000
+- 19:00 - Limite diurno: R$ 5.000
+- 20:30 - Limite noturno: R$ 1.000
+- 23:59 - Limite noturno: R$ 1.000
+- 06:00 - Volta ao limite diurno
 ```
 
-### 4. Limite para PIX Recorrente
+### 4. Pix Agendado
 
-PIX que se repete automaticamente pode ter limite separado.
-
-**Exemplo**:
-
-- Limite diário comum: R$ 5.000
-- Limite para PIX recorrente: R$ 500 por vez
-
-**Vantagem**: Se seu celular for roubado, não conseguem criar um PIX recorrente grande.
+Para um Pix agendado para o dia seguinte, feito entre 20h e 24h, o limite também é de R$ 1.000, segundo o Banco Central. Nos outros horários, vale o limite que o seu banco definiu.
 
 ---
 
@@ -128,7 +106,7 @@ PIX que se repete automaticamente pode ter limite separado.
 7. Pronto! Limite aumentado
 ```
 
-**Tempo**: Instantâneo (geralmente)
+**Tempo**: o banco pode aceitar ou não o pedido. Se aceitar, o Banco Central informa que o novo limite passa a valer entre 24h e 48h depois do pedido.
 
 ### Método 2: Ligação para Central de Atendimento
 
@@ -139,7 +117,7 @@ Se não conseguir no app:
 2. Informe: "Quero aumentar limite PIX"
 3. Banco pede confirmação de dados pessoais
 4. Aprovar limite (dependendo do histórico)
-5. Pode ser instantâneo ou levar até 24h
+5. O banco decide se aceita. Se aceitar, o novo limite vale em até 48h
 ```
 
 ### Método 3: Visitar Agência Presencialmente
@@ -151,7 +129,7 @@ Se quiser aumentar bastante ou há restrição no app:
 2. Fale com gerente
 3. Explique necessidade de aumento
 4. Assine formulário
-5. Pode ser instantâneo ou levar dias
+5. O banco decide se aceita, e o limite vale em até 48h depois
 ```
 
 ---
@@ -162,9 +140,9 @@ Depende de:
 
 ### 1. Seu Histórico Bancário
 
-- **Novo no banco**: Limite baixo (R$ 1.000 - R$ 2.000)
-- **Cliente antigo com bom histórico**: Limite alto (R$ 20.000+)
-- **Muitas transações bloqueadas**: Banco restringe
+- **Conta nova:** o banco costuma começar com limites mais baixos
+- **Cliente antigo com bom histórico:** tende a ter limites maiores
+- **Muitas transações bloqueadas:** o banco pode restringir
 
 ### 2. Sua Renda
 
@@ -176,16 +154,13 @@ Bancos consultam seu histórico de rendimento:
 
 ### 3. Política do Banco
 
-Cada banco tem máximos diferentes:
-
-- Alguns permitem até R$ 50.000
-- Outros limitam em R$ 10.000
+Cada banco tem máximos diferentes, e o banco pode recusar o aumento. Pergunte pelo app qual é o máximo para o seu perfil.
 
 ---
 
 ## Limite Noturno: Vale a Pena Desativar?
 
-Alguns bancos permitem **desativar proteção noturna**.
+O Banco Central permite que você **peça outro valor para o período noturno** ou ajuste o início para as 22h.
 
 ### Vantagens de Manter Ativado
 
@@ -208,37 +183,7 @@ Alguns bancos permitem **desativar proteção noturna**.
 
 - Confia muito na sua segurança pessoal
 
-Se desativar: **Garanta senhas fortes e biometria ativada**.
-
----
-
-## Limite para PIX Agendado e Recorrente
-
-### PIX Agendado
-
-Limite **geralmente é diferente** do PIX comum:
-
-**Exemplo**:
-
-```
-Limite PIX comum: R$ 5.000
-Limite PIX agendado: R$ 50.000
-```
-
-**Por quê?** Agendado é menos risco (você autoriza com antecedência).
-
-### PIX Recorrente
-
-Limite é **mais restritivo** (para proteção):
-
-**Exemplo**:
-
-```
-Limite PIX comum: R$ 5.000
-Limite PIX recorrente: R$ 500/transação
-```
-
-Você pode criar quantos recorrentes quiser, MAS cada transferência não pode passar do limite.
+Se aumentar o limite noturno: **Garanta senhas fortes e biometria ativada**.
 
 ---
 
@@ -253,7 +198,7 @@ Você pode criar quantos recorrentes quiser, MAS cada transferência não pode p
    - Segurança psicológica também importa
 
 3. **Você trabalha à noite?**
-   - Se sim, talvez desative limite noturno
+   - Se sim, talvez aumente o limite noturno
    - Se não, mantenha ativado
 
 4. **Tem familiares que usam sua conta?**
@@ -371,7 +316,7 @@ Baseado em sua renda mensal:
 - Você consegue aumentar no app ou falando com o banco
 - Limite noturno protege contra fraude (deixe ativado)
 - Escolha limite baseado em sua necessidade + segurança
-- PIX agendado e recorrente podem ter limites diferentes
+- o Pix agendado tem regra própria à noite
 
 ---
 
