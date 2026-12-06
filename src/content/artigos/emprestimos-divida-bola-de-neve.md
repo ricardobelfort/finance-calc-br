@@ -281,7 +281,7 @@ R: Não. Você pode negociar. Eles querem dinheiro, não ego.
 
 **P: Existe "perdão" de dívida?**
 
-R: Para quem está superendividado, a conciliação da Lei 14.181/2021 pode reduzir juros e alongar o prazo. Dívida não some sozinha, mas pode ser repactuada.
+R: Para quem está superendividado, a Lei 14.181/2021 prevê um plano de pagamento de até 5 anos, preservado o mínimo existencial, negociado com todos os credores. Dívida não some sozinha, mas pode ser repactuada.
 
 **P: Quando vai melhorar?**
 

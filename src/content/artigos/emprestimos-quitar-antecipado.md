@@ -85,7 +85,7 @@ Mantém folga para emergência.
 
 Você tem **direito à liquidação antecipada**, total ou parcial, com **redução proporcional dos juros e demais acréscimos** (Código de Defesa do Consumidor, art. 52, § 2º).
 
-O Banco Central também proíbe a cobrança de tarifa pela liquidação antecipada em contratos de pessoa física (Resolução CMN 3.516/2007).
+O Banco Central também proíbe a cobrança de tarifa pela liquidação antecipada em contratos de pessoa física e de micro e pequenas empresas firmados a partir de dezembro de 2007 (Resolução CMN 3.516/2007). Contratos mais antigos podem ter tarifa, se estiver prevista no contrato.
 
 Se o banco cobrar o valor cheio das parcelas futuras, com os juros, ou uma tarifa, peça a revisão e reclame no Banco Central ou no Procon.
 

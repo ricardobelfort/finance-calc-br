@@ -203,7 +203,7 @@ Leia tudo antes de assinar.
 
 | Tipo       | Taxa | Prazo       | Aprovação   | Para Quem     |
 | ---------- | ---- | ----------- | ----------- | ------------- |
-| Consignado (INSS/servidor) | 1,8% | Longo, varia por convênio | Horas | INSS, servidor |
+| Consignado (INSS/servidor) | 1,8% | Até 84 meses (INSS); servidores federais, até 120 parcelas | Horas | INSS, servidor |
 | Consignado (CLT) | 3,7% | Varia | Horas | CLT |
 | Pessoal | 6,5% | 12-60 meses | 1-2 dias | Qualquer um |
 | Rotativo | 15,2% | Cerca de 30 dias | Instantâneo | Qualquer um |

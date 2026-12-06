@@ -146,7 +146,7 @@ Sim. Além dos juros, ainda entram multa e mora.
 
 <details>
 <summary>Quantos meses posso ficar no rotativo?</summary>
-O rotativo vale só até o vencimento da fatura seguinte, cerca de 30 dias. Depois disso, o banco precisa oferecer o parcelamento do saldo (Resolução CMN 4.549/2017).
+O rotativo vale só até o vencimento da fatura seguinte, cerca de 30 dias. Depois disso, o saldo só pode ser financiado por outras modalidades, como o parcelamento da fatura, e o rotativo não pode ser usado de novo sobre valores já parcelados (Resolução CMN 4.549/2017).
 </details>
 
 <details>

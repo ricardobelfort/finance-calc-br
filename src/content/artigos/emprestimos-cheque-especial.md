@@ -203,7 +203,7 @@ Vai notificar. Você repõe logo.
 | Especial   | 7,4%/mês (teto 8%) | Indefinido  | Emergência 1-2 dias       |
 | Pessoal    | 6,5%/mês           | 12-60 meses | Precisa médio/longo prazo |
 | Rotativo   | 15,2%/mês          | Indefinido  | Evitar sempre             |
-| Consignado INSS | 1,8%/mês      | longo (varia) | Aposentado ou pensionista |
+| Consignado INSS | 1,8%/mês      | até 84 meses | Aposentado ou pensionista |
 
 ---
 
