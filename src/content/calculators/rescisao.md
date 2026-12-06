@@ -86,8 +86,11 @@ Demissão por justa causa, rescisão por acordo (art. 484-A da CLT), média de h
 <details>
 <summary>Posso sacar o FGTS se pedir demissão?</summary>
 Não. O saque do saldo e a multa de 40% valem para a demissão sem justa causa. No pedido de demissão o dinheiro continua na conta.
+</details>
 
-No pedido de demissão, as férias proporcionais continuam devidas mesmo com menos de um ano de empresa, segundo o TST. Quem é demitido por justa causa perde as proporcionais.
+<details>
+<summary>Tenho direito a férias proporcionais se pedir demissão?</summary>
+Sim, mesmo com menos de um ano de empresa, segundo o TST. Quem é demitido por justa causa perde as férias proporcionais.
 </details>
 
 <details>
