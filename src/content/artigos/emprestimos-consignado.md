@@ -232,6 +232,7 @@ R: Banco Inter e CEF costumam ser competitivos. Compare.
 
 ## Links Relacionados
 
+- [Calculadora de empréstimo pessoal](/calculadoras/emprestimo-pessoal)
 - [Tipos de Empréstimo: Comparação](/emprestimos)
 - [Empréstimo Pessoal: Alternativa](/emprestimos/pessoal)
 - [Dívida Bola de Neve: Como Escapar](/emprestimos/divida-bola-de-neve)

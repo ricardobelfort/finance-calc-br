@@ -72,7 +72,7 @@ Você compra algo por R$ 1.200 em 12x sem juros.
 Se esse dinheiro estiver rendendo mais que 0%, parcelar pode ser melhor.
 
 Compare no detalhe:
-**[Financiar vs À Vista](/calculadoras/finance-vs-vista)**
+**[Financiar vs À Vista](/calculadoras/financiar-vs-vista)**
 
 ---
 

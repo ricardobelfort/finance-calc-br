@@ -213,6 +213,7 @@ R: Se investe em taxa acima de inflação, ganha real. Com a inflação em 4,63%
 
 ## Links Relacionados
 
+- [Calculadora de juros compostos](/calculadoras/juros-compostos)
 - [Investimentos Básicos: Comece Aqui](/investimentos)
 - [Poupança vs CDB: Onde Colocar](/investimentos/poupanca-vs-cdb)
 - [Tesouro Direto: O Básico](/investimentos/tesouro-direto-basico)

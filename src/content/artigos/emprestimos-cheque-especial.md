@@ -233,6 +233,7 @@ R: Difícil. Taxa é regulada e similar entre bancos.
 
 ## Links Relacionados
 
+- [Calculadora de empréstimo pessoal](/calculadoras/emprestimo-pessoal)
 - [Empréstimo Pessoal: Melhor Opção](/emprestimos/pessoal)
 - [Cartão Rotativo: Também Evitar](/cartao/rotativo)
 - [Guia de Orçamento](/orcamento)

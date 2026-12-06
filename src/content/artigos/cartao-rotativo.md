@@ -58,6 +58,16 @@ Sem pagar nada, uma dívida de R$ 3.000 evoluiria assim:
 
 ---
 
+## O que acontece quando você paga só o mínimo?
+
+- A maior parte do dinheiro vai para **juros**
+- O saldo devedor **quase não diminui**
+- No mês seguinte, os juros incidem sobre um valor ainda maior
+
+Veja o passo a passo em [pagamento mínimo: por que vira uma bola de neve](/cartao/pagar-minimo).
+
+---
+
 ## Simule seu caso real
 
 Use a ferramenta abaixo para ver exatamente quanto o rotativo vai te custar:
@@ -95,9 +105,9 @@ Isso impacta diretamente seu **[orçamento](/orcamento)** e pode forçar você a
 
 ## Como sair do rotativo em 3 passos
 
-1. Pare de usar o cartão
-2. Pague o máximo possível da fatura
-3. Se sobrar, **parcele** e elimine o rotativo
+1. **Pare o sangramento:** não faça novas compras no cartão até regularizar a fatura.
+2. **Troque dívida cara por dívida barata:** parcele a fatura ou faça um empréstimo com juros menores (a média do Banco Central em outubro de 2026 foi de 9,42% ao mês no parcelamento e 6,54% no pessoal, contra 15,19% do rotativo). Compare em [empréstimos](/emprestimos).
+3. **Ajuste o orçamento:** se a fatura está sempre estourando, o problema é estrutural. Veja [como cortar gastos sem sofrer](/orcamento/como-cortar-gastos-sem-sofrer).
 
 Depois disso, foque em montar uma **[reserva de emergência](/orcamento/reserva-emergencia)** para não precisar recorrer ao crédito.
 
@@ -108,6 +118,11 @@ Depois disso, foque em montar uma **[reserva de emergência](/orcamento/reserva-
 <details>
 <summary>Juros do cartão rotativo são legais?</summary>
 Sim. Eles são permitidos, mas estão entre os mais altos do mercado.
+</details>
+
+<details>
+<summary>Existe limite para os juros do cartão?</summary>
+Sim. Desde 3 de janeiro de 2024, os juros e encargos do rotativo e do parcelamento da fatura não podem passar de 100% do valor original da dívida (Lei 14.690/2023, informação do Banco Central).
 </details>
 
 <details>
@@ -130,6 +145,11 @@ Sim. Além dos juros, ainda entram multa e mora.
 </details>
 
 <details>
+<summary>Quantos meses posso ficar no rotativo?</summary>
+O rotativo vale só até o vencimento da fatura seguinte, cerca de 30 dias. Depois disso, o banco precisa oferecer o parcelamento do saldo (Resolução CMN 4.549/2017).
+</details>
+
+<details>
 <summary>O rotativo afeta meu score?</summary>
 Sim. Dívida crescente e uso alto do limite prejudicam sua pontuação.
 </details>
@@ -148,5 +168,7 @@ Se você quer evitar esse tipo de dívida, veja também:
 - [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)
 - [Pagamento mínimo: por que isso vira uma bola de neve](/cartao/pagar-minimo)
 - [Parcelamento da fatura: quando vale a pena](/cartao/parcelamento-fatura)
+- [Por que os juros do cartão são tão altos](/cartao/juros-por-que-tao-alto)
+- [Cashback, milhas e benefícios: o que realmente vale](/cartao/cashback-milhas)
 
 Esses conteúdos formam o **cluster Cartão**, que conecta o uso do cartão ao seu **orçamento**, **empréstimos** e **investimentos**.

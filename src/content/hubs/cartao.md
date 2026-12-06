@@ -3,7 +3,7 @@ title: "Cartão de Crédito: Guia Completo para Usar Bem e Economizar"
 description: Aprenda como usar cartão de crédito do jeito certo, evitar o rotativo, aumentar seu score e transformar o cartão em uma ferramenta financeira.
 type: hub
 date: "2026-01-09"
-updated: "2026-01-15"
+updated: "2026-12-06"
 ---
 
 # Cartão de Crédito: Guia Completo para Usar Bem e Evitar Dívidas
@@ -40,7 +40,7 @@ Quando você paga menos que o total da fatura, o banco escolhe uma dessas opçõ
 | **Parcelamento da fatura** | O valor vira parcelas fixas        | Ainda caro, mas menos pior |
 | **Pagamento integral**     | Nada de juros                      | Melhor cenário             |
 
-> O rotativo pode passar de **12% ao mês**, o que equivale a mais de **300% ao ano**.
+> O rotativo ficou em 15,19% ao mês em outubro de 2026 (média do Banco Central), mais de **400% ao ano**. Desde 2024, os juros e encargos do rotativo e do parcelamento não podem passar de 100% da dívida original (Lei 14.690/2023).
 
 **Simule isso agora:**  
 [Calculadora de Juros do Cartão Rotativo](/calculadoras/juros-cartao-rotativo)
@@ -177,9 +177,9 @@ O fechamento é quando o banco soma suas compras. O vencimento é a data limite 
 
 Aprofunde seu conhecimento com nossos guias práticos:
 
-- [Juros do cartão rotativo: como funciona e como sair dessa armadilha](/cartao/juros-cartao-rotativo)
 - [Limite do cartão: quanto usar sem prejudicar seu score](/cartao/limite)
 - [Cashback, milhas e benefícios: o que realmente vale a pena](/cartao/cashback-milhas)
+- [Crédito rotativo do cartão: custos e como sair](/cartao/rotativo)
 - [Pagamento mínimo: por que isso vira uma bola de neve](/cartao/pagar-minimo)
 - [Parcelamento da fatura: quando vale a pena e quando evitar](/cartao/parcelamento-fatura)
 

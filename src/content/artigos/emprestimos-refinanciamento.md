@@ -228,6 +228,8 @@ R: Mais difícil. Mas alguns bancos ainda refinanciam.
 
 ## Links Relacionados
 
+- [Calculadora de empréstimo pessoal](/calculadoras/emprestimo-pessoal)
+- [Parcelar a fatura ou pagar tudo: calculadora](/calculadoras/parcelar-fatura-vs-pagar-tudo)
 - [Consolidação de Dívida: Como Sair](/cartao/como-sair)
 - [Empréstimo Pessoal: Ferramenta de Refinanciamento](/emprestimos/pessoal)
 - [Como Calcular Dívida Real](/cartao/rotativo)

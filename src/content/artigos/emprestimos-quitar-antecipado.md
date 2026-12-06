@@ -232,6 +232,7 @@ R: Não. É quitação, é tudo de uma vez.
 
 ## Links Relacionados
 
+- [Calculadora de empréstimo pessoal](/calculadoras/emprestimo-pessoal)
 - [Empréstimo Pessoal: Conceitos](/emprestimos/pessoal)
 - [Orçamento Pessoal: Reserve de Emergência](/orcamento/reserva-emergencia)
 - [Investimentos: Melhor que Guardar em Casa](/investimentos)

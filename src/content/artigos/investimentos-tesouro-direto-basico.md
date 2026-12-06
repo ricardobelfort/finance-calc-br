@@ -244,6 +244,7 @@ R: Sim. Protege você de inflação por 30 anos.
 
 ## Links Relacionados
 
+- [Calculadora de juros compostos](/calculadoras/juros-compostos)
 - [CDI, SELIC, IPCA: Entenda as Taxas](/investimentos/cdi-selic-ipca)
 - [Poupança vs CDB: Qual Rende](/investimentos/poupanca-vs-cdb)
 - [Juros Compostos: Como Crescer](/investimentos/juros-compostos)

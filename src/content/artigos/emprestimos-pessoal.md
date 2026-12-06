@@ -11,7 +11,7 @@ Não é servidor? Não é aposentado INSS?
 
 Empréstimo pessoal é sua opção.
 
-Taxa: ~3% ao mês. Aprovação em horas.
+Taxa média: cerca de 6,5% ao mês (Banco Central, out/2026). Aprovação em horas.
 
 ---
 
@@ -270,6 +270,7 @@ R: Sim. Multa de atraso + juros de mora. Evite.
 
 ## Links Relacionados
 
+- [Calculadora de empréstimo pessoal](/calculadoras/emprestimo-pessoal)
 - [Empréstimo Consignado: Ainda Melhor](/emprestimos/consignado)
 - [Cartão Rotativo: Evite](/cartao/rotativo)
 - [Como Sair de Dívida: Guia Completo](/cartao/como-sair)

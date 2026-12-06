@@ -284,6 +284,7 @@ R: 2-4 anos. Normal.
 
 ## Links Relacionados
 
+- [Calculadora de juros compostos](/calculadoras/juros-compostos)
 - [Regra 50-30-20: Planeje](/orcamento/regra-50-30-20)
 - [Investimentos: Após Reserva Pronta](/investimentos)
 - [Orçamento: Como Começar](/orcamento)

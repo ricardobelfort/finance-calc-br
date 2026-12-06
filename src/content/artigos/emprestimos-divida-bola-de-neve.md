@@ -291,6 +291,8 @@ R: Depende de quanto você deve e de quanto sobra por mês. Faça o plano e acom
 
 ## Links Relacionados
 
+- [Calculadora de juros do cartão rotativo](/calculadoras/juros-cartao-rotativo)
+- [Parcelar a fatura ou pagar tudo: calculadora](/calculadoras/parcelar-fatura-vs-pagar-tudo)
 - [Empréstimo Pessoal: Consolidação](/emprestimos/pessoal)
 - [Como Sair de Dívida de Cartão](/cartao/como-sair)
 - [Orçamento: Construir Base Sólida](/orcamento)

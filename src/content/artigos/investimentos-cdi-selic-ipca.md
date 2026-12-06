@@ -224,6 +224,7 @@ R: Indiretamente. SELIC alta → menos empregos. SELIC baixa → mais empregos.
 
 ## Links Relacionados
 
+- [Calculadora de juros compostos](/calculadoras/juros-compostos)
 - [Poupança vs CDB: Entenda as Taxas](/investimentos/poupanca-vs-cdb)
 - [Tesouro Direto: Básico](/investimentos/tesouro-direto-basico)
 - [Juros Compostos: Como Funciona](/investimentos/juros-compostos)

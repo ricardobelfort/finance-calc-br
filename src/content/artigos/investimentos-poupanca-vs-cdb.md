@@ -248,6 +248,7 @@ R: Até R$250k por CPF/banco via FGC (Fundo Garantidor de Crédito).
 
 ## Links Relacionados
 
+- [Calculadora de juros compostos](/calculadoras/juros-compostos)
 - [CDI, SELIC, IPCA: As Taxas](/investimentos/cdi-selic-ipca)
 - [Tesouro Direto: Alternativa a CDB](/investimentos/tesouro-direto-basico)
 - [Juros Compostos: Como Ganhar](/investimentos/juros-compostos)

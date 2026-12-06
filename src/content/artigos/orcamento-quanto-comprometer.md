@@ -237,6 +237,7 @@ R: Se cortar fixas? Imediato. Se esperar por aumento? 6-12 meses.
 
 ## Links Relacionados
 
+- [Calculadora de salário líquido](/calculadoras/salario-liquido)
 - [Orçamento: Regra 50-30-20](/orcamento/regra-50-30-20)
 - [Como Cortar Gastos Sem Sofrer](/orcamento/como-cortar-gastos-sem-sofrer)
 - [Reserva de Emergência](/orcamento/reserva-emergencia)

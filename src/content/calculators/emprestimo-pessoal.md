@@ -2,7 +2,7 @@
 title: "Calculadora de Empréstimo Pessoal"
 description: "Simule parcelas, juros e custo total de um empréstimo pessoal. Veja quanto você realmente vai pagar."
 date: "2026-01-12"
-updated: "2026-01-15"
+updated: "2026-12-06"
 ---
 
 # Calculadora de Empréstimo Pessoal
@@ -62,10 +62,12 @@ Clique em **Calcular** para ver o resultado real.
 
 Você pega **R$ 10.000** a **3% ao mês** por **24 meses**.
 
-A parcela fica cerca de **R$ 588**  
-No final você paga **R$ 14.112**
+A parcela fica cerca de **R$ 590**  
+No final você paga cerca de **R$ 14.171**
 
-Ou seja: **R$ 4.112 só de juros**.
+Ou seja: **cerca de R$ 4.171 só de juros**.
+
+A taxa de 3% é um exemplo. A média do Banco Central para o crédito pessoal sem consignado foi de 6,54% ao mês em outubro de 2026.
 
 ## Perguntas frequentes
 

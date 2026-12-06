@@ -2,7 +2,7 @@
 title: "Guia de Investimentos - Finance Calc BR"
 description: "Aprenda os fundamentos de investimentos: rentabilidade, risco, tipos de aplicação e como começar do zero."
 date: "2026-01-09"
-updated: "2026-01-12"
+updated: "2026-12-06"
 ---
 
 # Guia Completo: Investimentos
@@ -19,7 +19,7 @@ Este hub reúne **tudo que você precisa saber** para começar a investir sem me
 
 ### Por Que Investir?
 
-- **Inflação devora dinheiro.** Poupança rende ~0.5% ao ano. Inflação rouba ~7%.
+- **Inflação corrói o dinheiro parado.** O IPCA acumulou 4,63% em 12 meses até outubro de 2026, e a poupança rende cerca de 8% ao ano, bem menos que um CDB de 100% do CDI (13,65%).
 - **Patrimônio cresce.** Com juros compostos, seu dinheiro trabalha para você.
 - **Segurança financeira.** Aposentadoria decente depende de investimento.
 

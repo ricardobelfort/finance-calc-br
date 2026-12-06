@@ -2,7 +2,7 @@
 title: "Guia de Orçamento Pessoal - Finance Calc BR"
 description: "Aprenda a organizar suas finanças, criar orçamento realista e conquistar controle financeiro."
 date: "2026-01-09"
-updated: "2026-01-12"
+updated: "2026-12-06"
 ---
 
 # Guia Completo: Orçamento Pessoal
@@ -69,7 +69,7 @@ Aluguel, prestação, financiamento... Quanto é seguro?
 Ferramentas para rastrear gastos e orçamento.
 
 - Excel, Google Sheets: Vantagens e desvantagens.
-- Apps populares (Guiabolso, Organizze, etc).
+- Apps como o Organizze e o painel de gastos do app do seu banco.
 - Qual você realmente vai usar?
 - DIY simples vs ferramenta pronta.
 - Integrações automáticas: vale a pena?

@@ -264,6 +264,7 @@ R: Sim, sem custo para você, desde que a nova proposta realmente seja mais bara
 
 ## Links Relacionados
 
+- [Calculadora de empréstimo pessoal](/calculadoras/emprestimo-pessoal)
 - [Empréstimo Pessoal: Melhores Taxas](/emprestimos/pessoal)
 - [Como Sair de Dívida: Estratégias](/cartao/como-sair)
 - [Refinanciamento: Quando Faz Sentido](/emprestimos/refinanciamento)

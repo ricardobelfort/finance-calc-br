@@ -38,7 +38,7 @@ Imagine que você quer comprar uma geladeira que custa **R$ 2.000,00**.
 A loja oferece:
 
 - Desconto de 15% para pagamento à vista
-- Ou 12 parcelas de R$ 185,00 com juros de 2% ao mês
+- Ou 12 parcelas de R$ 189,12 com juros de 2% ao mês
 
 A calculadora mostrará:
 

@@ -146,6 +146,7 @@ Não. A devolução de um empréstimo não é renda. Se houve juros, os juros s�
 
 ## Continue lendo
 
+- [Calculadora de Imposto de Renda mensal](/calculadoras/imposto-de-renda-mensal)
 - [Fiscalização do Pix e do cartão pela Receita](/pix/fiscalizacao)
 - [Como o Pix funciona](/pix/como-funciona)
 - [Limite do Pix](/pix/limite-diario)

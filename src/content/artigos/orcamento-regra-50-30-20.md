@@ -239,6 +239,7 @@ R: Sim. 60-20-20 ou 40-40-20. Mas equilibra.
 
 ## Links Relacionados
 
+- [Calculadora de salário líquido](/calculadoras/salario-liquido)
 - [Orçamento Pessoal: Ferramenta](/orcamento)
 - [Reserva de Emergência: Quanto Guardar](/orcamento/reserva-emergencia)
 - [Investimentos: Onde Colocar os 20%](/investimentos)

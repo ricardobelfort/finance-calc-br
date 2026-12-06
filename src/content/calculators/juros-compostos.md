@@ -27,7 +27,7 @@ Pequenas mudanças na taxa e no prazo têm grande efeito no longo prazo.
 
 ## Exemplo rápido
 
-Com **R$ 1.000** de capital inicial, **R$ 200** de aporte mensal e **1% ao mês** por 36 meses, o saldo final pode ultrapassar **R$ 9.000**. O simulador mostra o crescimento mês a mês.
+Com **R$ 1.000** de capital inicial, **R$ 200** de aporte mensal e **1% ao mês** por 36 meses, o saldo final fica em cerca de **R$ 10.000**. O simulador mostra o crescimento mês a mês.
 
 ## Perguntas frequentes
 
