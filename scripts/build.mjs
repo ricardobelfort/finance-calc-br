@@ -44,6 +44,7 @@ const SECTION_LABELS = {
   investimentos: 'Investimentos',
   financiamento: 'Financiamento',
   pix: 'PIX',
+  trabalho: 'Trabalho e salário',
 };
 
 function humanizeSlug(slug) {
@@ -93,7 +94,7 @@ function getRouteFromPath(filePath) {
     // emprestimos-xxx -> /emprestimos/xxx
     // orcamento-xxx -> /orcamento/xxx
     // investimentos-xxx -> /investimentos/xxx
-    const prefixes = ['cartao', 'emprestimos', 'orcamento', 'investimentos', 'pix'];
+    const prefixes = ['cartao', 'emprestimos', 'orcamento', 'investimentos', 'pix', 'trabalho'];
 
     const matched = prefixes.find((p) => name.startsWith(p + '-'));
     if (matched) {

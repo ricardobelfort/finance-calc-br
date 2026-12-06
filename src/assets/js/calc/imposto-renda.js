@@ -214,7 +214,8 @@
   }
 
   window.__financeCalc = window.__financeCalc || {};
-  const api = { calcMensal, calcAnual, calcINSS };
+  // mount/item/formatBRL são reaproveitados por ferias-13.js e rescisao.js
+  const api = { calcMensal, calcAnual, calcINSS, mount, item, formatBRL };
   window.__financeCalc["imposto-renda-mensal"] = { render: renderMensal, ...api };
   window.__financeCalc["imposto-renda-anual"] = { render: renderAnual, ...api };
 })();

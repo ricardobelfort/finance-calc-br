@@ -81,4 +81,22 @@ assert.equal(rs.calcular({ ...base, admissao: d('2000-01-01'), modalidade: 'sem-
 assert.equal(rs.avosFerias(d('2025-01-01'), d('2025-03-15')), 3);
 assert.equal(rs.avosFerias(d('2025-01-01'), d('2025-03-14')), 2);
 
+// Férias e 13º: contas conferidas à mão
+const fwin = {};
+const fctx = vm.createContext({ window: fwin });
+for (const f of ['imposto-renda.js', 'ferias-13.js']) vm.runInContext(fs.readFileSync(new URL(`../src/assets/js/calc/${f}`, import.meta.url), 'utf-8'), fctx);
+const fe = fwin.__financeCalc['ferias'];
+// R$ 3.000 vendendo 10 dias: gozo de 20 dias = 2.000 + 1/3 (666,67); abono 1.000 + 1/3 (333,33); INSS só sobre 2.666,67
+assert.deepEqual({ ...fe.calcFerias({ salario: 3000, diasVendidos: 10 }) }, {
+  gozados: 20, vendidos: 10, ferias: 2000, tercoFerias: 666.67, abono: 1000, tercoAbono: 333.33,
+  bruto: 4000, inss: 215.68, ir: 0, liquido: 3784.32,
+});
+const f8 = fe.calcFerias({ salario: 8000 }); // sem venda, INSS no teto e IR de 27,5% sem redução
+assert.deepEqual([f8.bruto, f8.inss, f8.ir, f8.liquido], [10666.67, 988.09, 1752.88, 7925.7]);
+assert.equal(fe.calcFerias({ salario: 3000, diasVendidos: 99 }).vendidos, 10); // máximo de 1/3 do período
+// 13º: R$ 5.000 o ano todo dá o mesmo líquido do salário de R$ 5.000 (isento de IR); 2ª parcela desconta a 1ª
+assert.deepEqual({ ...fe.calc13({ salario: 5000 }) }, { avos: 12, total: 5000, primeira: 2500, inss: 501.51, ir: 0, segunda: 1998.49, liquido: 4498.49 });
+const d6 = fe.calc13({ salario: 6000, meses: 6 });
+assert.deepEqual([d6.total, d6.primeira, d6.inss, d6.ir, d6.segunda], [3000, 1500, 248.6, 0, 1251.4]);
+
 console.log('✓ calculadoras: todos os testes passaram');

@@ -728,11 +728,8 @@ hr {
    Responsividade
    ======================================== */
 
-@media (max-width: 768px) {
-  .main-container {
-    padding: var(--spacing-lg) var(--spacing-md);
-  }
-
+/* Menu recolhido (hambúrguer) já a partir de 1100px: com 10 itens, a barra horizontal estoura abaixo disso */
+@media (max-width: 1100px) {
   .nav-controls {
     display: flex;
   }
@@ -775,6 +772,12 @@ hr {
 
   .nav-container {
     gap: var(--spacing-md);
+  }
+}
+
+@media (max-width: 768px) {
+  .main-container {
+    padding: var(--spacing-lg) var(--spacing-md);
   }
 
   h1 {

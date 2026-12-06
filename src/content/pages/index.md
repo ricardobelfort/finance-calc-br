@@ -54,6 +54,9 @@ Essas práticas simples reduzem erros comuns e ajudam a economizar dinheiro ao l
 - [Imposto de Renda mensal 2026](/calculadoras/imposto-de-renda-mensal)
 - [Imposto de Renda anual (declaração 2027)](/calculadoras/imposto-de-renda-anual)
 - [Rescisão 2026: aviso, 13º, férias e FGTS](/calculadoras/rescisao)
+- [Férias 2026 com 1/3 e venda de 10 dias](/calculadoras/ferias)
+- [13º salário 2026: 1ª e 2ª parcela](/calculadoras/decimo-terceiro)
+- [Guia Trabalho e Salário](/trabalho)
 - [Juros do rotativo](/calculadoras/juros-cartao-rotativo)
 - [Parcelar fatura vs pagar tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)
 

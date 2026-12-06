@@ -39,6 +39,8 @@
     'imposto-renda-mensal': '/assets/js/calc/imposto-renda.js',
     'imposto-renda-anual': '/assets/js/calc/imposto-renda.js',
     // lista = dependências primeiro (rescisao.js usa o INSS e o IR de imposto-renda.js)
+    'ferias': ['/assets/js/calc/imposto-renda.js', '/assets/js/calc/ferias-13.js'],
+    'decimo-terceiro': ['/assets/js/calc/imposto-renda.js', '/assets/js/calc/ferias-13.js'],
     'rescisao': ['/assets/js/calc/imposto-renda.js', '/assets/js/calc/rescisao.js'],
   };
 

@@ -24,8 +24,8 @@ Se você está com uma dúvida agora, comece por estas:
 - **[Imposto de Renda Mensal 2026](/calculadoras/imposto-de-renda-mensal)** e **[Anual (declaração 2027)](/calculadoras/imposto-de-renda-anual)**  
   Veja o IR retido no salário e simule a declaração, com a redução da Lei 15.270/2025.
 
-- **[Rescisão 2026](/calculadoras/rescisao)**  
-  Calcule o que você recebe ao sair do emprego: aviso, 13º, férias e FGTS.
+- **[Rescisão](/calculadoras/rescisao)**, **[Férias](/calculadoras/ferias)** e **[13º salário](/calculadoras/decimo-terceiro)**  
+  O que você recebe ao sair do emprego, nas férias e no 13º. Veja o [guia Trabalho e Salário](/trabalho).
 
 - **[Juros do Cartão (Rotativo)](/calculadoras/juros-cartao-rotativo)**  
   Simule como o rotativo e o pagamento mínimo fazem a dívida crescer.
