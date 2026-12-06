@@ -2,7 +2,7 @@
 title: "Quitar Empréstimo Antecipado: Vale a Pena?"
 description: "Descubra se pagar empréstimo antes do prazo economiza juros e quando fazer."
 date: "2026-01-09"
-updated: "2026-01-09"
+updated: "2026-12-06"
 ---
 
 # Quitar Antecipadamente: Vale a Pena?
@@ -21,24 +21,23 @@ Pensa: "Vou quitar o empréstimo agora."
 
 ### Cenário: Não Quita
 
-- Empréstimo: R$10.000 em 24 parcelas, 3%/mês
-- Parcela: R$455/mês
-- Juros totais pagos: ~R$2.920
-- Total pago: R$12.920
+- Empréstimo: R$ 10.000 em 24 parcelas, 3%/mês (taxa de exemplo)
+- Parcela: cerca de R$ 590/mês
+- Juros totais pagos: cerca de R$ 4.170
+- Total pago: cerca de R$ 14.170
 
 ### Cenário: Quita Metade (Mês 12)
 
-- 12 meses pagos: R$455 × 12 = R$5.460
-- Saldo devedor restante: ~R$5.500
-- Se quita R$5.500 agora: Economiza juros futuros (~R$1.500)
-- **Economia:** R$1.500
+- 12 parcelas pagas: R$ 590 × 12 = R$ 7.080
+- Saldo devedor restante: cerca de R$ 5.870
+- Se quita R$ 5.870 agora, deixa de pagar as 12 parcelas restantes (R$ 7.080)
+- **Economia:** cerca de R$ 1.210
 
 ### Cenário: Quita Tudo Agora (Mês 1)
 
-- Valor para quitar: R$10.000 (pode ter desconto)
-- Juros futuros economizados: ~R$2.920
-- Menos possível desconto de banco: ~R$0-200
-- **Economia:** ~R$2.700
+- Valor para quitar: o saldo devedor com desconto proporcional dos juros
+- Juros futuros economizados: quase todos, cerca de R$ 4.170
+- **Economia:** perto de R$ 4.000
 
 ---
 
@@ -54,15 +53,11 @@ Se ia tirar de poupança/investimento: Cuidado.
 
 ### Fator 2: Taxa do Empréstimo vs Investimento
 
-**Empréstimo:** 3%/mês = 36%/ano
+**Empréstimo:** 3%/mês equivale a cerca de 42,6% ao ano.
 
-**Investimento você pode fazer:**
+**Investimentos de renda fixa** (poupança, CDB, Tesouro) rendem, no Brasil, uma fração disso.
 
-- Poupança: 0.5%/ano (péssimo)
-- CDB: 4%/ano (ruim)
-- Tesouro: 5%/ano (ruim)
-
-Taxa de empréstimo > taxa de investimento.
+Quando a taxa do empréstimo é maior que o rendimento do investimento, quitar rende mais que investir.
 
 **Conclusão: Quita faz sentido.**
 
@@ -88,25 +83,13 @@ Mantém folga para emergência.
 
 ### Multa por Antecipação
 
-Alguns contratos cobram multa se quita antes do prazo.
+Você tem **direito à liquidação antecipada**, total ou parcial, com **redução proporcional dos juros e demais acréscimos** (Código de Defesa do Consumidor, art. 52, § 2º).
 
-Geralmente ~1-2% do valor.
+O Banco Central também proíbe a cobrança de tarifa pela liquidação antecipada em contratos de pessoa física (Resolução CMN 3.516/2007).
 
-**Efeito:**
+Se o banco cobrar o valor cheio das parcelas futuras, com os juros, ou uma tarifa, peça a revisão e reclame no Banco Central ou no Procon.
 
-- Valor para quitar: R$10.000 + R$200 multa = R$10.200
-- Economia em juros: R$2.700
-- Net: Ainda economiza R$2.500
-
-**Mesmo com multa, vale a pena quitar.**
-
-### Juros Pré-Calculados
-
-Alguns empréstimos já incluem todos os juros.
-
-Se quita antes, não tem devolução de juros (em alguns contratos).
-
-**Lê seu contrato.**
+**Peça sempre o saldo devedor atualizado para quitação, por escrito, e compare com o valor que o banco informou.**
 
 ---
 
@@ -132,7 +115,7 @@ Quita parte/todo empréstimo.
 
 ### Cenário 3: Taxa do Empréstimo Muito Alta
 
-Empréstimo em 10% ao mês (ex: agiota).
+Empréstimo com juros muito altos, como um rotativo do cartão (15% ao mês) ou um agiota.
 
 Qualquer dinheiro extra vai para quitar.
 
@@ -152,15 +135,15 @@ Quita empréstimo, quebra carro, enterra em dívida pior.
 
 Raro, mas possível.
 
-CDB prefixado em 8%/ano, empréstimo em 1.5%/mês (18%/ano).
+Se o empréstimo tem juros baixos, como um consignado (cerca de 1,8% ao mês), e você consegue um investimento seguro com rendimento maior, vale comparar.
 
-Melhor: Quita 70%, investe 30%.
+Veja também o custo de oportunidade da reserva de emergência.
 
 ### Cenário 3: Fluxo de Caixa Apertado
 
 Você precisa dessa grana para viver próximos 3 meses.
 
-Empréstimo fica em 24 parcelas de R$455.
+Empréstimo fica em 24 parcelas de cerca de R$ 590.
 
 ✗ **Não quita, mantém caixa.**
 
@@ -191,16 +174,16 @@ Se apertado, mas consegue aumentar parcela:
 
 Em vez de:
 
-- 24 parcelas de R$455
+- 24 parcelas de cerca de R$ 590
 
 Faz:
 
-- 18 parcelas de R$550
+- 18 parcelas de cerca de R$ 727 (mesma taxa de 3%)
 
 Resultado:
 
 - Acaba empréstimo 6 meses antes
-- Economiza ~6 meses de juros
+- Paga menos juros no total (cerca de R$ 3.090 em vez de R$ 4.170)
 - Parcela cabe no orçamento
 
 ---
@@ -212,7 +195,7 @@ Responda:
 1. **Tem o dinheiro?** Sim/Não
 2. **Tem 6+ meses de reserva?** Sim/Não
 3. **Taxa empréstimo > 5%/mês?** Sim/Não
-4. **Contrato tem multa?** Sim/Não
+4. **O banco informou o valor correto com desconto de juros?** Sim/Não
 5. **Vai precisar dessa grana em 3 meses?** Sim/Não
 
 **Pontuação:**

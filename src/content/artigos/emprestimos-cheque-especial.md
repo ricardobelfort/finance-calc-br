@@ -2,7 +2,7 @@
 title: "Cheque Especial: A Armadilha Silenciosa"
 description: "Juros altíssimos, cobrado sem você perceber. Como funciona e como escapar do cheque especial."
 date: "2026-01-09"
-updated: "2026-01-09"
+updated: "2026-12-06"
 ---
 
 # Cheque Especial: A Armadilha Silenciosa
@@ -37,17 +37,19 @@ Banco cobre, e cobra juros.
 
 ### Taxa de Juros
 
-- **CEF:** ~0.5% ao dia = 15% ao mês
-- **Itaú/Bradesco:** ~0.4% ao dia = 12% ao mês
-- **Santander:** ~1% ao dia = 30% ao mês
+Desde janeiro de 2020, os juros do cheque especial têm **teto de 8% ao mês** para pessoa física (Resolução CMN 4.765/2019, art. 3º). A taxa média cobrada pelos bancos em outubro de 2026 foi de **7,42% ao mês**, segundo o Banco Central.
 
-### Comparação Anual
+### Comparação (médias do Banco Central, outubro de 2026)
 
-- Cheque especial: 120-360% ao ano
-- Cartão rotativo: 144% ao ano
-- Empréstimo pessoal: 36% ao ano
+| Modalidade | Juros ao mês |
+| ---------- | ------------ |
+| Cartão rotativo | 15,19% |
+| Parcelamento da fatura | 9,42% |
+| Cheque especial | 7,42% |
+| Empréstimo pessoal (sem consignado) | 6,54% |
+| Consignado INSS | 1,76% |
 
-**Cheque especial é tão caro quanto cartão, às vezes pior.**
+**O cheque especial é mais barato que o rotativo, mas custa mais que um empréstimo pessoal.**
 
 ---
 
@@ -55,12 +57,12 @@ Banco cobre, e cobra juros.
 
 ### Motivo 1: Juros Cobrados Diariamente
 
-Não é juros ao mês. É ao **dia**.
+A taxa é mensal, mas o banco cobra proporcional aos **dias** em que a conta ficou negativa.
 
 - Você fica -R$100 por 3 dias
-- Juros diários: 0.5% × 3 = 1.5% = R$1.50 em juros
+- Com 7,42% ao mês, são cerca de R$ 0,74 em juros
 
-Isso que parece nada, mas acumula rápido.
+Parece nada, mas se o saldo negativo vira rotina, os juros se acumulam sobre o próprio saldo devedor.
 
 ### Motivo 2: Automático e Invisível
 
@@ -90,10 +92,10 @@ Sem perceber, deve R$3-5k.
 
 ### Cenário Típico
 
-- **Mês 1:** Conta fica negativa por 5 dias. Juros: R$50. Repõe saldo, fica ok.
-- **Mês 2:** Fica negativa por 10 dias. Juros: R$100. Fica meio apertado.
-- **Mês 3:** Fica negativa por 20 dias. Juros: R$300. Difícil repor.
-- **Mês 4:** Não consegue repor. Deve R$2.000 + juros comendo.
+- **Mês 1:** a conta fica negativa por poucos dias e você repõe o saldo.
+- **Mês 2:** fica negativa por mais tempo, e os juros do mês anterior já entram na conta.
+- **Mês 3:** o salário entra e quase tudo cobre o negativo; sobra pouco para o mês.
+- **Mês 4:** você já precisa do limite para pagar as despesas básicas.
 
 ---
 
@@ -105,7 +107,7 @@ Sem perceber, deve R$3-5k.
 
 - Carro quebra, precisa de R$500 já
 - Fica -R$500 por 2 dias
-- Juros: ~R$5
+- Juros: cerca de R$ 2,50 (a 7,42% ao mês)
 - Repõe próximo dia que recebe
 
 Isso é usar cheque especial corretamente.
@@ -122,7 +124,7 @@ Ficar negativo todo mês é pecado.
 
 ### Passo 1: Calcule EXATAMENTE Quanto Deve
 
-Não é "uns R$1.500". É exatamente R$1.463 (com juros do período).
+Não é "uns R$ 1.500". Veja o valor exato no extrato ou no aplicativo do banco, com os juros do período.
 
 ### Passo 2: Escolha Estratégia
 
@@ -136,7 +138,7 @@ Paga tudo, limpa saldo.
 
 #### Estratégia B: Pedir Empréstimo
 
-Pega empréstimo pessoal de R$1.500 (3% ao mês).
+Pega empréstimo pessoal de R$ 1.500 (cerca de 6,5% ao mês na média, menos com consignado).
 
 Paga o especial.
 
@@ -198,10 +200,10 @@ Vai notificar. Você repõe logo.
 
 | Opção      | Taxa       | Prazo       | Quando Usar               |
 | ---------- | ---------- | ----------- | ------------------------- |
-| Especial   | 12-15%/mês | Indefinido  | Emergência 1-2 dias       |
-| Pessoal    | 3%/mês     | 12-60 meses | Precisa médio/longo prazo |
-| Cartão     | 12%/mês    | Indefinido  | Evitar sempre             |
-| Consignado | 2%/mês     | 12-84 meses | Se servidor (melhor)      |
+| Especial   | 7,4%/mês (teto 8%) | Indefinido  | Emergência 1-2 dias       |
+| Pessoal    | 6,5%/mês           | 12-60 meses | Precisa médio/longo prazo |
+| Rotativo   | 15,2%/mês          | Indefinido  | Evitar sempre             |
+| Consignado INSS | 1,8%/mês      | longo (varia) | Aposentado ou pensionista |
 
 ---
 

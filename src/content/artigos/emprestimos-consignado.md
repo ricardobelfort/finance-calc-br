@@ -2,16 +2,16 @@
 title: "Empréstimo Consignado: O Mais Barato do Mercado"
 description: "Juros baixos, desconto automático em folha. Como funciona e quem pode fazer empréstimo consignado."
 date: "2026-01-09"
-updated: "2026-01-09"
+updated: "2026-12-06"
 ---
 
 # Empréstimo Consignado: A Melhor Taxa
 
-Se você é servidor público ou aposentado pelo INSS, **empréstimo consignado é a melhor opção de crédito do mercado.**
+Se você é servidor público, aposentado ou pensionista do INSS, **empréstimo consignado é a opção de crédito mais barata do mercado.**
 
-Taxa: ~2% ao mês (24% ao ano).
+Taxa média em outubro de 2026, segundo o Banco Central: **1,76% ao mês** para INSS e **1,77%** para servidores públicos. Para trabalhadores do setor privado (CLT), a média foi de 3,72% ao mês.
 
-Compare com cartão (144% ao ano) e empréstimo pessoal (36% ao ano).
+Compare com o empréstimo pessoal sem consignado (6,54% ao mês) e o rotativo do cartão (15,19% ao mês).
 
 ---
 
@@ -37,10 +37,10 @@ Compare com cartão (144% ao ano) e empréstimo pessoal (36% ao ano).
 - Servidores públicos estaduais/municipais
 - Aposentados pelo INSS
 - Pensionistas do INSS
+- Trabalhadores CLT, pelo Crédito do Trabalhador (Lei 15.179/2025), com desconto na folha via eSocial e margem de 35%
 
 ### Não Pode Fazer
 
-- Trabalhador formal (CLT) comum
 - Autônomos
 - MEIs/PJs
 - Desempregados
@@ -51,17 +51,20 @@ Compare com cartão (144% ao ano) e empréstimo pessoal (36% ao ano).
 
 ### Vantagem 1: Taxa Baixíssima
 
-- Consignado: 2% ao mês (24%/ano)
-- Pessoal: 3.5% ao mês (42%/ano)
-- Cartão: 12% ao mês (144%/ano)
+Médias do Banco Central em outubro de 2026:
 
-Simulação R$10.000:
+- Consignado INSS: 1,76% ao mês
+- Consignado setor privado (CLT): 3,72% ao mês
+- Pessoal sem consignado: 6,54% ao mês
+- Cartão rotativo: 15,19% ao mês
 
-- Consignado (24 meses): Juros ~R$2.500
-- Pessoal (24 meses): Juros ~R$4.500
-- Cartão: Juros ~R$40.000+ (em rotativo)
+Simulação de R$ 10.000 em 24 meses:
 
-**Economia consignado vs pessoal: R$2.000**
+- Consignado INSS (1,76%): juros de cerca de R$ 2.350
+- Consignado CLT (3,72%): juros de cerca de R$ 5.290
+- Pessoal (6,54%): juros de cerca de R$ 10.090
+
+**Economia do consignado INSS contra o pessoal: quase R$ 7.700.**
 
 ### Vantagem 2: Aprovação Rápida
 
@@ -91,7 +94,7 @@ Parcelas fixas. Sabe exatamente quanto paga.
 
 1. **Vá ao banco.** Ou acesse via app (maioria tem)
 2. **Pede empréstimo consignado**
-3. **Informa:** Quanto quer (máximo ~30% do salário)
+3. **Informa:** Quanto quer (a parcela respeita a margem consignável, em geral 35% da renda)
 4. **Banco oferece:** Taxa, prazos, parcelas
 5. **Assina contrato**
 6. **Pronto!** Dinheiro em horas
@@ -113,17 +116,15 @@ Parcelas fixas. Sabe exatamente quanto paga.
 
 ### Por Tipo de Beneficiário
 
-- INSS: ~2.5% ao mês
-- Servidores federais: ~2% ao mês
-- Estaduais/municipais: ~2-3% ao mês
+Médias do Banco Central em outubro de 2026:
+
+- INSS: 1,76% ao mês
+- Servidores públicos: 1,77% ao mês
+- Setor privado (CLT): 3,72% ao mês
 
 ### Por Banco
 
-Banco A: 2% ao mês
-Banco B: 2.5% ao mês
-Banco C: 1.8% ao mês
-
-**Diferença de 0.7%:** Em R$10k, economiza ~R$1.680 em 24 meses.
+A taxa muda de banco para banco. Em R$ 10.000 em 24 meses, cada 0,5 ponto percentual a mais por mês significa cerca de R$ 600 a mais de juros. Peça simulação em pelo menos três bancos e compare o **custo efetivo total (CET)**.
 
 **Compare bancos!**
 
@@ -133,18 +134,18 @@ Banco C: 1.8% ao mês
 
 ### Máximo Permitido
 
-**30% da renda** é o padrão.
+Para aposentados e pensionistas do INSS, a margem é de **35%** do benefício para o empréstimo consignado, mais 5% para o cartão consignado de crédito e 5% para o cartão consignado de benefício (informação do INSS). A margem de servidores federais e de trabalhadores CLT também é de até 35% para o empréstimo.
 
-- Salário: R$2.000
-- Máximo consignado: R$600/mês (30%)
+- Benefício: R$ 2.000
+- Máximo de parcelas de empréstimo consignado: R$ 700/mês (35%)
 
 ### Múltiplos Empréstimos
 
-Você consegue 2-3 empréstimos consignados simultâneos, desde que total < 30%.
+Você consegue 2-3 empréstimos consignados simultâneos, desde que o total das parcelas caiba na margem.
 
-- Empréstimo 1: R$300/mês
-- Empréstimo 2: R$200/mês
-- Total: R$500/mês (dentro dos 30%)
+- Empréstimo 1: R$ 400/mês
+- Empréstimo 2: R$ 300/mês
+- Total: R$ 700/mês (dentro da margem de 35% de uma renda de R$ 2.000)
 
 ---
 
@@ -180,7 +181,7 @@ Dinheiro cai em horas na sua conta.
 
 ### Risco 1: Sobre-endividamento
 
-Limite de 30% é para você não ficar apertado.
+A margem existe para você não ficar apertado.
 
 Se pega o máximo, deixa pouca folga.
 
@@ -202,9 +203,10 @@ Leia tudo antes de assinar.
 
 | Tipo       | Taxa | Prazo       | Aprovação   | Para Quem     |
 | ---------- | ---- | ----------- | ----------- | ------------- |
-| Consignado | 2%   | 12-84 meses | Horas       | Servidor/INSS |
-| Pessoal    | 3.5% | 12-60 meses | 1-2 dias    | Qualquer um   |
-| Cartão     | 12%  | Variável    | Instantâneo | Qualquer um   |
+| Consignado (INSS/servidor) | 1,8% | Longo, varia por convênio | Horas | INSS, servidor |
+| Consignado (CLT) | 3,7% | Varia | Horas | CLT |
+| Pessoal | 6,5% | 12-60 meses | 1-2 dias | Qualquer um |
+| Rotativo | 15,2% | Cerca de 30 dias | Instantâneo | Qualquer um |
 
 ---
 

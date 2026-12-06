@@ -2,7 +2,7 @@
 title: "Portabilidade de Crédito: Pague Menos"
 description: "Transferir seu empréstimo para banco com taxa menor. Como funciona e quanto você economiza."
 date: "2026-01-09"
-updated: "2026-01-09"
+updated: "2026-12-06"
 ---
 
 # Portabilidade de Crédito: Pague Menos
@@ -37,15 +37,17 @@ Pode transferir? **Sim. Isso é portabilidade.**
 
 **Taxa Atual:**
 
-- Juros: ~R$3.480
-- Total pago: R$13.480
+- Parcela: cerca de R$ 623
+- Juros: cerca de R$ 4.945
+- Total pago: cerca de R$ 14.945
 
 **Nova Taxa:**
 
-- Juros: ~R$2.640
-- Total pago: R$12.640
+- Parcela: cerca de R$ 578
+- Juros: cerca de R$ 3.870
+- Total pago: cerca de R$ 13.870
 
-**Economia: R$840**
+**Economia: cerca de R$ 1.075**
 
 **É bom? Depende do custo de transferência (vê abaixo).**
 
@@ -95,23 +97,17 @@ Você continua pagando, mas com Banco B e taxa melhor.
 
 ### Quanto Cobra o Banco Novo?
 
-Geralmente: **Grátis** ou **Até R$100**
+Pelas regras do Banco Central (Resolução CMN 4.292/2013, hoje consolidada na Resolução CMN 5.057/2022), a portabilidade **não pode ter custo para você**.
 
-Alguns bancos oferecem sem cobrar (captação de cliente).
+### E o Banco Antigo?
 
-### Quanto Cobra o Banco Antigo?
+O banco original é obrigado a aceitar a portabilidade e a pedir ao novo banco os recursos em até 5 dias úteis. Ele pode exigir ressarcimento do custo de originação do contrato ao novo banco, mas **não pode repassar esse valor a você**.
 
-Alguns bancos antigos cobram "multa" ou taxa de transferência.
+Se cobrarem algo de você, contesta e reclama no Banco Central.
 
-Isso é **abusivo** e você pode contestar.
+### Atenção ao Contrato Novo
 
-**Regra:** Banco antigo não deveria cobrar nada (seu direito é portabilidade livre).
-
-### Net Net
-
-Se economizar R$840 e custo é R$100, tá bom.
-
-Se custo é R$500, pode não valer.
+O custo real a comparar é o **CET** do contrato novo contra o saldo do antigo. Se a parcela nova for maior que a atual, o novo banco precisa do seu consentimento formal e específico.
 
 ---
 
@@ -119,21 +115,15 @@ Se custo é R$500, pode não valer.
 
 ### Economia > Custo de Transferência
 
-Economia deve ser > R$300-400 para valer a pena.
-
-Abaixo disso, é muito trabalho por pouco ganho.
+Como não há custo de transferência, qualquer economia real já é ganho, desde que o CET e o prazo sejam comparáveis. Se a economia for muito pequena, pode não compensar o trabalho.
 
 ### Taxa Diferença Significativa
 
-Se taxa cai 0.1%, economiza ~R$100 total.
+Em R$ 10 mil e 24 meses, partindo de 3,5% ao mês:
 
-Se taxa cai 0.5%, economiza ~R$500 total.
-
-Pela lógica:
-
-- 0.1% diferença: Não vale
-- 0.5% diferença: Vale
-- 1% diferença: Muito bom
+- Taxa 0,1 ponto menor (3,4%): economiza cerca de R$ 160
+- Taxa 0,5 ponto menor (3,0%): economiza cerca de R$ 770
+- Taxa 1 ponto menor (2,5%): economiza cerca de R$ 1.530
 
 ---
 
@@ -186,7 +176,7 @@ Compara taxa.
 
 ### Passo 4: Escolhe Melhor
 
-Se diferença > 0.3%, considera portabilidade.
+Se a diferença de taxa passar de 0,3 ponto ao mês, vale pedir a simulação.
 
 ### Passo 5: Solicita
 
@@ -254,11 +244,11 @@ R: Um pouco, mas levanta rapidinho (2-3 meses).
 
 **P: Quanto tempo leva?**
 
-R: 1-7 dias. Geralmente 3-5 dias.
+R: O banco original tem 5 dias úteis para pedir os recursos ao novo banco, e a conclusão leva alguns dias úteis. O prazo exato varia.
 
 **P: Posso fazer portabilidade de novo?**
 
-R: Sim. Mas faz sentido só se economizar > R$300 total.
+R: Sim, sem custo para você, desde que a nova proposta realmente seja mais barata (compare o CET).
 
 ---
 
@@ -267,7 +257,7 @@ R: Sim. Mas faz sentido só se economizar > R$300 total.
 | Cenário                  | Banco Inicial | Banco Novo | Economia |
 | ------------------------ | ------------- | ---------- | -------- |
 | Sem mudança              | 3.5%/mês      | N/A        | R$0      |
-| Com portabilidade (2.8%) | 3.5%          | 2.8%       | R$700    |
+| Com portabilidade (2.8%) | 3.5%          | 2.8%       | ~R$ 1.075 |
 | Esperar acabar contrato  | 3.5%          | N/A        | R$0      |
 
 ---

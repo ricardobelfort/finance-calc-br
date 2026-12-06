@@ -2,7 +2,7 @@
 title: "Dívida Bola de Neve: Como Escapar"
 description: "Múltiplos empréstimos acumulados crescendo. Estratégias para organizar, negociar e sair."
 date: "2026-01-09"
-updated: "2026-01-09"
+updated: "2026-12-06"
 ---
 
 # Dívida Bola de Neve: Como Escapar
@@ -75,9 +75,11 @@ Atacar dívidas **com juros mais altos primeiro**.
 
 1. Lista todas as dívidas com taxas
 
-   - Cartão rotativo: 12%/mês
-   - Cheque especial: 10%/mês
-   - Empréstimo pessoal: 3%/mês
+   - Cartão rotativo: cerca de 15%/mês
+   - Cheque especial: cerca de 7,4%/mês (teto de 8%)
+   - Empréstimo pessoal: cerca de 6,5%/mês
+
+   (Médias do Banco Central em outubro de 2026. Use as taxas do seu contrato.)
 
 2. Ordena por taxa (maior primeiro)
 
@@ -137,7 +139,7 @@ Unificar todas em UM empréstimo.
 ### Como Fazer
 
 1. Calcula TUDO que deve: R$10.000
-2. Pede empréstimo de R$10.000 (nova taxa, ex: 2.5%/mês)
+2. Pede empréstimo de R$10.000 (nova taxa, ex: 2,5%/mês, o que só é realista com consignado)
 3. Paga todas dívidas antigas
 4. Fica só com UM empréstimo
 
@@ -163,7 +165,7 @@ Se está em atraso, banco oferece planos:
 1. Você está atrasando fatura
 2. Banco liga: "Temos programa de recuperação"
 3. Oferece: Juros reduzidos + parcelas maiores + prazo estendido
-4. Exemplo: 12%/mês vira 4%/mês em 36 parcelas
+4. Exemplo hipotético: uma taxa de 15%/mês pode virar algo perto de 5%/mês em 36 parcelas. Confira o CET antes de aceitar, porque as condições variam de banco para banco.
 
 ### Vantagem
 
@@ -213,11 +215,11 @@ Dívida cai **2x mais rápido**.
 
 Faz lista:
 
-- Cartão 1: R$3.000, 12%, R$300 juros
-- Cartão 2: R$1.500, 12%, R$150 juros
-- Empréstimo: R$5.000, 3%, R$125 juros
-- Cheque: R$800, 10%, R$80 juros
-- **Total:** R$10.300, com ~R$655 em juros
+- Cartão 1: R$ 3.000, 15%, R$ 450 de juros por mês
+- Cartão 2: R$ 1.500, 15%, R$ 225 de juros por mês
+- Empréstimo: R$ 5.000, 6,5%, R$ 325 de juros por mês
+- Cheque: R$ 800, 7,4%, R$ 59 de juros por mês
+- **Total:** R$ 10.300, com ~R$ 1.059 em juros por mês
 
 **Passo 2: Calcula proporção**
 
@@ -267,11 +269,11 @@ Sem exceção. Nunca.
 
 **P: Preciso de ajuda profissional?**
 
-R: Dívida > 4x renda? Sim, consider advogado de insolvência.
+R: Se a dívida passou de 4x a renda e você não consegue pagar, procure o Procon ou a Defensoria Pública. A Lei 14.181/2021 (superendividamento) prevê conciliação com todos os credores de uma vez.
 
 **P: Score vai ficar como?**
 
-R: Vai cair bastante. Leva 3-5 anos para recuperar.
+R: Cai enquanto houver atraso e negativação. O nome sujo sai quando a dívida é paga e, no máximo, depois de 5 anos (Código de Defesa do Consumidor, art. 43, § 1º). O score se recupera com o tempo e com contas pagas em dia, sem prazo oficial.
 
 **P: Preciso pedir desculpas para credores?**
 
@@ -279,11 +281,11 @@ R: Não. Você pode negociar. Eles querem dinheiro, não ego.
 
 **P: Existe "perdão" de dívida?**
 
-R: Em casos muito graves, programa de insolvência. Raro.
+R: Para quem está superendividado, a conciliação da Lei 14.181/2021 pode reduzir juros e alongar o prazo. Dívida não some sozinha, mas pode ser repactuada.
 
 **P: Quando vai melhorar?**
 
-R: Depende de quanto deve. 2-3 anos no mínimo.
+R: Depende de quanto você deve e de quanto sobra por mês. Faça o plano e acompanhe a evolução a cada mês.
 
 ---
 

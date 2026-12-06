@@ -2,7 +2,7 @@
 title: "Refinanciamento: Quando Faz Sentido Fazer"
 description: "Consolidar ou renegociar dívidas. Quando refinanciar é bom e quando é armadilha."
 date: "2026-01-09"
-updated: "2026-01-09"
+updated: "2026-12-06"
 ---
 
 # Refinanciamento: Quando Faz Sentido
@@ -20,7 +20,7 @@ Soa bom. Mas **nem sempre é**.
 ### Motivos Para Fazer
 
 1. **Consolidação:** Unificar 3 dívidas em 1
-2. **Redução de taxa:** Dívida A (5% mês) vira Dívida B (2% mês)
+2. **Redução de taxa:** Dívida A (9% ao mês) vira Dívida B (2% ao mês)
 3. **Extensão de prazo:** 24 parcelas vira 60 parcelas
 
 ---
@@ -55,27 +55,25 @@ Financeiro: Se taxa do empréstimo < média das 4 antigas, economiza.
 
 ### Exemplo
 
-Deve R$10.000 em cartão rotativo (12% ao mês).
+Deve R$ 10.000 no parcelamento da fatura do cartão (9,42% ao mês, média do Banco Central em outubro de 2026).
 
-Refinancia para empréstimo pessoal (3% ao mês).
+Refinancia para um consignado (1,76% ao mês, para INSS ou servidor) ou para um empréstimo pessoal (6,54% ao mês).
 
 ### Calcula Ganho
 
 **Cenário 1: Sem Refinanciar**
 
-- Paga R$500/mês
-- Mês 1: Paga R$500, deve R$10.100 (juros comeram ganho)
-- Mês 20: Ainda deve R$10.000+
-- Nunca sai
+- Parcelamento em 24x a 9,42%: parcela de cerca de R$ 1.065, total de cerca de R$ 25.550
+- Se você paga só o mínimo e cai no rotativo (15,19% ao mês), os juros comem o pagamento
+- Pelo teto da Lei 14.690/2023, os juros do rotativo e do parcelamento ficam limitados a 100% da dívida original, mas isso ainda dobra o valor
 
 **Cenário 2: Refinancia**
 
-- Empréstimo de R$10.000 em 24x
-- Parcela: ~R$450/mês
-- Juros totais: ~R$2.800
+- Consignado de R$ 10.000 em 24x a 1,76%: parcela de cerca de R$ 514, juros de cerca de R$ 2.350
+- Pessoal de R$ 10.000 em 24x a 6,54%: parcela de cerca de R$ 837, juros de cerca de R$ 10.090
 - Sai em 24 meses
 
-**Economiza:** ~R$30.000 vs rotativo infinito
+**Economiza:** muito com o consignado, e algo com o pessoal quando o teto de 100% não se aplica. Compare sempre o CET
 
 ---
 
@@ -83,13 +81,13 @@ Refinancia para empréstimo pessoal (3% ao mês).
 
 Você tem:
 
-- Empréstimo de R$15.000 em 24 meses
-- Parcela: R$700/mês
+- Empréstimo de R$ 15.000 em 24 meses a 3% ao mês (taxa de exemplo)
+- Parcela: cerca de R$ 886/mês
 
 Refinancia para:
 
-- Empréstimo de R$15.000 em 48 meses
-- Parcela: R$380/mês
+- Empréstimo de R$ 15.000 em 48 meses, mesma taxa
+- Parcela: cerca de R$ 594/mês
 
 ### Vantagem: Parcela Menor
 
@@ -97,10 +95,10 @@ Cabe melhor no orçamento.
 
 ### Desvantagem: Paga Mais Juros
 
-- 24 meses: Juros ~R$3.600
-- 48 meses: Juros ~R$7.200
+- 24 meses: juros de cerca de R$ 6.260
+- 48 meses: juros de cerca de R$ 13.500
 
-**Paga R$3.600 a mais por parcela menor.**
+**Paga cerca de R$ 7.240 a mais por uma parcela menor.**
 
 ---
 
@@ -121,7 +119,7 @@ Parcela é:
 
 ### Cenário 2: Redução de Taxa
 
-Deve em cartão (12%/mês) e consegue empréstimo (3%/mês).
+Deve no cartão (rotativo de 15% ao mês ou parcelado de 9% ao mês) e consegue um empréstimo bem mais barato, como um consignado.
 
 Refinancia para sair do carrossel de juros.
 
@@ -143,9 +141,9 @@ Estende prazo para passar temporada difícil.
 
 "Estenda suas dívidas."
 
-Você: "Boa! Parcela cai de R$700 para R$400!"
+Você: "Boa! A parcela cai de R$ 886 para R$ 594!"
 
-Realidade: Você paga R$3.600 a mais total.
+Realidade: você paga cerca de R$ 7.240 a mais no total.
 
 ✗ **Armadilha. Evite**
 
