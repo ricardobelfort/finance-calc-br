@@ -50,4 +50,35 @@ assert.deepEqual([a100.deducao, a100.reducao, a100.ir], [17640, 0, 11744.34]); /
 assert.equal(ir.calcAnual({ rendimento: 72000, previdencia: 8000, saude: 9000 }).modelo, 'completo'); // 17.000 > 14.400
 assert.equal(ir.calcAnual({ rendimento: 72000, educacao: 10000, saude: 14000 }).deducao, 17561.5); // instrução limitada a R$ 3.561,50
 
+// Rescisão: contas conferidas à mão. R$ 3.000, admissão 10/03/2023, saída 15/12/2026, FGTS R$ 20.000
+const rwin = {};
+const rctx = vm.createContext({ window: rwin });
+for (const f of ['imposto-renda.js', 'rescisao.js']) vm.runInContext(fs.readFileSync(new URL(`../src/assets/js/calc/${f}`, import.meta.url), 'utf-8'), rctx);
+const rs = rwin.__financeCalc['rescisao'];
+const d = rs.parseDate;
+const base = { salario: 3000, admissao: d('2023-03-10'), saida: d('2026-12-15'), saldoFgts: 20000 };
+
+// Sem justa causa, aviso indenizado: 3 anos completos = 39 dias (Lei 12.506), projeta até 23/01/2027 -> 13/12 avos de 13º e 10/12 de férias
+const sj = rs.calcular({ ...base, modalidade: 'sem-justa-causa', aviso: 'indenizado' });
+assert.deepEqual(
+  { ...sj },
+  {
+    diasAviso: 39, avos13: 13, avosFerias: 10,
+    saldoSalario: 1500, valorAviso: 3900, decimoTerceiro: 3250, feriasProporcionais: 3333.33, feriasVencidas: 0,
+    inssSaldo: 112.5, irSaldo: 0, inss13: 278.6, ir13: 0, descontoAviso: 0,
+    proventos: 11983.33, descontos: 391.1, liquido: 11592.23,
+    multaFgts: 8276.8, saqueFgts: 28968.8,
+  },
+);
+
+// Pedido de demissão sem cumprir o aviso: sem projeção (12/12 de 13º, 9/12 de férias), sem multa, desconta 1 salário
+const pd = rs.calcular({ ...base, modalidade: 'pedido-demissao', aviso: 'nao-cumprido' });
+assert.deepEqual([pd.avos13, pd.avosFerias, pd.descontoAviso, pd.multaFgts, pd.saqueFgts], [12, 9, 3000, 0, 0]);
+assert.equal(pd.feriasProporcionais, 3000);
+
+// Aviso proporcional: teto de 90 dias; fração de 15 dias conta como mês inteiro
+assert.equal(rs.calcular({ ...base, admissao: d('2000-01-01'), modalidade: 'sem-justa-causa', aviso: 'indenizado' }).diasAviso, 90);
+assert.equal(rs.avosFerias(d('2025-01-01'), d('2025-03-15')), 3);
+assert.equal(rs.avosFerias(d('2025-01-01'), d('2025-03-14')), 2);
+
 console.log('✓ calculadoras: todos os testes passaram');

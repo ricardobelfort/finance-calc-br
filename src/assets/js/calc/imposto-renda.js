@@ -31,8 +31,24 @@
     reducao: { ate: 60000, max: 2694.15, fim: 88200, a: 8429.73, b: 0.095575 },
   };
 
+  // INSS 2026 (Portaria Interministerial MPS/MF nº 13/2026), usado também pela calculadora de rescisão
+  const INSS_TETO = 8475.55;
+  const INSS_FAIXAS = [
+    // [até, alíquota, parcela a deduzir]
+    [1621.0, 0.075, 0],
+    [2902.84, 0.09, 24.32],
+    [4354.27, 0.12, 111.4],
+    [INSS_TETO, 0.14, 198.49],
+  ];
+
   // toPrecision corrige o erro de ponto flutuante antes de arredondar
   const round2 = (n) => Math.round(Number((n * 100).toPrecision(15))) / 100;
+
+  function calcINSS(bruto) {
+    const base = Math.min(Math.max(bruto, 0), INSS_TETO);
+    const [, aliquota, parcela] = INSS_FAIXAS.find(([ate]) => base <= ate);
+    return round2(base * aliquota - parcela);
+  }
 
   function imposto(tabela, base) {
     const [, aliquota, parcela] = tabela.faixas.find(([ate]) => base <= ate);
@@ -198,7 +214,7 @@
   }
 
   window.__financeCalc = window.__financeCalc || {};
-  const api = { calcMensal, calcAnual };
+  const api = { calcMensal, calcAnual, calcINSS };
   window.__financeCalc["imposto-renda-mensal"] = { render: renderMensal, ...api };
   window.__financeCalc["imposto-renda-anual"] = { render: renderAnual, ...api };
 })();

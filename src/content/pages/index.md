@@ -53,6 +53,7 @@ Essas práticas simples reduzem erros comuns e ajudam a economizar dinheiro ao l
 - [Salário líquido 2026 (com isenção de IR até R$ 5 mil)](/calculadoras/salario-liquido)
 - [Imposto de Renda mensal 2026](/calculadoras/imposto-de-renda-mensal)
 - [Imposto de Renda anual (declaração 2027)](/calculadoras/imposto-de-renda-anual)
+- [Rescisão 2026: aviso, 13º, férias e FGTS](/calculadoras/rescisao)
 - [Juros do rotativo](/calculadoras/juros-cartao-rotativo)
 - [Parcelar fatura vs pagar tudo](/calculadoras/parcelar-fatura-vs-pagar-tudo)
 

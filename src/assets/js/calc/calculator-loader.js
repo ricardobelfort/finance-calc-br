@@ -38,6 +38,8 @@
     'salario-liquido': '/assets/js/calc/salario-liquido.js',
     'imposto-renda-mensal': '/assets/js/calc/imposto-renda.js',
     'imposto-renda-anual': '/assets/js/calc/imposto-renda.js',
+    // lista = dependências primeiro (rescisao.js usa o INSS e o IR de imposto-renda.js)
+    'rescisao': ['/assets/js/calc/imposto-renda.js', '/assets/js/calc/rescisao.js'],
   };
 
   // Track por src para garantir "load 1x"
@@ -121,7 +123,7 @@
       });
     }
 
-    const scripts = keys.map((k) => map[k]).filter(Boolean);
+    const scripts = keys.flatMap((k) => map[k] || []);
 
     // 1) carrega todos os scripts necessários
     for (const src of scripts) {
