@@ -36,6 +36,17 @@ As calculadoras usam as tabelas oficiais de 2026, incluindo a **isenção de Imp
 
 ---
 
+## Guias
+
+- [Holerite: como ler os descontos de INSS e Imposto de Renda](/trabalho/holerite-descontos)
+- [Isenção do Imposto de Renda até R$ 5 mil: como funciona](/trabalho/isencao-ir-5-mil)
+- [Declaração do IR 2027: modelo completo ou simplificado?](/trabalho/declaracao-ir-2027)
+- [Vender 10 dias de férias: como funciona o abono pecuniário](/trabalho/vender-ferias)
+- [13º salário: datas, parcelas e descontos em 2026](/trabalho/13o-salario)
+- [Aviso prévio: quantos dias, trabalhado ou indenizado](/trabalho/aviso-previo)
+
+---
+
 ## Em que ordem usar
 
 1. Comece pelo **salário líquido** para conhecer seus descontos mensais.

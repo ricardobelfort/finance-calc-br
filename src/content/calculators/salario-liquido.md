@@ -93,6 +93,7 @@ Das tabelas oficiais de 2026: a <a href="https://www.gov.br/receitafederal/pt-br
 
 ## Continue lendo
 
+- [Holerite: como ler os descontos de INSS e IR](/trabalho/holerite-descontos)
 - [Pix e Imposto de Renda: quando precisa declarar](/pix/imposto-renda)
 - [Regra 50-30-20: como dividir o salário](/orcamento/regra-50-30-20)
 - [Quanto da renda comprometer com dívidas](/orcamento/quanto-comprometer)

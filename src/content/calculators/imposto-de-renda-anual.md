@@ -99,6 +99,7 @@ Da <a href="https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-rend
 
 ## Continue lendo
 
+- [Declaração do IR 2027: modelo completo ou simplificado?](/trabalho/declaracao-ir-2027)
 - [Calculadora de Imposto de Renda mensal](/calculadoras/imposto-de-renda-mensal)
 - [Calculadora de salário líquido 2026](/calculadoras/salario-liquido)
 - [Pix e Imposto de Renda: quando precisa declarar](/pix/imposto-renda)

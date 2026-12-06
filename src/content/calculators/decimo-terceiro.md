@@ -73,6 +73,7 @@ Da <a href="https://www.planalto.gov.br/ccivil_03/leis/l4749.htm" target="_blank
 
 ## Continue lendo
 
+- [13º salário: datas, parcelas e descontos em 2026](/trabalho/13o-salario)
 - [Calculadora de férias](/calculadoras/ferias)
 - [Calculadora de salário líquido 2026](/calculadoras/salario-liquido)
 - [Calculadora de Imposto de Renda mensal](/calculadoras/imposto-de-renda-mensal)

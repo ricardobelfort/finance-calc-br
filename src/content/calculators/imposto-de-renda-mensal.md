@@ -84,6 +84,7 @@ Da <a href="https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-rend
 
 ## Continue lendo
 
+- [Isenção do IR até R$ 5 mil: como funciona](/trabalho/isencao-ir-5-mil)
 - [Calculadora de salário líquido 2026](/calculadoras/salario-liquido)
 - [Calculadora de Imposto de Renda anual](/calculadoras/imposto-de-renda-anual)
 - [Pix e Imposto de Renda: quando precisa declarar](/pix/imposto-renda)

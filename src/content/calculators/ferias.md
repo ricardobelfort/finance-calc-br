@@ -51,7 +51,7 @@ A calculadora aplica a tabela mensal de 2026, com a redução da Lei 15.270/2025
 | R$ 6.000,00   | R$ 8.000,00  | R$ 548,18 | R$ 122,45 | R$ 7.329,37  |
 | R$ 8.000,00   | R$ 10.666,67 | R$ 797,07 | R$ 795,82 | R$ 9.073,78  |
 
-Vender 10 dias não muda o total bruto, mas reduz o que é tributado. Em compensação, você descansa 20 dias em vez de 30.
+O pagamento das férias fica do mesmo tamanho, mas uma parte dele vira abono pecuniário, que não tem INSS nem Imposto de Renda. Você descansa 20 dias em vez de 30 e trabalha os 10 dias vendidos, recebendo o salário normal deles no mês.
 
 ## Perguntas frequentes
 
@@ -81,6 +81,7 @@ Da <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm" targe
 
 ## Continue lendo
 
+- [Vender 10 dias de férias: como funciona o abono pecuniário](/trabalho/vender-ferias)
 - [Calculadora de 13º salário](/calculadoras/decimo-terceiro)
 - [Calculadora de rescisão](/calculadoras/rescisao)
 - [Calculadora de salário líquido 2026](/calculadoras/salario-liquido)

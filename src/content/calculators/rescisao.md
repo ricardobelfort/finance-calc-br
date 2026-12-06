@@ -99,6 +99,7 @@ Da <a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.
 
 ## Continue lendo
 
+- [Aviso prévio: quantos dias, trabalhado ou indenizado](/trabalho/aviso-previo)
 - [Calculadora de salário líquido 2026](/calculadoras/salario-liquido)
 - [Calculadora de Imposto de Renda mensal](/calculadoras/imposto-de-renda-mensal)
 - [Reserva de emergência](/orcamento/reserva-emergencia)
