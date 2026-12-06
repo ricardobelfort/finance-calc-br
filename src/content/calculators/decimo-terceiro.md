@@ -32,7 +32,7 @@ O 13º é proporcional: **1/12 do salário por mês trabalhado**. Pela Lei 4.090
 - **INSS:** incide sobre o 13º, separado do salário, e o limite do teto vale para o 13º à parte (Lei 4.749, art. 4º).
 - **Imposto de Renda:** é retido exclusivamente na fonte, também separado do salário. A redução da Lei 15.270/2025, que zera o imposto até R$ 5.000, vale para o 13º (art. 3º-A, § 3º, da Lei 9.250/1995).
 
-A calculadora usa a tabela mensal de 2026 para o IR do 13º. O resultado é uma **estimativa**, porque o cálculo da folha pode diferir em detalhes.
+A calculadora usa a tabela mensal de 2026 para o IR do 13º, com o desconto simplificado de R$ 607,20 quando ele é maior que as deduções, como no Manual de Retenção na Fonte da Receita. O resultado é uma **estimativa**, porque o cálculo da folha pode diferir em detalhes.
 
 ## Exemplos de 13º em 2026 (ano completo, sem dependentes)
 

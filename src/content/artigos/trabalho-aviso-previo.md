@@ -30,7 +30,7 @@ Segundo o Ministério do Trabalho, no aviso trabalhado a jornada pode ser reduzi
 
 ## O aviso conta como tempo de serviço
 
-No aviso indenizado, o período entra na conta como tempo de serviço para o 13º e as férias proporcionais. Por isso a rescisão pode incluir um avo a mais.
+No aviso indenizado, o período entra na conta como tempo de serviço para o 13º e as férias proporcionais (CLT, art. 487, § 1º, e Orientação Jurisprudencial 82 da SDI-1 do TST). Por isso a rescisão pode incluir um avo a mais.
 
 ## E se eu pedir demissão?
 
