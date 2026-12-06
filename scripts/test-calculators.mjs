@@ -43,6 +43,8 @@ for (const [rendimento, previdencia, esperado] of [[3036, 257.73, 0], [4000, 373
 
 // Imposto de Renda anual (exercício 2027), contas conferidas à mão com a tabela e a redução da Lei 15.270/2025
 assert.deepEqual({ ...ir.calcAnual({ rendimento: 60000 }) }, { modelo: 'simplificado', deducao: 12000, base: 48000, irTabela: 2694.15, reducao: 2694.15, ir: 0, saldo: 0 }); // limite de isenção
+for (const [t, n] of [['5.000', 5000], ['72.000', 72000], ['1.234.567', 1234567], ['R$ 5.000,50', 5000.5], ['5000.50', 5000.5], ['6000,5', 6000.5], ['abc', 0]]) assert.equal(ir.parseNumber(t), n, `parseNumber(${t})`);
+assert.equal(ir.calcAnual({ rendimento: 40000, dependentes: 1, educacao: 7000 }).deducao, 2275.08 + 7000); // limite de instrução é por pessoa (titular + dependentes)
 const a72 = ir.calcAnual({ rendimento: 72000, retido: 3000 });
 assert.deepEqual([a72.irTabela, a72.reducao, a72.ir, a72.saldo], [4935.34, 1548.33, 3387.01, 387.01]); // redução parcial
 const a100 = ir.calcAnual({ rendimento: 100000 });

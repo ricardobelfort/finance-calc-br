@@ -111,7 +111,7 @@ Clica "Comprar", confirma, pronto.
 
 ### Preço de Entrada
 
-Baixo: o Tesouro Direto permite comprar frações de título. Confira o valor mínimo atual no site oficial.
+Baixo: o Tesouro Direto permite comprar frações de título. O site oficial informa investimento a partir de R$ 1.
 
 ### Taxas
 

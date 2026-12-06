@@ -93,11 +93,7 @@
   }
 
   const formatBRL = (v) => Number(v || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
-  const parseNumber = (v) => {
-    const s = String(v ?? "").trim();
-    const n = Number(s.includes(",") ? s.replace(/\./g, "").replace(",", ".") : s);
-    return Number.isFinite(n) && n > 0 ? n : 0;
-  };
+  const parseNumber = ir.parseNumber;
   const item = (label, value, main) =>
     `<div class="result-item${main ? " result-item-main" : ""}"><span class="result-label">${label}</span><span class="result-value">${value}</span></div>`;
 

@@ -61,11 +61,11 @@
   }
 
   function parseNumber(v) {
-    if (v === null || v === undefined) return 0;
-    const s = String(v).trim();
-    // "5.000,50" -> 5000.50 ; "5000.50" -> 5000.50
-    const normalized = s.includes(",") ? s.replace(/\./g, "").replace(",", ".") : s;
-    const n = Number(normalized);
+    // aceita "5.000,50", "5000.50", "5.000", "1.234.567" e "R$ 5.000"; ponto só é milhar se vier em grupos de 3 dígitos
+    let s = String(v ?? "").replace(/R\$|\s/g, "");
+    if (s.includes(",")) s = s.replace(/\./g, "").replace(",", ".");
+    else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, "");
+    const n = Number(s);
     return Number.isFinite(n) && n > 0 ? n : 0;
   }
 

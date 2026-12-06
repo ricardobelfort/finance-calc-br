@@ -39,7 +39,7 @@ Para o imposto retido mês a mês, use a [calculadora de Imposto de Renda mensal
 ### Deduções do modelo completo
 
 - **Dependente:** R$ 2.275,08 por ano, por dependente.
-- **Instrução:** até R$ 3.561,50 por ano, somando as despesas com educação formal.
+- **Instrução:** até R$ 3.561,50 por ano **por pessoa** (você e cada dependente). O que passa do limite de uma pessoa não compensa outra. No campo da calculadora, some o valor de cada pessoa já limitado a R$ 3.561,50.
 - **Saúde:** sem limite, desde que haja comprovante.
 - **INSS e pensão alimentícia:** o valor pago no ano.
 

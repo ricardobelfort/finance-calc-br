@@ -77,7 +77,7 @@
   // Anual (declaração): escolhe o modelo (completo ou simplificado) que gera menos imposto
   function calcAnual({ rendimento, previdencia = 0, dependentes = 0, saude = 0, educacao = 0, pensao = 0, retido = 0 }) {
     const legais =
-      previdencia + dependentes * ANUAL.dependente + saude + Math.min(educacao, ANUAL.educacao) + pensao;
+      previdencia + dependentes * ANUAL.dependente + saude + Math.min(educacao, ANUAL.educacao * (1 + dependentes)) + pensao;
     const simplificado = Math.min(rendimento * ANUAL.simplificadoPct, ANUAL.simplificadoMax);
     const modelo = simplificado > legais ? "simplificado" : "completo";
     const deducao = Math.max(simplificado, legais);
@@ -93,9 +93,11 @@
   }
 
   function parseNumber(v) {
-    const s = String(v ?? "").trim();
-    // "5.000,50" -> 5000.50 ; "5000.50" -> 5000.50
-    const n = Number(s.includes(",") ? s.replace(/\./g, "").replace(",", ".") : s);
+    // aceita "5.000,50", "5000.50", "5.000", "1.234.567" e "R$ 5.000"; ponto só é milhar se vier em grupos de 3 dígitos
+    let s = String(v ?? "").replace(/R\$|\s/g, "");
+    if (s.includes(",")) s = s.replace(/\./g, "").replace(",", ".");
+    else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, "");
+    const n = Number(s);
     return Number.isFinite(n) && n > 0 ? n : 0;
   }
 
@@ -104,7 +106,7 @@
     const field = ([id, label, ph]) => `
       <div class="calculator-group">
         <label for="${prefix}_${id}">${label}</label>
-        <input id="${prefix}_${id}" inputmode="${id === "dependentes" ? "numeric" : "decimal"}" placeholder="${ph}" />
+        <input id="${prefix}_${id}" inputmode="${id === "dependentes" ? "numeric" : "decimal"}" placeholder="${ph}" autocomplete="off"${id === "rendimento" ? " required" : ""} />
       </div>`;
     // <form> permite calcular com Enter; role="status" avisa leitores de tela quando o resultado aparece
     container.innerHTML = `
@@ -121,18 +123,24 @@
     let calculated = false;
 
     function calc() {
+      const rend = $(`#${prefix}_rendimento`);
       const v = {};
       campos.forEach(([id]) => (v[id] = parseNumber($(`#${prefix}_${id}`).value)));
       v.dependentes = Math.floor(v.dependentes || 0);
       calculated = true;
       results.classList.add("show");
-      results.innerHTML = v.rendimento > 0 ? show(v) : '<div class="result-recommendation">Informe o rendimento para calcular.</div>';
+      const ok = v.rendimento > 0;
+      rend.setAttribute("aria-invalid", ok ? "false" : "true");
+      if (ok) rend.removeAttribute("aria-describedby");
+      else rend.setAttribute("aria-describedby", `${prefix}_erro`);
+      results.innerHTML = ok ? show(v) : `<div class="result-recommendation" id="${prefix}_erro">Informe o rendimento para calcular.</div>`;
+      return ok;
     }
 
     $("form").addEventListener("submit", (e) => {
       e.preventDefault();
       results.parentElement.setAttribute("aria-live", "polite");
-      calc();
+      if (!calc()) $(`#${prefix}_rendimento`).focus();
     });
     // Depois do primeiro cálculo, o resultado acompanha o que o usuário edita (sem anunciar a cada tecla)
     container.addEventListener("input", () => {
@@ -192,7 +200,7 @@
         ["previdencia", "INSS / previdência oficial no ano (R$)", "Ex: 7.000,00"],
         ["dependentes", "Número de dependentes", "Ex: 0"],
         ["saude", "Despesas médicas no ano (R$)", "Ex: 0"],
-        ["educacao", "Despesas com instrução no ano (R$)", "Ex: 0"],
+        ["educacao", "Despesas com instrução no ano, até R$ 3.561,50 por pessoa (R$)", "Ex: 0"],
         ["pensao", "Pensão alimentícia no ano (R$)", "Ex: 0"],
         ["retido", "Imposto já retido na fonte no ano (R$)", "Ex: 0"],
       ],
@@ -207,7 +215,10 @@
           item("Base de cálculo", formatBRL(r.base)) +
           item("Imposto pela tabela anual", formatBRL(r.irTabela)) +
           item("Redução (Lei 15.270/2025)", formatBRL(r.reducao)) +
-          item("Imposto devido no ano", formatBRL(r.ir))
+          item("Imposto devido no ano", formatBRL(r.ir)) +
+          (v.rendimento > 600000
+            ? '<div class="result-recommendation">Acima de R$ 600 mil por ano há tributação mínima (art. 16-A da Lei 9.250/1995), que esta calculadora não faz. O valor real pode ser maior.</div>'
+            : "")
         );
       },
     });
@@ -215,7 +226,7 @@
 
   window.__financeCalc = window.__financeCalc || {};
   // mount/item/formatBRL são reaproveitados por ferias-13.js e rescisao.js
-  const api = { calcMensal, calcAnual, calcINSS, mount, item, formatBRL };
+  const api = { calcMensal, calcAnual, calcINSS, parseNumber, mount, item, formatBRL };
   window.__financeCalc["imposto-renda-mensal"] = { render: renderMensal, ...api };
   window.__financeCalc["imposto-renda-anual"] = { render: renderAnual, ...api };
 })();
