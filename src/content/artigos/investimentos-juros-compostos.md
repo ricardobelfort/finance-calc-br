@@ -2,16 +2,16 @@
 title: "Juros Compostos: O Segredo da Riqueza"
 description: "Como pequenos investimentos viram patrimônio gigante. Matemática simples, resultados exponenciais."
 date: "2026-01-09"
-updated: "2026-01-09"
+updated: "2026-12-06"
 ---
 
 # Juros Compostos: O 8º Maravilha do Mundo
 
-Einstein chamou de "8ª maravilha do mundo".
+A frase "juros compostos são a 8ª maravilha do mundo" costuma ser atribuída a Einstein, mas não há registro de que ele a tenha dito.
 
-Não é hype.
+O efeito é real: juros sobre juros fazem o dinheiro crescer cada vez mais rápido.
 
-Juros compostos transforma R$50/mês em R$1 milhão em 30 anos.
+R$ 100 por mês durante 30 anos, a 7% ao ano, viram cerca de R$ 117 mil, dos quais só R$ 36 mil saíram do seu bolso.
 
 ---
 
@@ -47,15 +47,15 @@ Ganho: R$1.594 (159%)
 
 ### Simulação: R$100/Mês por 30 Anos
 
-Taxa: 7% ao ano (média realista de investimento)
+Taxa: 7% ao ano (hipotética)
 
-Contribuição total: R$100 × 12 × 30 = R$36.000
+Contribuição total: R$ 100 × 12 × 30 = R$ 36.000
 
-**Resultado final: R$103.230**
+**Resultado final: cerca de R$ 116.900**
 
-Ganho em juros: R$67.230
+Ganho em juros: cerca de R$ 80.900
 
-Você colocou R$36k, recebeu back R$67k de juros.
+Você colocou R$ 36 mil e recebeu mais de R$ 80 mil em juros.
 
 ---
 
@@ -67,7 +67,7 @@ Você colocou R$36k, recebeu back R$67k de juros.
 - De 25 a 65 anos (40 anos)
 - Taxa: 8% ao ano
 
-**Resultado:** R$1.190.570
+**Resultado:** cerca de R$ 644 mil
 
 ### Cenário B: Começa Tarde (Aos 45 Anos)
 
@@ -75,9 +75,9 @@ Você colocou R$36k, recebeu back R$67k de juros.
 - De 45 a 65 anos (20 anos)
 - Taxa: 8% ao ano
 
-**Resultado:** R$132.604
+**Resultado:** cerca de R$ 114 mil
 
-**Diferença:** R$1 milhão por começar 20 anos antes!
+**Diferença:** mais de R$ 500 mil por começar 20 anos antes!
 
 E não é porque investiu mais. Pelo contrário, investiu MENOS (metade do tempo).
 
@@ -191,11 +191,11 @@ R: Não. R$50/mês funciona. Só leva mais tempo.
 
 **P: Qual é a taxa realista?**
 
-R: Poupança 0.5%, CDB 4%, Tesouro 5-7%, Ações 9-12%.
+R: Depende do momento. Em dezembro de 2026, a poupança rende cerca de 8% ao ano e um CDB de 100% do CDI, cerca de 13,65% ao ano antes do imposto (Selic em 13,75%). Renda variável não tem rendimento garantido. Use taxas conservadoras nas simulações.
 
 **P: E a inflação? Não come meu ganho?**
 
-R: Se investe em taxa acima de inflação, ganha real. CDB com 4% e inflação 3% = ganho 1% real.
+R: Se investe em taxa acima de inflação, ganha real. Com a inflação em 4,63% e um CDB rendendo 13,65%, o ganho real é de cerca de 8,6% ao ano, antes do imposto de renda.
 
 ---
 

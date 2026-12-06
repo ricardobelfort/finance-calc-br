@@ -2,7 +2,7 @@
 title: "Tesouro Direto: O que é e como investir para iniciantes"
 description: "Empréstimo ao governo. Taxa fixa, seguro, e jeito fácil de começar a investir."
 date: "2026-01-09"
-updated: "2026-01-15"
+updated: "2026-12-06"
 ---
 
 # Tesouro Direto: O Básico
@@ -47,9 +47,9 @@ Você sabe EXATAMENTE quanto vai receber.
 
 ### 2. Tesouro Pós-Fixado (SELIC)
 
-Governo diz: "Vou pagar SELIC + 0.5%"
+Governo diz: "Vou pagar a taxa Selic".
 
-Seu ganho segue a SELIC.
+Seu ganho segue a Selic (com pequenas variações de preço de mercado, chamadas ágio e deságio).
 
 Se SELIC sobe, você ganha mais.
 
@@ -57,9 +57,8 @@ Se SELIC cai, você ganha menos.
 
 **Exemplo:**
 
-- SELIC: 13%
-- Tesouro SELIC rende: 13% + 0.5% = 13.5%
-- Se SELIC cai para 10%, você recebe 10% + 0.5% = 10.5%
+- Selic em 13,75% (dez/2026): o Tesouro Selic rende cerca de 13,75% ao ano, antes do imposto e da taxa de custódia
+- Se a Selic cair para 10%, ele passa a render cerca de 10%
 
 **Melhor quando:** Você acha taxa vai SUBIR (SELIC vai subir).
 
@@ -71,8 +70,8 @@ Seu ganho segue a inflação.
 
 **Exemplo:**
 
-- Inflação (IPCA): 7%
-- Tesouro IPCA rende: 7% + 5% = 12%
+- Inflação (IPCA): 4,63% (12 meses até out/2026)
+- Se a taxa do título for IPCA + 7% (exemplo), ele rende cerca de 11,9% ao ano ((1,0463 × 1,07) − 1)
 - Você ganha acima da inflação (proteção contra inflação)
 
 **Melhor quando:** Você quer se proteger de inflação.
@@ -112,15 +111,14 @@ Clica "Comprar", confirma, pronto.
 
 ### Preço de Entrada
 
-Muito baixo! Alguns tesouros custam R$30-50 inicialmente.
+Baixo: o Tesouro Direto permite comprar frações de título. Confira o valor mínimo atual no site oficial.
 
 ### Taxas
 
-- Corretora: ~0.5% do valor (para você)
-- B3: ~0.2% ao ano
-- **Total:** ~0.7% ao ano
+- B3 (taxa de custódia): 0,20% ao ano sobre o valor dos títulos. Para o Tesouro Selic, não há cobrança até R$ 10.000 por CPF
+- Corretora ou banco: muitas instituições não cobram taxa de corretagem do Tesouro Direto, mas outras cobram. Confira antes de escolher
 
-Compare com banco (2%+).
+Compare o total com o que um fundo de investimento ou o banco cobrariam de taxa de administração.
 
 ---
 
@@ -135,7 +133,7 @@ Compare com banco (2%+).
 
 Ganho: R$791
 
-### Exemplo 2: Tesouro SELIC 13%
+### Exemplo 2: Tesouro Selic a 13%
 
 - Investe: R$1.000
 - Taxa: 13% ao ano (se SELIC manter)
@@ -172,11 +170,9 @@ Perdeu R$30? Tecnicamente sim, mas ganhou 1 ano de 6%.
 
 ## Segurança: É Seguro?
 
-Praticamente 100%.
+O Tesouro Direto é emitido pelo governo federal, então o risco de calote é considerado o mais baixo do mercado brasileiro. Mas ele não é coberto pelo FGC, porque não é um produto bancário.
 
-Governo quebra? Histórico mostra que não.
-
-E mesmo se quebrasse, Banco Central interviria.
+É considerado o investimento de menor risco de crédito do país, porque o emissor é o governo federal. O risco que existe é o de variação de preço se você vender antes do vencimento.
 
 ---
 
@@ -198,16 +194,15 @@ Alíquota depende do tempo:
 Ganho R$100 em 6 meses:
 
 - Imposto: 22.5%
-- Você recebe: R$77.5
-- Ganho real: 77.5%
+- Você recebe: R$ 77,50 de cada R$ 100 de ganho
 
-Ainda é bom.
+Se esperar mais de 2 anos, o imposto cai para 15%. Há ainda o IOF, que incide só nos primeiros 30 dias.
 
 ---
 
 ## Marcação a Mercado (Importante)
 
-Se SELIC sube, preço do seu tesouro prefixado CAIS (no papel).
+Se a Selic sobe, o preço de mercado do seu Tesouro Prefixado cai (no papel).
 
 Se você ver seu saldo diminuir, NÃO se assuste.
 

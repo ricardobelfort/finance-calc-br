@@ -2,7 +2,7 @@
 title: "CDI, SELIC, IPCA: O Que Significa?"
 description: "As 3 taxas que definem toda rentabilidade do Brasil. Como funcionam e como afetam você."
 date: "2026-01-09"
-updated: "2026-01-09"
+updated: "2026-12-06"
 ---
 
 # CDI, SELIC, IPCA: As Taxas Mágicas
@@ -35,7 +35,7 @@ Se SELIC cai, tudo fica mais barato.
 
 Banco Central do Brasil (BC).
 
-Reúne a cada 45 dias.
+O Copom (Comitê de Política Monetária) se reúne 8 vezes por ano, a cada cerca de 45 dias.
 
 "Vamos subir SELIC para 12% ao ano."
 
@@ -88,11 +88,11 @@ Mede quanto mais caro ficou viver.
 
 ### Exemplo
 
-IPCA em 2023 foi ~10%.
+O IPCA acumulado em 12 meses até outubro de 2026 foi de 4,63% (IBGE, série do Banco Central).
 
-Isso significa tudo ficou ~10% mais caro.
+Isso significa que, em média, tudo ficou 4,63% mais caro em um ano.
 
-Aquele almoço que custava R$10 custa R$11.
+Aquele almoço que custava R$ 10 passou a custar R$ 10,46.
 
 ### Por Que Importa?
 
@@ -184,11 +184,13 @@ SELIC cai → Financiamento fica mais barato
 
 ## Atual: Como Está?
 
-Eu não tenho acesso a dados real-time, mas tipicamente:
+Valores em dezembro de 2026 (Banco Central e IBGE):
 
-- **SELIC:** Entre 10-13% nos últimos anos
-- **CDI:** Similar a SELIC (12-13%)
-- **IPCA:** Entre 4-7% nos últimos anos
+- **SELIC:** 13,75% ao ano
+- **CDI:** 13,65% ao ano
+- **IPCA (12 meses até outubro):** 4,63%
+
+Descontada a inflação, um CDB de 100% do CDI rende cerca de 8,6% ao ano de ganho real, antes do imposto de renda. Esses números mudam a cada reunião do Copom.
 
 Você consegue em:
 

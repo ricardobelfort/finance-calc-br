@@ -2,7 +2,7 @@
 title: "Poupança vs CDB: Qual Rende Mais?"
 description: "Comparação direta. Poupança é segura mas rende pouco. CDB rende mais. Qual escolher?"
 date: "2026-01-09"
-updated: "2026-01-09"
+updated: "2026-12-06"
 ---
 
 # Poupança vs CDB: Qual Rende Mais?
@@ -21,15 +21,15 @@ Qual escolher?
 
 É o investimento mais simples do Brasil.
 
-Você coloca dinheiro. Banca oferece 0.5% ao ano (aprox).
+Você coloca dinheiro. Com a Selic acima de 8,5% ao ano, a poupança rende 0,5% ao mês mais a TR, perto de 8% ao ano em dezembro de 2026. É isenta de imposto de renda.
 
 Pronto.
 
-Seguro? Sim, 100% (FGC protege até R$250k).
+Seguro? Sim, o FGC protege até R$ 250 mil por CPF e por instituição.
 
-Rápido? Sim, saca em 1 dia útil.
+Rápido? Sim, você saca quando quiser, mas perde o rendimento se retirar antes do aniversário do depósito.
 
-Rende bem? Não, terrível.
+Rende bem? Menos que um CDB que paga 100% do CDI.
 
 ---
 
@@ -41,49 +41,33 @@ Basicamente: Você empresta dinheiro ao banco.
 
 Banco promete pagar com juros.
 
-Seguro? Sim, FGC protege até R$250k.
+Seguro? Sim, o FGC protege até R$ 250 mil por CPF e por instituição (limite global de R$ 1 milhão a cada 4 anos).
 
-Rápido? Depende. Alguns permitem saque em 1 dia. Outros só no vencimento.
+Rápido? Depende. Alguns têm liquidez diária. Outros só no vencimento.
 
-Rende bem? Sim, muito melhor que poupança.
+Rende bem? Um CDB de 100% do CDI rende cerca de 13,65% ao ano antes do imposto (CDI de 13,65% em dez/2026), mais que a poupança. Tem imposto de renda sobre o ganho (15% a 22,5%).
 
 ---
 
 ## Comparação Direta: R$10.000
 
-### Poupança
+Simulação com as taxas de dezembro de 2026, mantidas por todo o período (as taxas mudam, então é só uma ilustração).
 
-Taxa: 0.5% ao ano
+### Poupança (cerca de 8% ao ano, sem imposto)
 
-- Ano 1: R$10.050
-- Ano 5: R$10.253
-- Ano 10: R$10.511
+- Ano 1: R$ 10.800
+- Ano 5: R$ 14.693
+- Ano 10: R$ 21.589
 
-**Ganho em 10 anos: R$511**
+**Ganho em 10 anos: R$ 11.589**
 
-Ridículo.
+### CDB de 100% do CDI (cerca de 13,65% ao ano, antes do imposto)
 
-### CDB (Média 5% ao ano)
+- Ano 1: R$ 11.365
+- Ano 5: R$ 18.960
+- Ano 10: R$ 35.950
 
-Taxa: 5% ao ano
-
-- Ano 1: R$10.500
-- Ano 5: R$12.763
-- Ano 10: R$16.289
-
-**Ganho em 10 anos: R$6.289**
-
-12x mais que poupança!
-
-### CDB (Média 6% ao ano)
-
-Taxa: 6% ao ano
-
-- Ano 1: R$10.600
-- Ano 5: R$13.382
-- Ano 10: R$17.908
-
-**Ganho em 10 anos: R$7.908**
+**Ganho bruto em 10 anos: R$ 25.950. Com 15% de imposto de renda (prazo acima de 2 anos), o ganho líquido fica em cerca de R$ 22.060.**
 
 ---
 
@@ -91,7 +75,7 @@ Taxa: 6% ao ano
 
 ### Risco
 
-CDB é tecnicamente "mais arriscado" que poupança (embora FGC proteja os dois até R$250k).
+CDB é tecnicamente "mais arriscado" que poupança (embora o FGC proteja os dois até R$ 250 mil por CPF e por instituição).
 
 Banco compensa com juro maior.
 
@@ -117,7 +101,7 @@ Banco passa custo para você (pagando menos).
 
 ### Prefixado
 
-Banco diz: "Vou pagar 5% ao ano"
+Banco diz: "Vou pagar 14% ao ano" (exemplo)
 
 Você sabe EXATAMENTE quanto vai receber.
 
@@ -135,7 +119,7 @@ Seu ganho muda com CDI.
 
 ### Híbrido (Raro)
 
-Combina prefixado + índe (ex: 2% + IPCA).
+Combina uma taxa fixa com um índice (ex: IPCA + 6%).
 
 ---
 
@@ -171,7 +155,7 @@ Depende do contrato:
 
 ### Use Poupança Se:
 
-- É seu primeiro dinheiro (R$100-500)
+- É seu primeiro dinheiro e quer simplicidade
 - Precisa estar disponível SEMPRE
 - Quer o mais simples possível
 - Tem fobia de perder
@@ -185,23 +169,25 @@ Depende do contrato:
 
 ---
 
-## Simulação Realista: R$3.000/Mês por 5 Anos
+## Simulação: R$3.000/Mês por 5 Anos
 
-**Poupança (0.5% ao ano):**
+Com as taxas de dezembro de 2026 mantidas (ilustração):
 
-- Contribuição total: R$3.000 × 60 = R$180.000
-- Ganhos em juros: ~R$2.200
-- **Total:** R$182.200
+**Poupança (cerca de 8% ao ano):**
 
-**CDB (5% ao ano):**
+- Contribuição total: R$ 3.000 × 60 = R$ 180.000
+- Ganhos em juros: cerca de R$ 38.800
+- **Total:** cerca de R$ 218.800
 
-- Contribuição total: R$3.000 × 60 = R$180.000
-- Ganhos em juros: ~R$22.000
-- **Total:** R$202.000
+**CDB de 100% do CDI (cerca de 13,65% ao ano, ganho líquido de 15% de IR):**
 
-**Diferença: R$20.000 (11% a mais!)**
+- Contribuição total: R$ 180.000
+- Ganhos em juros líquidos: cerca de R$ 60.100
+- **Total:** cerca de R$ 240.100
 
-E você nem fez NADA diferente. Só mudou onde guardou.
+**Diferença: cerca de R$ 21.000 a favor do CDB.**
+
+Só mudou onde guardou, mas o CDB tem imposto de renda e a poupança não, e as taxas podem cair.
 
 ---
 
@@ -209,17 +195,13 @@ E você nem fez NADA diferente. Só mudou onde guardou.
 
 ### Poupança
 
-Banco quebra? Governo cobre até R$250k.
-
-Praticamente impossível perder.
+Banco quebra? O FGC cobre até R$ 250 mil por CPF e por instituição.
 
 ### CDB
 
-Banco quebra? FGC cobre até R$250k também.
+Banco quebra? O FGC cobre o mesmo limite.
 
-Praticamente impossível perder.
-
-**Verdict:** Ambas igualmente seguras para valores até R$250k.
+**Resumo:** ambas têm a mesma proteção do FGC. O risco aparece acima do limite.
 
 ---
 
@@ -227,12 +209,11 @@ Praticamente impossível perder.
 
 Esses números mudam, mas típicos são:
 
-- **Poupança:** 0.5% ao ano (fixo)
-- **CDB Bank:** 4-5% ao ano
-- **CDB Fintech:** 5-7% ao ano
-- **Tesouro:** 5-8% ao ano (depende vencimento)
+- **Poupança:** 0,5% ao mês mais a TR (cerca de 8% ao ano), enquanto a Selic estiver acima de 8,5%
+- **CDB de 100% do CDI:** cerca de 13,65% ao ano, antes do imposto
+- **Tesouro Selic:** acompanha a Selic (13,75% ao ano)
 
-Fintechs (Banco Inter, Nubank, etc) costumam oferecer CDB com taxa melhor.
+Bancos menores e fintechs costumam oferecer percentuais maiores do CDI que os grandes bancos, e o FGC cobre até o mesmo limite. Compare o percentual do CDI e o prazo.
 
 ---
 
@@ -249,7 +230,7 @@ Melhor dos 2 mundos.
 
 **P: Poupança é desinvestimento?**
 
-R: Tecnicamente sim. Com inflação em 7% e poupança rendendo 0.5%, você perde poder de compra.
+R: Tecnicamente sim. Quando a inflação passa do rendimento, você perde poder de compra. Hoje o IPCA em 12 meses está em 4,63% (out/2026) e a poupança rende cerca de 8% ao ano, então ela ainda ganha da inflação, mas por pouco.
 
 **P: Posso sacar CDB antes do vencimento?**
 
