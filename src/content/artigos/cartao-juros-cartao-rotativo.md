@@ -4,7 +4,7 @@ description: "Entenda por que o rotativo é o crédito mais caro do Brasil e com
 type: artigo
 cluster: cartao
 date: "2026-01-14"
-updated: "2026-01-15"
+updated: "2026-12-06"
 ---
 
 # Juros do cartão rotativo: como funciona e como sair dessa armadilha
@@ -34,8 +34,10 @@ Veja a diferença entre as formas de pagamento:
 | Forma de pagamento | Juros médios     | O que acontece                 |
 | ------------------ | ---------------- | ------------------------------ |
 | À vista            | 0%               | Você paga tudo e não deve nada |
-| Parcelamento       | 6% a 9% ao mês   | O banco divide a dívida        |
-| Rotativo        | 12% a 15% ao mês | A dívida explode rapidamente   |
+| Parcelamento       | cerca de 9% ao mês | O banco divide a dívida      |
+| Rotativo           | cerca de 15% ao mês | A dívida cresce rápido      |
+
+Médias do Banco Central em outubro de 2026 (rotativo 15,2%, parcelado 9,4%, cheque especial 7,4%, crédito pessoal 6,5%).
 
 > O rotativo custa mais que cheque especial, empréstimo pessoal e financiamentos.
 
@@ -49,7 +51,7 @@ Quando você paga apenas o mínimo da fatura:
 - O saldo devedor **quase não diminui**
 - No mês seguinte, os juros são calculados sobre um valor ainda maior
 
-> É assim que R$ 2.000 viram R$ 5.000 sem você perceber.
+> É assim que a dívida cresce sem você perceber. Desde 2024, os juros e encargos do rotativo não podem passar de 100% do valor original (Lei 14.690/2023): R$ 2.000 podem chegar a, no máximo, R$ 4.000.
 
 ---
 
@@ -123,7 +125,7 @@ Não. Na maioria dos casos, você paga juros e a dívida quase não diminui.
 
 <details>
 <summary>Quantos meses posso ficar no rotativo?</summary>
-O banco permite no máximo 30 dias. Depois disso, ele é obrigado a parcelar sua dívida.
+O rotativo vale só até o vencimento da fatura seguinte, cerca de 30 dias. Depois disso, o banco precisa oferecer o parcelamento do saldo (Resolução CMN 4.549/2017).
 </details>
 
 <details>

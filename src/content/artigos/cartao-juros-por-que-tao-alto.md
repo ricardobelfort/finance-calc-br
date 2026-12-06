@@ -4,7 +4,7 @@ description: "Entenda por que o cartão cobra os juros mais altos do Brasil e ve
 type: artigo
 cluster: cartao
 date: "2026-01-09"
-updated: "2026-01-15"
+updated: "2026-12-06"
 ---
 
 # Por que os juros do cartão de crédito são tão altos?
@@ -23,7 +23,7 @@ Quando você não paga o valor total da fatura, o banco automaticamente te coloc
 | **Rotativo**               | O saldo vira uma dívida com juros compostos | O mais caro do Brasil      |
 | **Parcelamento da fatura** | A dívida é dividida em parcelas             | Ainda caro, mas menos pior |
 
-> Em média, os juros do cartão passam de **400% ao ano** no Brasil.
+> Em média, os juros do rotativo passam de **400% ao ano** no Brasil: 445,99% ao ano em outubro de 2026, segundo o Banco Central. O parcelamento da fatura fica em torno de 9,4% ao mês.
 
 ---
 
@@ -71,7 +71,7 @@ Exemplo simples:
 | 2   | R$ 1.120       | R$ 134           | R$ 1.254     |
 | 3   | R$ 1.254       | R$ 150           | R$ 1.404     |
 
-Em poucos meses, você deve quase o dobro.
+Em 3 meses a dívida cresce 40%, e em 6 meses ela quase dobra. Por isso a lei impõe um teto: desde 2024, os juros do rotativo e do parcelamento não podem passar de 100% do valor original (Lei 14.690/2023).
 
 ---
 

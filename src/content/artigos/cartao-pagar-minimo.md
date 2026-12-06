@@ -4,7 +4,7 @@ description: "Descubra por que pagar apenas o mínimo do cartão parece aliviar,
 type: artigo
 cluster: cartao
 date: "2026-01-09"
-updated: "2026-01-15"
+updated: "2026-12-06"
 ---
 
 # Pagar o Mínimo do Cartão: Entenda os Riscos
@@ -20,7 +20,7 @@ Veja o impacto real disso usando a **[Calculadora de Juros do Cartão Rotativo](
 
 ## O que significa pagar o mínimo?
 
-Quando sua fatura fecha, o banco exige um valor mínimo — geralmente **entre 10% e 20%** do total.
+Quando sua fatura fecha, o banco exige um valor mínimo — costuma ser uma fração da fatura (cada emissor define o seu percentual, e o valor aparece na fatura).
 
 Ao pagar apenas esse valor, você **não quita a dívida**.  
 O restante entra automaticamente no **rotativo**.
@@ -37,9 +37,9 @@ Exemplo real:
 | -------- | ---------------- | --------------------- |
 | R$ 2.000 | R$ 300           | R$ 1.700              |
 
-Esses R$ 1.700 passam a render juros de **10% a 15% ao mês**.
+Esses R$ 1.700 passam a render juros de cerca de **15% ao mês** (média do Banco Central em outubro de 2026: 15,19%).
 
-Em poucos meses, isso vira mais de R$ 3.000.
+Em 6 meses sem pagar nada, a dívida passaria de R$ 3.900. O teto da Lei 14.690/2023 limita os juros a 100% do valor devido: no máximo R$ 3.400 no total.
 
 ---
 

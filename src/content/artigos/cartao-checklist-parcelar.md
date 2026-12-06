@@ -4,7 +4,7 @@ description: "Use este checklist para decidir se parcelar no cartão é uma boa 
 type: artigo
 cluster: cartao
 date: "2026-01-09"
-updated: "2026-01-14"
+updated: "2026-12-06"
 ---
 
 # Vale a pena parcelar no cartão? Checklist antes de cair nos juros
@@ -48,7 +48,7 @@ Parcelar no cartão **só funciona** se você pagar a **fatura inteira todo mês
 
 Se você entra no rotativo:
 
-- Os juros passam de **300% ao ano**
+- Os juros passam de **400% ao ano** (15,19% ao mês em outubro de 2026, segundo o Banco Central)
 - Uma parcela pequena vira uma bola de neve
 
 > “Parcelar e depois pagar o mínimo é como colocar gasolina no fogo.”

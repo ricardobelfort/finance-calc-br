@@ -4,7 +4,7 @@ description: "Entenda quando parcelar a fatura do cartão pode ajudar e quando i
 type: artigo
 cluster: cartao
 date: "2026-01-09"
-updated: "2026-01-15"
+updated: "2026-12-06"
 ---
 
 # Parcelamento de Fatura: Como Funciona e Quando Vale a Pena

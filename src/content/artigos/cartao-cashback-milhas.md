@@ -4,7 +4,7 @@ description: "Compare cartões com cashback e milhas, descubra se a anuidade com
 type: artigo
 cluster: cartao
 date: "2026-01-09"
-updated: "2026-01-15"
+updated: "2026-12-06"
 ---
 
 # Cashback ou Milhas: Qual Cartão Vale Mais a Pena?

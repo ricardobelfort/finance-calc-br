@@ -4,7 +4,7 @@ description: "Um guia prático para sair do rotativo, parar de pagar juros e qui
 type: artigo
 cluster: cartao
 date: "2026-01-09"
-updated: "2026-01-15"
+updated: "2026-12-06"
 ---
 
 # Como sair da dívida do cartão de crédito
@@ -62,8 +62,10 @@ Regra de ouro:
 
 Exemplo:
 
-- Cartão: 12% ao mês
-- Empréstimo pessoal: 3% ao mês
+- Cartão parcelado: cerca de 9,4% ao mês
+- Empréstimo pessoal: cerca de 6,5% ao mês
+
+(Médias do Banco Central em outubro de 2026. O seu banco pode cobrar mais ou menos.)
 
 Mesmo pagando parcelas, você economiza milhares.
 
@@ -96,14 +98,14 @@ Mesmo R$ 100 a mais por mês corta **meses de juros**.
 ## Exemplo real
 
 Dívida: R$ 4.000  
-Juros: 12% a.m.  
-Pagamento mínimo: 15%
+Rotativo: 15,2% a.m. (média do BC, out/2026)
 
-| Situação          | Resultado   |
-| ----------------- | ----------- |
-| Pagando mínimo    | Nunca acaba |
-| Parcelando em 12x | R$ 5.800    |
-| Empréstimo a 3%   | R$ 4.600    |
+| Situação                         | Total pago até quitar |
+| -------------------------------- | --------------------- |
+| Parcelando a fatura em 12x (9,4% a.m.) | R$ 6.839       |
+| Empréstimo pessoal em 12x (6,5% a.m.)  | R$ 5.896       |
+
+Pelo teto da Lei 14.690/2023, os juros do rotativo e do parcelamento não passam de 100% da dívida original, ou seja, no máximo R$ 8.000 nesse caso. Ainda assim, trocar por uma dívida mais barata economiza quase R$ 1.000.
 
 A diferença é brutal.
 

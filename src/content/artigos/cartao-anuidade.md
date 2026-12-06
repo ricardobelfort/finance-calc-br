@@ -4,7 +4,7 @@ description: "Descubra se a anuidade do seu cartão compensa. Compare cashback, 
 type: artigo
 cluster: cartao
 date: "2026-01-09"
-updated: "2026-01-15"
+updated: "2026-12-06"
 ---
 
 # Anuidade do cartão de crédito: vale a pena pagar?
@@ -119,7 +119,7 @@ Só se você realmente usar para viajar.
 
 <details>
 <summary>Posso negociar a anuidade?</summary>
-Sim. Em 80% dos casos o banco oferece desconto.
+Sim. Não há garantia, mas muitos bancos oferecem desconto ou isenção para clientes que pedem, principalmente se você ameaça cancelar ou usa o cartão com frequência.
 </details>
 
 ---

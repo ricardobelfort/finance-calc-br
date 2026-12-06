@@ -4,7 +4,7 @@ description: "Entenda por que o crédito rotativo é o juro mais caro do Brasil,
 type: artigo
 cluster: cartao
 date: "2026-01-09"
-updated: "2026-01-15"
+updated: "2026-12-06"
 ---
 
 # Crédito Rotativo do Cartão: Entenda Custos e Como Sair
@@ -44,17 +44,17 @@ O restante (R$ 2.700) entra no rotativo e passa a render juros todo mês.
 
 ## Quanto custam os juros do rotativo?
 
-Em média, os juros do rotativo no Brasil ficam **acima de 12% ao mês**.
+Em média, os juros do rotativo no Brasil ficam em torno de **15% ao mês** (15,19% em outubro de 2026, segundo o Banco Central), o que equivale a mais de 400% ao ano.
 
-Isso significa algo como:
+Sem pagar nada, uma dívida de R$ 3.000 evoluiria assim:
 
-| Tempo    | Dívida inicial R$ 3.000 |
-| -------- | ----------------------- |
-| 3 meses  | R$ 4.300                |
-| 6 meses  | R$ 6.200                |
-| 12 meses | R$ 12.000+              |
+| Tempo    | Dívida sem o teto | Dívida com o teto de 100% |
+| -------- | ----------------- | ------------------------- |
+| 3 meses  | R$ 4.585          | R$ 4.585                  |
+| 6 meses  | R$ 7.008          | R$ 6.000                  |
+| 12 meses | R$ 16.372         | R$ 6.000                  |
 
-> Em um ano, você pode pagar **4 vezes** o valor original.
+> Desde janeiro de 2024, a Lei 14.690/2023 limita os juros e encargos do rotativo e do parcelamento a **100% do valor original**. No máximo, a dívida dobra. Ainda é caro, e dobrar uma dívida já é muito.
 
 ---
 

@@ -4,14 +4,14 @@ description: "Descubra quanto do limite do cartão você pode usar sem derrubar 
 type: artigo
 cluster: cartao
 date: "2026-01-09"
-updated: "2026-01-14"
+updated: "2026-12-06"
 ---
 
 # Limite do cartão: quanto usar sem prejudicar seu score
 
 > **Resumo rápido:**  
-> Usar mais de **50% do limite do cartão** aumenta o risco de endividamento e pode reduzir seu score.  
-> O ideal é manter o uso entre **20% e 40%** para mostrar controle financeiro ao banco.
+> Usar quase todo o limite todo mês é sinal de risco de endividamento e pode pesar na análise de crédito.  
+> Como regra prática de organização (não uma regra oficial), tente ficar abaixo de **30% a 40%** do limite.
 
 Se você usa quase todo o limite todo mês, o banco entende que você depende do crédito — e isso pesa contra você.
 
@@ -32,22 +32,22 @@ Quanto mais organizado você parece, maior tende a ser o limite.
 
 ## Como o uso do limite afeta seu score?
 
-O Serasa e os bancos analisam algo chamado **utilização de crédito**.
+Os bancos analisam seu uso de crédito, e o comprometimento do limite é um dos sinais que podem entrar nessa análise. Nem o Serasa nem o Banco Central publicam uma faixa exata de uso que derrube ou eleve o score, e cada banco tem o seu critério.
 
 Isso é:
 
 > Quanto do seu limite você usa todo mês.
 
-### Regra prática
+### Regra prática (referência pessoal, não critério oficial)
 
 | Uso do limite | Como o banco vê |
 | ------------- | --------------- |
-| Até 30%       | Excelente    |
-| 30% a 50%     | Aceitável    |
-| 50% a 70%     | Alerta       |
-| Acima de 70%  | Risco alto   |
+| Até 30%       | Folga confortável |
+| 30% a 50%     | Aceitável         |
+| 50% a 70%     | Alerta            |
+| Acima de 70%  | Risco de não fechar a fatura |
 
-Quando você passa de 50%, seu score tende a cair.
+Quanto mais do limite você usa, maior a chance de a fatura não caber no orçamento e cair no rotativo, que é o que mais prejudica.
 
 ---
 
@@ -144,17 +144,17 @@ Usar pouco limite ajuda você a:
 
 <details>
 <summary>Usar todo o limite reduz o score?</summary>
-Sim. Mesmo pagando em dia, usar quase todo o limite aumenta seu risco aos olhos dos bancos.
+Pode pesar na análise do banco, que enxerga uso muito alto como dependência de crédito. O efeito exato varia e não é divulgado.
 </details>
 
 <details>
 <summary>Usar 30% do limite é bom?</summary>
-Sim. Essa é a faixa que mais favorece aumento de limite e score.
+É uma faixa confortável para o orçamento. Não há garantia de aumento de limite ou de score, que dependem da política de cada banco.
 </details>
 
 <details>
 <summary>Quanto tempo demora para o limite aumentar?</summary>
-Normalmente entre 3 e 6 meses de bom comportamento financeiro.
+Não há prazo fixo: depende da política do banco. Pagar a fatura inteira em dia e manter renda e movimentação ajuda, e você pode pedir o aumento pelo aplicativo.
 </details>
 
 ---
