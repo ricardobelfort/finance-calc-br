@@ -2,6 +2,7 @@
  * Build Script - gera HTML estático a partir de Markdown
  */
 
+import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -13,6 +14,18 @@ const projectRoot = path.resolve(__dirname, '..');
 
 const contentDir = path.join(projectRoot, 'src/content');
 const layout = fs.readFileSync(path.join(projectRoot, 'src/templates/layout.html'), 'utf-8');
+
+// Versão dos assets (hash do conteúdo de src/assets): os arquivos têm cache de 1 ano em /assets,
+// então o ?v= muda a URL sempre que algum CSS/JS muda e o navegador baixa a versão nova
+function hashDirectory(dir) {
+  const hash = crypto.createHash('sha1');
+  for (const entry of fs.readdirSync(dir, { recursive: true }).sort()) {
+    const file = path.join(dir, entry);
+    if (fs.statSync(file).isFile()) hash.update(entry).update(fs.readFileSync(file));
+  }
+  return hash.digest('hex').slice(0, 10);
+}
+const assetVersion = hashDirectory(path.join(projectRoot, 'src/assets'));
 const publicDir = path.join(projectRoot, 'public');
 const baseUrl = 'https://www.financecalcbr.com.br';
 
@@ -151,6 +164,7 @@ function generateHTML(content, frontmatter, route) {
       currentPath += '/' + part;
       crumbs.push({ name: SECTION_LABELS[part] || humanizeSlug(part), path: currentPath });
     });
+  if (frontmatter.breadcrumb && crumbs.length > 1) crumbs[crumbs.length - 1].name = frontmatter.breadcrumb;
   const breadcrumbs =
     '<nav class="breadcrumbs">' +
     crumbs
@@ -205,6 +219,7 @@ function generateHTML(content, frontmatter, route) {
     content,
     authorBlock,
     year: String(new Date().getFullYear()),
+    assetVersion,
   });
 }
 

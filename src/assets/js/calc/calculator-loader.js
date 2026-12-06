@@ -11,6 +11,9 @@
  *   (2) LEGADO: script se auto-inicializa ao carregar
  */
 (() => {
+  // Repassa o ?v= do próprio loader para os scripts das calculadoras (cache de 1 ano em /assets)
+  const version = document.currentScript ? new URL(document.currentScript.src).search : '';
+
   const map = {
     // compras/financiamento
     'finance-vs-cash': '/assets/js/calc/finance-vs-cash.js',
@@ -30,6 +33,9 @@
 
     // milhas
     'cashback-milhas': '/assets/js/calc/cashback-milhas.js',
+
+    // trabalho
+    'salario-liquido': '/assets/js/calc/salario-liquido.js',
   };
 
   // Track por src para garantir "load 1x"
@@ -118,7 +124,7 @@
     // 1) carrega todos os scripts necessários
     for (const src of scripts) {
       try {
-        await loadScriptOnce(src);
+        await loadScriptOnce(src + version);
       } catch (err) {
         console.error(err);
       }
